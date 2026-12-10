@@ -1,0 +1,256 @@
+{
+    "site_name":  "BrightLife Wire",
+    "domain":  "brightlifewire.live",
+    "base_url":  "https://brightlifewire.live",
+    "contact_email":  "contact@brightlifewire.live",
+    "github_user":  "minhhotola-gif",
+    "language":  "en-US",
+    "target_timezone":  "America/New_York",
+    "niche":  "US Tech, Personal Finance, Health, Home Energy \u0026 Daily News",
+    "categories":  [
+                       {
+                           "slug":  "tech-ai",
+                           "name":  "Tech \u0026 AI",
+                           "description":  "Artificial intelligence, consumer cybersecurity, productivity hardware, and US tech policy updates."
+                       },
+                       {
+                           "slug":  "money-economy",
+                           "name":  "Money \u0026 Economy",
+                           "description":  "US personal finance, interest rates, inflation trends, retirement planning, and consumer banking tools."
+                       },
+                       {
+                           "slug":  "health-wellness",
+                           "name":  "Health \u0026 Wellness",
+                           "description":  "Evidence-based health reporting, preventive care, sleep science, nutrition, and medical research."
+                       },
+                       {
+                           "slug":  "home-energy-prep",
+                           "name":  "Home Energy \u0026 Prep",
+                           "description":  "Residential solar, backup power, home efficiency upgrades, smart thermostats, and storm readiness."
+                       },
+                       {
+                           "slug":  "us-daily",
+                           "name":  "US Daily",
+                           "description":  "National headlines, infrastructure, consumer safety alerts, and practical daily briefings across America."
+                       }
+                   ],
+    "rss_feeds":  [
+                      {
+                          "name":  "NPR News",
+                          "url":  "https://feeds.npr.org/1001/rss.xml",
+                          "category":  "us-daily"
+                      },
+                      {
+                          "name":  "CBS News US",
+                          "url":  "https://www.cbsnews.com/latest/rss/us",
+                          "category":  "us-daily"
+                      },
+                      {
+                          "name":  "NPR Technology",
+                          "url":  "https://feeds.npr.org/1019/rss.xml",
+                          "category":  "tech-ai"
+                      },
+                      {
+                          "name":  "Ars Technica",
+                          "url":  "https://feeds.arstechnica.com/arstechnica/technology-lab",
+                          "category":  "tech-ai"
+                      },
+                      {
+                          "name":  "NPR Business",
+                          "url":  "https://feeds.npr.org/1006/rss.xml",
+                          "category":  "money-economy"
+                      },
+                      {
+                          "name":  "CNBC Finance",
+                          "url":  "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+                          "category":  "money-economy"
+                      },
+                      {
+                          "name":  "NPR Health",
+                          "url":  "https://feeds.npr.org/1128/rss.xml",
+                          "category":  "health-wellness"
+                      },
+                      {
+                          "name":  "ScienceDaily Energy Tech",
+                          "url":  "https://www.sciencedaily.com/rss/earth_climate/energy_technology.xml",
+                          "category":  "home-energy-prep"
+                      }
+                  ],
+    "editorial_styles":  [
+                             "investigative_brief",
+                             "consumer_impact",
+                             "policy_breakdown",
+                             "practical_checklist",
+                             "trend_analysis"
+                         ],
+    "niche_seo":  {
+                      "daily_count":  1,
+                      "min_words":  800,
+                      "max_words":  1050,
+                      "seed_topics":  [
+                                          {
+                                              "id":  "tech-ai-1",
+                                              "category":  "tech-ai",
+                                              "title":  "Best Password Managers and Passkey Workflows for US Households in 2026",
+                                              "target_keywords":  [
+                                                                      "best password manager",
+                                                                      "passkey setup guide",
+                                                                      "household cybersecurity"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "tech-ai-2",
+                                              "category":  "tech-ai",
+                                              "title":  "How to Choose a Privacy-First Mesh Wi-Fi Router for Remote Work and Smart Homes",
+                                              "target_keywords":  [
+                                                                      "best mesh wifi router",
+                                                                      "home network security",
+                                                                      "remote work router"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "tech-ai-3",
+                                              "category":  "tech-ai",
+                                              "title":  "Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off",
+                                              "target_keywords":  [
+                                                                      "ai laptop buying guide",
+                                                                      "local ai hardware",
+                                                                      "npu pc comparison"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "money-economy-1",
+                                              "category":  "money-economy",
+                                              "title":  "High-Yield Savings Accounts vs. Treasury Bills: Where US Savers Earn More Safely",
+                                              "target_keywords":  [
+                                                                      "high yield savings vs t-bills",
+                                                                      "best cash management",
+                                                                      "fdic insured savings"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "money-economy-2",
+                                              "category":  "money-economy",
+                                              "title":  "Zero-Based Budgeting Apps and Automated Bill Trackers Compared for American Families",
+                                              "target_keywords":  [
+                                                                      "best budgeting app",
+                                                                      "automated bill tracker",
+                                                                      "family cash flow plan"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "money-economy-3",
+                                              "category":  "money-economy",
+                                              "title":  "How to Audit Recurring Subscriptions and Cut Monthly Household Expenses by 20 Percent",
+                                              "target_keywords":  [
+                                                                      "cut monthly bills",
+                                                                      "subscription audit checklist",
+                                                                      "household savings strategy"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "health-wellness-1",
+                                              "category":  "health-wellness",
+                                              "title":  "Clinical-Grade Home Blood Pressure Monitors: Accuracy Standards and Buyer Checklist",
+                                              "target_keywords":  [
+                                                                      "best home blood pressure monitor",
+                                                                      "validated bp cuff",
+                                                                      "cardiovascular tracking"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "health-wellness-2",
+                                              "category":  "health-wellness",
+                                              "title":  "HEPA Air Purifiers for Wildfire Smoke and Seasonal Allergies: CADR Sizing Guide",
+                                              "target_keywords":  [
+                                                                      "hepa air purifier sizing",
+                                                                      "wildfire smoke air cleaner",
+                                                                      "cadr rating guide"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "health-wellness-3",
+                                              "category":  "health-wellness",
+                                              "title":  "Sleep Trackers, Cooling Mattresses, and Evidence-Based Habits for Deep Rest",
+                                              "target_keywords":  [
+                                                                      "sleep tracker comparison",
+                                                                      "bedroom cooling setup",
+                                                                      "better sleep checklist"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "home-energy-prep-1",
+                                              "category":  "home-energy-prep",
+                                              "title":  "LiFePO4 Portable Power Stations for Blackouts: Sizing Watt-Hours for Essential Appliances",
+                                              "target_keywords":  [
+                                                                      "lifepo4 power station guide",
+                                                                      "home blackout backup",
+                                                                      "watt hour calculator"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "home-energy-prep-2",
+                                              "category":  "home-energy-prep",
+                                              "title":  "Smart Thermostats and Heat Pump Rebates: Maximizing US Federal Energy Tax Credits",
+                                              "target_keywords":  [
+                                                                      "smart thermostat savings",
+                                                                      "energy tax credit guide",
+                                                                      "heat pump efficiency"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "home-energy-prep-3",
+                                              "category":  "home-energy-prep",
+                                              "title":  "72-Hour Storm and Grid Outage Preparedness Kit: Water, Lighting, and Weather Radio Essentials",
+                                              "target_keywords":  [
+                                                                      "72 hour emergency kit",
+                                                                      "noaa weather radio",
+                                                                      "storm readiness checklist"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "us-daily-1",
+                                              "category":  "us-daily",
+                                              "title":  "US Travel Readiness Checklist: REAL ID Requirements, TSA PreCheck, and Carry-On Tech",
+                                              "target_keywords":  [
+                                                                      "real id travel checklist",
+                                                                      "tsa precheck guide",
+                                                                      "domestic flight prep"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "us-daily-2",
+                                              "category":  "us-daily",
+                                              "title":  "Home Dashcam and Vehicle Safety Gear Guide for American Commuters",
+                                              "target_keywords":  [
+                                                                      "best commuter dashcam",
+                                                                      "roadside safety kit",
+                                                                      "car emergency gear"
+                                                                  ]
+                                          },
+                                          {
+                                              "id":  "us-daily-3",
+                                              "category":  "us-daily",
+                                              "title":  "Protecting Your Household From US Mail Theft and Identity Fraud: Practical Safeguards",
+                                              "target_keywords":  [
+                                                                      "prevent identity theft",
+                                                                      "credit freeze checklist",
+                                                                      "usps informed delivery"
+                                                                  ]
+                                          }
+                                      ]
+                  },
+    "social_same_as":  [
+                           "https://bsky.app/profile/brightlifewire.live"
+                       ],
+    "promo":  {
+                  "enabled":  true,
+                  "target_store_url":  "https://your-store.com/",
+                  "utm_source":  "brightlife-wire",
+                  "utm_medium":  "editorial_promo"
+              },
+    "analytics":  {
+                      "goatcounter_site":  "",
+                      "ga4_measurement_id":  ""
+                  }
+}

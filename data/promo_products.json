@@ -1,0 +1,142 @@
+{
+  "utm_defaults": {
+    "utm_source": "your-news-brand",
+    "utm_medium": "affiliate_card",
+    "utm_campaign": "us_hub_evergreen"
+  },
+  "disclosure": "Editorial Partner: We may earn a commission from qualifying links at no extra cost to you.",
+  "categories": {
+    "tech-ai": [
+      {
+        "id": "tech-passkey-vault",
+        "badge": "Security Pick",
+        "title": "Family Password & Passkey Vault",
+        "description": "Cross-device encrypted vault with breach alerts and hardware key support.",
+        "cta_text": "Compare Plans",
+        "url": "https://your-store.com/partners/password-vault",
+        "utm_campaign": "tech_ai_security",
+        "utm_content": "sidebar_passkey_vault"
+      },
+      {
+        "id": "tech-wifi7-mesh",
+        "badge": "Home Office",
+        "title": "Tri-Band Wi-Fi 7 Mesh Router Kit",
+        "description": "Built-in network firewall and gigabit coverage for multi-room remote setups.",
+        "cta_text": "Check Current Price",
+        "url": "https://your-store.com/partners/wifi7-mesh",
+        "utm_campaign": "tech_ai_hardware",
+        "utm_content": "inline_wifi7_mesh"
+      }
+    ],
+    "money-economy": [
+      {
+        "id": "money-hysa-compare",
+        "badge": "Top Rate",
+        "title": "FDIC-Insured High-Yield Savings Match",
+        "description": "Compare zero-fee high-yield cash accounts and automated Treasury ladders.",
+        "cta_text": "View Current APYs",
+        "url": "https://your-store.com/partners/hysa-compare",
+        "utm_campaign": "money_economy_savings",
+        "utm_content": "sidebar_hysa_compare"
+      },
+      {
+        "id": "money-budget-tracker",
+        "badge": "Personal Finance",
+        "title": "Automated Net Worth & Bill Tracker",
+        "description": "Spot hidden recurring charges and track household cash flow in one dashboard.",
+        "cta_text": "Start Free Trial",
+        "url": "https://your-store.com/partners/budget-tracker",
+        "utm_campaign": "money_economy_tools",
+        "utm_content": "inline_budget_tracker"
+      }
+    ],
+    "health-wellness": [
+      {
+        "id": "health-hepa-purifier",
+        "badge": "Clean Air",
+        "title": "True HEPA H13 Large-Room Air Purifier",
+        "description": "Captures fine smoke particulates, pollen, and indoor allergens quietly.",
+        "cta_text": "See Lab Specs",
+        "url": "https://your-store.com/partners/hepa-purifier",
+        "utm_campaign": "health_wellness_air",
+        "utm_content": "sidebar_hepa_purifier"
+      },
+      {
+        "id": "health-bp-monitor",
+        "badge": "Clinically Validated",
+        "title": "Upper-Arm Bluetooth Blood Pressure Cuff",
+        "description": "Dual-user memory syncs readings cleanly for doctor visits.",
+        "cta_text": "Check Availability",
+        "url": "https://your-store.com/partners/bp-monitor",
+        "utm_campaign": "health_wellness_home",
+        "utm_content": "inline_bp_monitor"
+      }
+    ],
+    "home-energy-prep": [
+      {
+        "id": "prep-lifepo4-station",
+        "badge": "Outage Ready",
+        "title": "1024Wh LiFePO4 Portable Power Station",
+        "description": "Fast AC recharge and solar input to keep refrigerators and routers online.",
+        "cta_text": "View Backup Specs",
+        "url": "https://your-store.com/partners/lifepo4-station",
+        "utm_campaign": "home_energy_backup",
+        "utm_content": "sidebar_lifepo4_station"
+      },
+      {
+        "id": "prep-smart-thermostat",
+        "badge": "Energy Saver",
+        "title": "ENERGY STAR Learning Smart Thermostat",
+        "description": "Automated peak-hour scheduling eligible for utility and federal rebates.",
+        "cta_text": "Explore Rebates",
+        "url": "https://your-store.com/partners/smart-thermostat",
+        "utm_campaign": "home_energy_efficiency",
+        "utm_content": "inline_smart_thermostat"
+      }
+    ],
+    "us-daily": [
+      {
+        "id": "daily-noaa-radio",
+        "badge": "Preparedness",
+        "title": "NOAA Solar Hand-Crank Weather Radio",
+        "description": "Emergency AM/FM/NOAA alert receiver with built-in USB phone charger.",
+        "cta_text": "See Emergency Kit",
+        "url": "https://your-store.com/partners/noaa-radio",
+        "utm_campaign": "us_daily_readiness",
+        "utm_content": "sidebar_noaa_radio"
+      },
+      {
+        "id": "daily-id-protection",
+        "badge": "Consumer Alert",
+        "title": "3-Bureau Credit & Identity Monitoring",
+        "description": "Real-time SSN, bank account, and credit inquiry alerts for US residents.",
+        "cta_text": "Protect Your Credit",
+        "url": "https://your-store.com/partners/identity-shield",
+        "utm_campaign": "us_daily_security",
+        "utm_content": "inline_id_protection"
+      }
+    ],
+    "general": [
+      {
+        "id": "general-reader-toolkit",
+        "badge": "Editor's Pick",
+        "title": "2026 Household Tech & Readiness Bundle",
+        "description": "Top-rated privacy tools, backup power gear, and personal finance trackers.",
+        "cta_text": "Browse Reader Picks",
+        "url": "https://your-store.com/partners/reader-toolkit",
+        "utm_campaign": "general_evergreen",
+        "utm_content": "sidebar_general_toolkit"
+      },
+      {
+        "id": "general-hysa-brief",
+        "badge": "Smart Money",
+        "title": "Compare Top US High-Yield Cash Accounts",
+        "description": "Review FDIC-insured savings rates with zero monthly maintenance fees.",
+        "cta_text": "Compare Rates",
+        "url": "https://your-store.com/partners/hysa-compare",
+        "utm_campaign": "general_finance",
+        "utm_content": "inline_general_hysa"
+      }
+    ]
+  }
+}

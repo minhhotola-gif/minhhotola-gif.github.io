@@ -1,0 +1,148 @@
+"""
+editorial_guard.py — Quality gate that checks generated drafts against
+AI cliches, HTML paragraph structure, word count, source attribution,
+and near-duplicate headlines.
+"""
+
+from __future__ import annotations
+
+from difflib import SequenceMatcher
+from pathlib import Path
+import re
+import sys
+from typing import Any
+
+from bs4 import BeautifulSoup
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+from common import count_words, strip_html_text  # noqa: E402
+
+BANNED_AI_PHRASES = (
+    "in today's fast-paced world",
+    "delve into",
+    "it is important to note that",
+    "tapestry of",
+    "in conclusion, it is clear",
+    "navigating the complexities of",
+    "a testament to",
+    "game-changer",
+    "ever-evolving landscape",
+    "unlock the power of",
+)
+
+NEAR_DUPLICATE_THRESHOLD = 0.82
+
+
+def _normalize_headline(title: str) -> str:
+    """Normalize headline tokens for near-duplicate comparison."""
+    return re.sub(r"[^a-z0-9\s]+", "", (title or "").lower()).strip()
+
+
+def is_near_duplicate_title(
+    title: str,
+    existing_articles: list[dict[str, Any]],
+    *,
+    current_id: str | None = None,
+    threshold: float = NEAR_DUPLICATE_THRESHOLD,
+) -> tuple[bool, str | None]:
+    """Return (is_dup, matched_title) if title closely matches an existing article."""
+    norm_new = _normalize_headline(title)
+    if not norm_new:
+        return False, None
+
+    new_tokens = set(norm_new.split())
+    for other in existing_articles:
+        if current_id and (other.get("id") == current_id or other.get("slug") == current_id):
+            continue
+        if other.get("status") == "rejected":
+            continue
+        other_title = (other.get("title") or "").strip()
+        norm_other = _normalize_headline(other_title)
+        if not norm_other:
+            continue
+        if norm_new == norm_other:
+            return True, other_title
+
+        seq_ratio = SequenceMatcher(None, norm_new, norm_other).ratio()
+        other_tokens = set(norm_other.split())
+        union = new_tokens | other_tokens
+        jaccard = (len(new_tokens & other_tokens) / len(union)) if union else 0.0
+        if seq_ratio >= threshold or jaccard >= threshold:
+            return True, other_title
+
+    return False, None
+
+
+def validate_article(
+    article: dict[str, Any],
+    existing_articles: list[dict[str, Any]] | None = None,
+    *,
+    min_words: int | None = None,
+    max_words: int | None = None,
+    require_attribution: bool | None = None,
+) -> tuple[bool, list[str]]:
+    """Validate an article payload and return (is_valid, reasons)."""
+    reasons: list[str] = []
+    title = (article.get("title") or "").strip()
+    body_html = (article.get("body_html") or article.get("body") or "").strip()
+
+    if len(title) < 15:
+        reasons.append("Title too short (< 15 chars)")
+    elif len(title) > 160:
+        reasons.append("Title too long (> 160 chars)")
+
+    effective_min = min_words if min_words is not None else int(article.get("min_words") or 150)
+    effective_max = max_words if max_words is not None else article.get("max_words")
+
+    words = count_words(body_html)
+    if words < effective_min:
+        reasons.append(f"Body word count ({words}) below minimum ({effective_min})")
+    if effective_max is not None and words > int(effective_max):
+        reasons.append(f"Body word count ({words}) exceeds maximum ({effective_max})")
+
+    # Check HTML paragraph structure and reject hotlinked images/scripts
+    soup = BeautifulSoup(body_html, "html.parser")
+    if soup.find("img") is not None:
+        reasons.append("Body contains forbidden <img> hotlink tag")
+    if soup.find("script") is not None:
+        reasons.append("Body contains forbidden <script> tag")
+
+    paragraphs = [p for p in soup.find_all("p") if len(p.get_text(strip=True)) > 0]
+    if len(paragraphs) < 2:
+        reasons.append("Body must contain at least 2 HTML <p> paragraphs")
+
+    plain_lower = strip_html_text(body_html).lower()
+    for phrase in BANNED_AI_PHRASES:
+        if phrase in plain_lower:
+            reasons.append(f"Contains banned AI phrase: {phrase}")
+
+    # Source attribution check for wire-derived news items
+    is_news = (article.get("article_type") or "news") == "news"
+    must_attribute = require_attribution if require_attribution is not None else (
+        is_news and bool(article.get("source_name") or article.get("source_url"))
+    )
+    if must_attribute:
+        source_name = (article.get("source_name") or "").strip()
+        source_url = (article.get("source_url") or "").strip()
+        has_source_mention = bool(source_name and source_name.lower() in plain_lower)
+        has_source_link = bool(source_url and source_url in body_html)
+        if not (has_source_mention or has_source_link):
+            reasons.append(f"Missing source attribution for {source_name or 'primary source'}")
+
+    if existing_articles:
+        is_dup, matched = is_near_duplicate_title(
+            title,
+            existing_articles,
+            current_id=article.get("id") or article.get("slug"),
+        )
+        if is_dup:
+            reasons.append(f"Near-duplicate title matches existing article: {matched}")
+
+    return len(reasons) == 0, reasons
+
+
+if __name__ == "__main__":
+    print("[editorial_guard] Ready.")

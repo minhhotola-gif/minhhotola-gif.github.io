@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Your News Brand</title>
+  <meta name="description" content="Internal newsroom status dashboard." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://your-domain.com/dashboard.html" />
+  <link rel="alternate" type="application/rss+xml" title="Your News Brand RSS Feed" href="https://your-domain.com/feed.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Your News Brand" />
+  <meta property="og:title" content="Dashboard | Your News Brand" />
+  <meta property="og:description" content="Internal newsroom status dashboard." />
+  <meta property="og:url" content="https://your-domain.com/dashboard.html" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <script src="/assets/js/analytics.js" defer></script>
+</head>
+<body data-category="general">
+  <div class="site-topbar">
+    <div class="container">
+      <span>Independent US News, Consumer Finance, Health &amp; Home Readiness</span>
+      <span><a href="/feed.xml">RSS</a> &middot; <a href="/editorial-policy.html">Editorial Standards</a></span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-brand-row">
+        <a class="site-logo" href="/">Your News Brand</a>
+        <span class="site-tagline">Verified US Reporting &amp; Practical Consumer Guides</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary Categories">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/category/tech-ai/">Tech &amp; AI</a>
+        <a class="nav-link" href="/category/money-economy/">Money &amp; Economy</a>
+        <a class="nav-link" href="/category/health-wellness/">Health &amp; Wellness</a>
+        <a class="nav-link" href="/category/home-energy-prep/">Home Energy &amp; Prep</a>
+        <a class="nav-link" href="/category/us-daily/">US Daily</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="page-prose" style="max-width: 960px;">
+  <h1>Newsroom Feed Dashboard</h1>
+  <p>Client-side overview of the latest published items in <code>/data/news.json</code>.</p>
+  <div id="dashboard-stats" class="takeaways-box">Loading feed metrics...</div>
+  <div id="dashboard-list" class="card-grid"></div>
+</div>
+<script>
+(function () {
+  fetch("/data/news.json", { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (items) {
+      var stats = document.getElementById("dashboard-stats");
+      var list = document.getElementById("dashboard-list");
+      var counts = {};
+      items.forEach(function (item) {
+        counts[item.category] = (counts[item.category] || 0) + 1;
+      });
+      var summary = Object.keys(counts).map(function (k) { return k + ": " + counts[k]; }).join(" | ");
+      stats.textContent = "Published items in news.json: " + items.length + (summary ? " (" + summary + ")" : "");
+      items.slice(0, 12).forEach(function (item) {
+        var card = document.createElement("article");
+        card.className = "article-card";
+        var body = document.createElement("div");
+        body.className = "article-card-body";
+        var h3 = document.createElement("h3");
+        h3.className = "article-card-title";
+        var a = document.createElement("a");
+        a.href = item.url;
+        a.textContent = item.title;
+        h3.appendChild(a);
+        var meta = document.createElement("div");
+        meta.className = "article-meta";
+        meta.textContent = item.category + " · " + item.source_name + " · " + item.published_at.slice(0, 10);
+        body.appendChild(h3);
+        body.appendChild(meta);
+        card.appendChild(body);
+        list.appendChild(card);
+      });
+    })
+    .catch(function () {
+      document.getElementById("dashboard-stats").textContent = "Could not load /data/news.json.";
+    });
+})();
+</script>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong>Your News Brand</strong>
+          <p>Independent digital publication covering US tech, economy, health, home energy preparedness, and national briefings.</p>
+          <p>Newsroom contact: <a href="mailto:contact@your-domain.com">contact@your-domain.com</a></p>
+        </div>
+        <div>
+          <strong>Sections</strong>
+          <ul class="footer-links">
+            <li><a href="/category/tech-ai/">Tech &amp; AI</a></li>
+            <li><a href="/category/money-economy/">Money &amp; Economy</a></li>
+            <li><a href="/category/health-wellness/">Health &amp; Wellness</a></li>
+            <li><a href="/category/home-energy-prep/">Home Energy &amp; Prep</a></li>
+            <li><a href="/category/us-daily/">US Daily</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Transparency &amp; Feeds</strong>
+          <ul class="footer-links">
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/editorial-policy.html">Editorial Policy</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/dmca.html">DMCA &amp; Licensing</a></li>
+            <li><a href="/feed.xml">RSS 2.0 Feed</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Affiliate Disclosure: Your News Brand may earn commissions from qualifying partner links at no additional cost to readers. Visual media uses local verified public-domain or commercial-safe assets.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div data-promo-sticky="true"></div>
+  <script src="/assets/js/promo.js" defer></script>
+  <script src="/assets/js/newsletter.js" defer></script>
+</body>
+</html>
