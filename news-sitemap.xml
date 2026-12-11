@@ -1,2 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" />
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://brightlifewire.live/articles/birmingham-outdoor-exhibit-challenges-public-perception-of-h-75cb46/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:40:57Z</news:publication_date>
+      <news:title>Birmingham Outdoor Exhibit Challenges Public Perception of Historic Civil Rights Sites</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/veteran-journalist-diane-rehm-chooses-physician-assisted-dea-a6abeb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00Z</news:publication_date>
+      <news:title>Veteran Journalist Diane Rehm Chooses Physician-Assisted Death Following Cancer Diagnosis</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/nvidia-house-intelligence-hearing-sparks-counterintelligence-f2de20/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:19:00Z</news:publication_date>
+      <news:title>Nvidia House Intelligence Hearing Sparks Counterintelligence Concerns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/beer-sunscreen-and-mosquitoes-a-festiva-study-investigates-w-d17521/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:01:50Z</news:publication_date>
+      <news:title>Beer, Sunscreen, and Mosquitoes: A Festiva Study Investigates What Attracts Pests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/census-bureau-data-challenges-federal-push-to-restrict-lgbtq-705c37/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:11Z</news:publication_date>
+      <news:title>Census Bureau Data Challenges Federal Push to Restrict LGBTQ+ Metrics</news:title>
+    </news:news>
+  </url>
+</urlset>
