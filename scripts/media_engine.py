@@ -565,7 +565,7 @@ def collect_candidates(
     for q in queries[:2]:
         raw_pool.extend(_fetch_unsplash(q, utm_source))
         raw_pool.extend(_fetch_openverse(q))
-        raw_pool.extend(_fetch_wikimedia_wikimedia(q))
+        raw_pool.extend(_fetch_wikipedia_wikimedia(q))
         raw_pool.extend(_fetch_pixabay(q))
         raw_pool.extend(_fetch_nasa(q))
         raw_pool.extend(_fetch_dvids(q))
