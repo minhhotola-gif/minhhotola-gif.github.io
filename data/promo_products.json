@@ -1,6 +1,7 @@
 {
+  "enabled": false,
   "utm_defaults": {
-    "utm_source": "your-news-brand",
+    "utm_source": "brightlifewire",
     "utm_medium": "affiliate_card",
     "utm_campaign": "us_hub_evergreen"
   },

@@ -44,6 +44,43 @@ def _choose_style(styles: list[str], index: int) -> str:
     return styles[index % len(styles)]
 
 
+def _select_balanced_pending(
+    pending: list[dict[str, Any]],
+    category_order: list[str],
+    limit: int,
+) -> list[dict[str, Any]]:
+    """Select pending articles round-robin across categories (newest first per niche)."""
+    if not pending or limit <= 0:
+        return []
+
+    buckets: dict[str, list[dict[str, Any]]] = {}
+    for item in pending:
+        cat = str(item.get("category") or "us-daily").strip() or "us-daily"
+        buckets.setdefault(cat, []).append(item)
+
+    for cat in buckets:
+        buckets[cat].sort(key=lambda a: str(a.get("published_at") or a.get("fetched_at") or ""), reverse=True)
+
+    ordered_cats = [c for c in category_order if c in buckets]
+    for cat in buckets:
+        if cat not in ordered_cats:
+            ordered_cats.append(cat)
+
+    selected: list[dict[str, Any]] = []
+    while len(selected) < limit and any(buckets.values()):
+        progressed = False
+        for cat in ordered_cats:
+            if len(selected) >= limit:
+                break
+            queue = buckets.get(cat)
+            if queue:
+                selected.append(queue.pop(0))
+                progressed = True
+        if not progressed:
+            break
+    return selected
+
+
 def _build_article_prompt(item: dict[str, Any], style: str, site_name: str) -> str:
     """Construct the structured JSON prompt for rewriting an RSS item."""
     guidance = STYLE_GUIDANCE.get(style, "Write clear, accurate, original US news analysis.")
@@ -81,7 +118,10 @@ def main() -> None:
 
     config = load_site_config()
     styles = config.get("editorial_styles") or list(STYLE_GUIDANCE.keys())
-    site_name = config.get("site_name", "Your News Brand")
+    category_order = [
+        str(c.get("slug")) for c in (config.get("categories") or []) if isinstance(c, dict) and c.get("slug")
+    ]
+    site_name = config.get("site_name", "BrightLife Wire")
     articles: list[dict[str, Any]] = load_json(ARTICLES_PATH, [])
 
     pending = [a for a in articles if a.get("status") == "pending"]
@@ -89,10 +129,11 @@ def main() -> None:
         print("[write_articles] No pending articles to process.")
         return
 
+    batch = _select_balanced_pending(pending, category_order, MAX_ITEMS_PER_RUN)
     published_count = sum(1 for a in articles if a.get("status") == "published")
     written = 0
 
-    for item in pending[:MAX_ITEMS_PER_RUN]:
+    for item in batch:
         style = _choose_style(styles, published_count + written)
         prompt = _build_article_prompt(item, style, site_name)
 
@@ -146,7 +187,7 @@ def main() -> None:
         written += 1
 
     save_json(ARTICLES_PATH, articles)
-    print(f"[write_articles] Processed {min(len(pending), MAX_ITEMS_PER_RUN)} pending items; published {written}.")
+    print(f"[write_articles] Processed {len(batch)} balanced pending items; published {written}.")
 
 
 if __name__ == "__main__":

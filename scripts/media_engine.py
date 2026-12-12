@@ -647,20 +647,41 @@ def select_best_with_vision(article: dict[str, Any], candidates: list[MediaCandi
         return approved[0]
 
 
+CATEGORY_FALLBACK_QUERIES: dict[str, list[str]] = {
+    "tech-ai": ["modern laptop computer desk technology", "data center server hardware"],
+    "money-economy": ["us currency finance banking workspace", "stock market financial chart screen"],
+    "health-wellness": ["healthy food nutrition kitchen lifestyle", "hospital clinic medical research"],
+    "home-energy-prep": ["residential solar panels house roof", "home electrical battery backup power"],
+    "us-daily": ["united states city skyline architecture", "american highway neighborhood community"],
+}
+
+
 def resolve_article_image(
     article: dict[str, Any],
     used_urls: set[str],
-    utm_source: str = "your-news-brand",
+    utm_source: str = "brightlifewire",
 ) -> bool:
     """Resolve, verify, and save a clean local 1200x675 (<200KB) image for an article."""
     plan = route_media_query(article)
     candidates = collect_candidates(plan, used_urls=used_urls, utm_source=utm_source)
-    if not candidates:
-        return False
+    best_idx = select_best_with_vision(article, candidates) if candidates else -1
 
-    best_idx = select_best_with_vision(article, candidates)
+    # Broader category-contextual fallback if initial query yielded no approved visual
     if best_idx < 0 or best_idx >= len(candidates):
-        return False
+        category = str(article.get("category") or "us-daily").strip()
+        fallback_queries = CATEGORY_FALLBACK_QUERIES.get(category) or CATEGORY_FALLBACK_QUERIES["us-daily"]
+        fallback_plan = {
+            "route": "stock_photo",
+            "is_politician_or_real_person": False,
+            "person_name": "",
+            "queries": fallback_queries,
+        }
+        candidates = collect_candidates(fallback_plan, used_urls=used_urls, utm_source=utm_source)
+        if not candidates:
+            return False
+        best_idx = select_best_with_vision(article, candidates)
+        if best_idx < 0 or best_idx >= len(candidates):
+            return False
 
     winner = candidates[best_idx]
     slug_or_id = article.get("slug") or article.get("id") or article.get("title") or "story"
@@ -701,7 +722,7 @@ def main() -> None:
     """Resolve clean local images for published articles missing local media."""
     IMAGES_DIR.mkdir(parents=True, exist_ok=True)
     config = load_site_config()
-    utm_source = (config.get("promo") or {}).get("utm_source") or "your-news-brand"
+    utm_source = (config.get("promo") or {}).get("utm_source") or "brightlifewire"
     articles: list[dict[str, Any]] = load_json(ARTICLES_PATH, [])
     used_list: list[str] = load_json(USED_MEDIA_PATH, [])
     used_urls = set(used_list)

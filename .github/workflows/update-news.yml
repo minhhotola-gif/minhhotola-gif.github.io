@@ -1,6 +1,8 @@
 name: Update News & Build SEO
 
 on:
+  schedule:
+    - cron: "11 */2 * * *"
   workflow_dispatch:
 
 concurrency:

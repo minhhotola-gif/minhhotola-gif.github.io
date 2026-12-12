@@ -13,7 +13,7 @@
   function buildUtmUrl(baseUrl, source, medium, campaign, content) {
     try {
       var url = new URL(baseUrl, window.location.origin);
-      url.searchParams.set("utm_source", source || "your-news-brand");
+      url.searchParams.set("utm_source", source || "brightlifewire");
       url.searchParams.set("utm_medium", medium || "affiliate_card");
       url.searchParams.set("utm_campaign", campaign || "evergreen");
       if (content) {
@@ -25,14 +25,26 @@
     }
   }
 
+  function isValidAffiliateUrl(rawUrl) {
+    var val = String(rawUrl || "").trim().toLowerCase();
+    if (!val || val === "#" || val.indexOf("your-store.com") !== -1 || val.indexOf("example.com") !== -1) {
+      return false;
+    }
+    return val.indexOf("https://") === 0 || val.indexOf("http://") === 0;
+  }
+
   function pickProducts(data, category) {
     var categories = (data && data.categories) || {};
-    var matched = categories[category];
-    if (Array.isArray(matched) && matched.length > 0) {
+    var matched = Array.isArray(categories[category]) ? categories[category].filter(function (p) {
+      return p && isValidAffiliateUrl(p.url);
+    }) : [];
+    if (matched.length > 0) {
       return matched;
     }
-    var fallback = categories.general;
-    return Array.isArray(fallback) ? fallback : [];
+    var fallback = Array.isArray(categories.general) ? categories.general.filter(function (p) {
+      return p && isValidAffiliateUrl(p.url);
+    }) : [];
+    return fallback;
   }
 
   function renderCard(product, defaults, disclosure, layout) {
@@ -163,6 +175,10 @@
       if (!resp.ok) return;
       data = await resp.json();
     } catch (e) {
+      return;
+    }
+
+    if (!data || data.enabled === false) {
       return;
     }
 

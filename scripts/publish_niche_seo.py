@@ -73,7 +73,7 @@ def _build_seo_prompt(topic: dict[str, Any], site_name: str, min_words: int, max
         f"Category: {topic.get('category', 'us-daily')}\n"
         f"Target SEO keywords (use naturally): {keywords}\n\n"
         "Strict requirements:\n"
-        f"- Word count MUST be between {min_words} and {max_words} words (target ~900 words).\n"
+        f"- Word count MUST be strictly between {min_words} and {max_words} words (target 920-980 words — do NOT stop below {min_words}).\n"
         "- Format body_html cleanly using <h2>, <p>, <ul>, <li> tags only (no <img>, no <script>, no markdown).\n"
         "- Include 4-5 clear <h2> sections covering practical evaluation criteria, US buyer trade-offs, cost/savings math, and setup mistakes to avoid.\n"
         "- Include a dedicated <h2>Actionable Buyer & Setup Checklist</h2> section with a <ul> of 6-8 concrete steps.\n"
@@ -143,19 +143,36 @@ def main() -> None:
     body_html = str(result.get("body_html") or "").strip()
     words = count_words(body_html)
 
-    # One targeted length adjustment pass if Gemini missed the 800-1,050 window
-    if words < min_words or words > max_words:
+    # Up to 2 targeted length adjustment passes if Gemini missed the 800-1,050 window
+    target_mid = (min_words + max_words) // 2
+    for attempt in range(2):
+        if min_words <= words <= max_words:
+            break
+        if words < min_words:
+            gap = target_mid - words
+            delta_instruction = (
+                f"Expand the article by roughly {gap} words (strictly targeting {target_mid} words, "
+                f"never under {min_words} or over {max_words}) by adding concrete US household cost numbers, "
+                f"specific feature comparisons, and practical step explanations."
+            )
+        else:
+            excess = words - target_mid
+            delta_instruction = (
+                f"Trim roughly {excess} redundant words so the prose stays strictly between "
+                f"{min_words} and {max_words} words (target ~{target_mid} words)."
+            )
         adjust_prompt = (
-            f"Revise the following HTML article so its prose word count is strictly between {min_words} and {max_words} words "
-            f"(currently {words} words). Preserve all <h2> sections and the actionable <ul> checklist.\n\n"
+            f"Revise the following HTML article (currently {words} words). {delta_instruction} "
+            f"Preserve all <h2> sections, the actionable <ul> checklist, and neutral US consumer journalism tone.\n\n"
             f"Return JSON {{\"body_html\": \"...\"}}.\n\n{body_html}"
         )
         try:
             adjusted = generate_json(adjust_prompt, temperature=0.35, max_output_tokens=4096)
             if isinstance(adjusted, dict) and adjusted.get("body_html"):
                 body_html = str(adjusted["body_html"]).strip()
+                words = count_words(body_html)
         except GeminiError:
-            pass
+            break
 
     now_iso = now_utc_iso()
     seed_id = str(topic.get("id") or title)
