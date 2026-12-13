@@ -646,29 +646,63 @@ def _render_legal_pages(config: dict[str, Any]) -> None:
 
 
 def _render_dashboard_shell(config: dict[str, Any]) -> None:
-    """Render noindex dashboard.html shell reading /data/news.json client-side."""
+    """Render noindex 2-tab dashboard.html (Tab 1: Feed & Channels; Tab 2: Web Health & Raw JSON)."""
     base_url = config.get("base_url", "https://your-domain.com").rstrip("/")
     site_name = config.get("site_name", "Your News Brand")
-    body_html = """<div class="page-prose" style="max-width: 960px;">
-  <h1>Newsroom Feed Dashboard</h1>
-  <p>Client-side overview of the latest published items in <code>/data/news.json</code>.</p>
-  <div id="dashboard-stats" class="takeaways-box">Loading feed metrics...</div>
-  <div id="dashboard-list" class="card-grid"></div>
+    github_user = str(config.get("github_user") or "minhhotola-gif").strip()
+    studio_repo = str(config.get("studio_repo") or "brightlifewire-studio").strip()
+    raw_base = f"https://raw.githubusercontent.com/{github_user}/{studio_repo}/main/data"
+    body_html = f"""<div class="page-prose" style="max-width: 1040px;">
+  <h1>Operations &amp; Health Dashboard</h1>
+  <p>Internal 2-tab monitor reading live <code>/data/news.json</code>, <code>dashboard_metrics.json</code>, and raw <code>web_health.json</code>.</p>
+  <div style="display:flex;gap:0.75rem;margin:1rem 0 1.25rem;flex-wrap:wrap;">
+    <button type="button" class="promo-cta" data-dash-tab="channels" style="cursor:pointer;">Tab 1: Feed &amp; Channels</button>
+    <button type="button" class="promo-cta" data-dash-tab="health" style="cursor:pointer;background:#334155;">Tab 2: Web Health &amp; Raw JSON</button>
+  </div>
+
+  <section id="dash-panel-channels">
+    <div id="dashboard-stats" class="takeaways-box">Loading feed metrics...</div>
+    <div id="studio-channel-metrics" class="takeaways-box" style="margin-top:1rem;">Loading studio channel metrics...</div>
+    <div id="dashboard-list" class="card-grid" style="margin-top:1rem;"></div>
+  </section>
+
+  <section id="dash-panel-health" hidden>
+    <div id="health-summary" class="takeaways-box">Loading raw web_health.json...</div>
+    <div id="health-endpoints" class="card-grid" style="margin-top:1rem;"></div>
+    <h2 style="margin-top:1.5rem;">Raw <code>data/web_health.json</code> (Guardrail #4 Inspection)</h2>
+    <pre id="health-raw-json" style="background:#0f172a;color:#e2e8f0;padding:1rem;border-radius:8px;overflow:auto;font-size:0.85rem;line-height:1.45;">Loading...</pre>
+  </section>
 </div>
 <script>
-(function () {
-  fetch("/data/news.json", { cache: "no-store" })
-    .then(function (r) { return r.json(); })
-    .then(function (items) {
+(function () {{
+  var RAW_BASE = "{html.escape(raw_base, quote=True)}";
+  var tabButtons = document.querySelectorAll("[data-dash-tab]");
+  var panelChannels = document.getElementById("dash-panel-channels");
+  var panelHealth = document.getElementById("dash-panel-health");
+
+  tabButtons.forEach(function (btn) {{
+    btn.addEventListener("click", function () {{
+      var target = btn.getAttribute("data-dash-tab");
+      panelChannels.hidden = target !== "channels";
+      panelHealth.hidden = target !== "health";
+      tabButtons.forEach(function (b) {{
+        b.style.background = b.getAttribute("data-dash-tab") === target ? "" : "#334155";
+      }});
+    }});
+  }});
+
+  fetch("/data/news.json", {{ cache: "no-store" }})
+    .then(function (r) {{ return r.json(); }})
+    .then(function (items) {{
       var stats = document.getElementById("dashboard-stats");
       var list = document.getElementById("dashboard-list");
-      var counts = {};
-      items.forEach(function (item) {
+      var counts = {{}};
+      items.forEach(function (item) {{
         counts[item.category] = (counts[item.category] || 0) + 1;
-      });
-      var summary = Object.keys(counts).map(function (k) { return k + ": " + counts[k]; }).join(" | ");
-      stats.textContent = "Published items in news.json: " + items.length + (summary ? " (" + summary + ")" : "");
-      items.slice(0, 12).forEach(function (item) {
+      }});
+      var summary = Object.keys(counts).map(function (k) {{ return k + ": " + counts[k]; }}).join(" | ");
+      stats.textContent = "Published items in /data/news.json: " + items.length + (summary ? " (" + summary + ")" : "");
+      items.slice(0, 12).forEach(function (item) {{
         var card = document.createElement("article");
         card.className = "article-card";
         var body = document.createElement("div");
@@ -681,17 +715,78 @@ def _render_dashboard_shell(config: dict[str, Any]) -> None:
         h3.appendChild(a);
         var meta = document.createElement("div");
         meta.className = "article-meta";
-        meta.textContent = item.category + " · " + item.source_name + " · " + item.published_at.slice(0, 10);
+        meta.textContent = item.category + " · " + item.source_name + " · " + String(item.published_at || "").slice(0, 10);
         body.appendChild(h3);
         body.appendChild(meta);
         card.appendChild(body);
         list.appendChild(card);
-      });
-    })
-    .catch(function () {
+      }});
+    }})
+    .catch(function () {{
       document.getElementById("dashboard-stats").textContent = "Could not load /data/news.json.";
-    });
-})();
+    }});
+
+  fetch(RAW_BASE + "/dashboard_metrics.json", {{ cache: "no-store" }})
+    .then(function (r) {{ return r.json(); }})
+    .then(function (metrics) {{
+      var box = document.getElementById("studio-channel-metrics");
+      if (!metrics || Object.keys(metrics).length === 0) {{
+        box.textContent = "Studio Metrics: Awaiting first dashboard-3x-daily.yml run (dashboard_metrics.json is empty).";
+        return;
+      }}
+      var ga4Status = (metrics.ga4 && metrics.ga4.status) || "unknown";
+      var gcStatus = (metrics.goatcounter && metrics.goatcounter.status) || "unknown";
+      var pagesCount = Array.isArray(metrics.facebook_pages) ? metrics.facebook_pages.length : 0;
+      box.textContent = "Studio Metrics — Updated: " + (metrics.updated_at || "n/a") +
+        " | Facebook Pages: " + pagesCount +
+        " | GA4 status: " + ga4Status +
+        " | GoatCounter status: " + gcStatus;
+    }})
+    .catch(function () {{
+      document.getElementById("studio-channel-metrics").textContent = "Could not fetch studio dashboard_metrics.json.";
+    }});
+
+  fetch(RAW_BASE + "/web_health.json", {{ cache: "no-store" }})
+    .then(function (r) {{ return r.json(); }})
+    .then(function (health) {{
+      var summary = document.getElementById("health-summary");
+      var endpointsEl = document.getElementById("health-endpoints");
+      var rawEl = document.getElementById("health-raw-json");
+      rawEl.textContent = JSON.stringify(health, null, 2);
+
+      var ga4State = (health.ga4 && health.ga4.status) || "unknown";
+      var gcState = (health.goatcounter && health.goatcounter.status) || "unknown";
+      var failures = Array.isArray(health.critical_failures) ? health.critical_failures.length : 0;
+      summary.textContent = "Overall status: " + (health.status || "unknown") +
+        " | Checked at: " + (health.checked_at || "n/a") +
+        " | Critical failures: " + failures +
+        " | GA4: " + ga4State +
+        " | GoatCounter: " + gcState;
+
+      var eps = health.endpoints || {{}};
+      Object.keys(eps).forEach(function (name) {{
+        var ep = eps[name] || {{}};
+        var card = document.createElement("article");
+        card.className = "article-card";
+        var body = document.createElement("div");
+        body.className = "article-card-body";
+        var h3 = document.createElement("h3");
+        h3.className = "article-card-title";
+        h3.textContent = name + " — " + (ep.ok ? "OK" : "FAIL") + " (HTTP " + (ep.status_code || "err") + ")";
+        var meta = document.createElement("div");
+        meta.className = "article-meta";
+        meta.textContent = "TTFB: " + (ep.ttfb_ms || "?") + " ms" + (ep.detail ? " | " + ep.detail : "");
+        body.appendChild(h3);
+        body.appendChild(meta);
+        card.appendChild(body);
+        endpointsEl.appendChild(card);
+      }});
+    }})
+    .catch(function () {{
+      document.getElementById("health-summary").textContent = "Could not fetch studio web_health.json.";
+      document.getElementById("health-raw-json").textContent = "Fetch failed.";
+    }});
+}})();
 </script>"""
     rendered = _render_layout(
         config=config,
