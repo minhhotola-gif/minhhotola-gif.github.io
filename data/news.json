@@ -1,5 +1,25 @@
 [
   {
+    "slug": "escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4",
+    "title": "Escaped Tiger Captured After Eight-Day Hunt in India Leaves Two Dead",
+    "summary": "An escaped tiger responsible for two deaths has been captured after an eight-day search in an Indian forest and transferred to a wildlife rescue center.",
+    "url": "/articles/escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4/",
+    "category": "us-daily",
+    "image": "/assets/images/e9fd293bb01d.jpg",
+    "published_at": "2026-12-13T22:28:54Z",
+    "source_name": "NPR News"
+  },
+  {
+    "slug": "former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f",
+    "title": "Former Commerce Official Warns Nvidia Chip Smuggling Endangers US AI Dominance",
+    "summary": "An investigative look at warnings from a former Commerce Secretary regarding AI chip smuggling, Nvidia's market role, and future U.S. technology leadership.",
+    "url": "/articles/former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f/",
+    "category": "money-economy",
+    "image": "/assets/images/f3a89878466f.jpg",
+    "published_at": "2026-12-13T12:15:47Z",
+    "source_name": "NPR Business"
+  },
+  {
     "slug": "how-to-choose-a-privacy-first-mesh-wi-fi-router-for-remote-w-4acc3b",
     "title": "How to Choose a Privacy-First Mesh Wi-Fi Router for Remote Work and Smart Homes",
     "summary": "Protect your home network and secure remote work data with our definitive guide to choosing a privacy-first mesh Wi-Fi router. Compare encryption, features, and costs.",
@@ -80,6 +100,16 @@
     "source_name": "NPR Health"
   },
   {
+    "slug": "winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee",
+    "title": "Winter Virus Surge Hits US Households as Flu and COVID-19 Wave Begins",
+    "summary": "The annual winter surge of respiratory illnesses is officially underway across the U.S., impacting family budgets and household routines early.",
+    "url": "/articles/winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee/",
+    "category": "health-wellness",
+    "image": "/assets/images/9c35bee42b1b.jpg",
+    "published_at": "2026-12-11T09:38:22Z",
+    "source_name": "NPR Health"
+  },
+  {
     "slug": "birmingham-outdoor-exhibit-challenges-public-perception-of-h-75cb46",
     "title": "Birmingham Outdoor Exhibit Challenges Public Perception of Historic Civil Rights Sites",
     "summary": "An innovative outdoor art exhibit in Alabama prompts a critical national debate on which everyday civil rights landmarks deserve urgent historic preservation.",
@@ -135,7 +165,7 @@
     "summary": "Researchers develop a tiny chip that reliably converts a single laser color into three new frequencies, solving a major physics challenge.",
     "url": "/articles/breakthrough-microchip-transforms-single-laser-light-into-mu-ba7328/",
     "category": "home-energy-prep",
-    "image": "",
+    "image": "/assets/images/a14a086a026b.jpg",
     "published_at": "2026-12-09T12:04:16Z",
     "source_name": "ScienceDaily Energy Tech"
   },
@@ -147,6 +177,16 @@
     "category": "home-energy-prep",
     "image": "/assets/images/dd33536c6746.jpg",
     "published_at": "2026-12-05T21:29:51Z",
+    "source_name": "ScienceDaily Energy Tech"
+  },
+  {
+    "slug": "oxford-breakthrough-challenges-fundamental-rule-of-solar-ene-523d61",
+    "title": "Oxford Breakthrough Challenges Fundamental Rule of Solar Energy Physics",
+    "summary": "Researchers at Oxford discovered an unusual semiconductor that absorbs sunlight while cutting electrical charge loss by 75%, challenging solar physics.",
+    "url": "/articles/oxford-breakthrough-challenges-fundamental-rule-of-solar-ene-523d61/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/0e97f2f8235e.jpg",
+    "published_at": "2026-12-03T03:23:42Z",
     "source_name": "ScienceDaily Energy Tech"
   }
 ]

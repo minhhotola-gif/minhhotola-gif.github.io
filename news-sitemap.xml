@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:28:54Z</news:publication_date>
+      <news:title>Escaped Tiger Captured After Eight-Day Hunt in India Leaves Two Dead</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:15:47Z</news:publication_date>
+      <news:title>Former Commerce Official Warns Nvidia Chip Smuggling Endangers US AI Dominance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/how-to-choose-a-privacy-first-mesh-wi-fi-router-for-remote-w-4acc3b/</loc>
     <news:news>
       <news:publication>
@@ -64,28 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T12:40:39Z</news:publication_date>
       <news:title>State Digital Infrastructure Strains as Hackers Weaponize AI Against Public Services</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/how-author-elizabeth-gilbert-uses-radical-self-love-to-silen-b80f26/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:00:00Z</news:publication_date>
-      <news:title>How Author Elizabeth Gilbert Uses Radical Self-Love to Silence Inner Doubt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/cvs-plans-massive-corporate-split-what-it-means-for-your-fam-5e38b3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:41:41Z</news:publication_date>
-      <news:title>CVS Plans Massive Corporate Split: What It Means for Your Family Budget and Health Insurance</news:title>
     </news:news>
   </url>
 </urlset>
