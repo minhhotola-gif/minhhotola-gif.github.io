@@ -1,5 +1,35 @@
 [
   {
+    "slug": "ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd",
+    "title": "Ski Guide Negligence Claimed in Historic California Avalanche Tragedy",
+    "summary": "The family of a skier killed in California's deadliest avalanche in decades is suing guides, alleging ignored warnings.",
+    "url": "/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-14T13:54:14Z",
+    "source_name": "CBS News US"
+  },
+  {
+    "slug": "new-material-could-cut-your-home-computer-s-energy-use-and-l-689602",
+    "title": "New Material Could Cut Your Home Computer's Energy Use and Lower Electric Bills",
+    "summary": "Stanford researchers discover microscopic wires that outperform copper, paving the way for more energy-efficient computers that could reduce household power consumption.",
+    "url": "/articles/new-material-could-cut-your-home-computer-s-energy-use-and-l-689602/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/f599fccfd5ef.jpg",
+    "published_at": "2026-12-14T11:31:17Z",
+    "source_name": "ScienceDaily Energy Tech"
+  },
+  {
+    "slug": "state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f",
+    "title": "State Cyberattacks Expose Vulnerabilities in Critical US Public Sector Infrastructure",
+    "summary": "Recent cyberattacks targeting state unemployment systems highlight growing infrastructure vulnerabilities, according to a new NPR Technology report.",
+    "url": "/articles/state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f/",
+    "category": "tech-ai",
+    "image": "/assets/images/dbce6d70af88.jpg",
+    "published_at": "2026-12-14T09:22:35Z",
+    "source_name": "NPR Technology"
+  },
+  {
     "slug": "escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4",
     "title": "Escaped Tiger Captured After Eight-Day Hunt in India Leaves Two Dead",
     "summary": "An escaped tiger responsible for two deaths has been captured after an eight-day search in an Indian forest and transferred to a wildlife rescue center.",
@@ -35,7 +65,7 @@
     "summary": "A federal judge has ordered a historic D.C. golf course and park to remain open indefinitely, blocking proposed championship-style overhauls.",
     "url": "/articles/federal-judge-halts-trump-overhaul-and-keeps-historic-d-c-go-4a5b0a/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/effd4b056f2c.jpg",
     "published_at": "2026-12-13T05:25:57Z",
     "source_name": "CBS News US"
   },
@@ -57,6 +87,16 @@
     "category": "money-economy",
     "image": "/assets/images/815e3a93031b.jpg",
     "published_at": "2026-12-12T18:00:01Z",
+    "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b",
+    "title": "Pimco Strategist Outlines Bond ETF Strategy to Combat Stock Market Turmoil",
+    "summary": "BrightLife Wire investigates Pimco's playbook for market volatility, highlighting the strategic role of high-yield fixed income exchange-traded funds.",
+    "url": "/articles/pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-12T16:00:01Z",
     "source_name": "CNBC Finance"
   },
   {

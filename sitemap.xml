@@ -2,63 +2,81 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://brightlifewire.live/</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/about.html</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/editorial-policy.html</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/privacy.html</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/dmca.html</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/tech-ai/</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/money-economy/</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/health-wellness/</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/home-energy-prep/</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/us-daily/</loc>
-    <lastmod>2026-12-13T23:46:48Z</lastmod>
+    <lastmod>2026-12-14T14:00:17Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/</loc>
+    <lastmod>2026-12-14T13:58:45Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/new-material-could-cut-your-home-computer-s-energy-use-and-l-689602/</loc>
+    <lastmod>2026-12-14T13:58:39Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f/</loc>
+    <lastmod>2026-12-14T13:58:23Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/articles/escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4/</loc>
@@ -93,6 +111,12 @@
   <url>
     <loc>https://brightlifewire.live/articles/janus-henderson-warns-of-fed-dilemma-and-potential-bull-mark-3f4388/</loc>
     <lastmod>2026-12-13T06:25:16Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b/</loc>
+    <lastmod>2026-12-14T13:58:33Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

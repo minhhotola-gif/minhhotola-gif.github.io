@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:54:14Z</news:publication_date>
+      <news:title>Ski Guide Negligence Claimed in Historic California Avalanche Tragedy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/new-material-could-cut-your-home-computer-s-energy-use-and-l-689602/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:31:17Z</news:publication_date>
+      <news:title>New Material Could Cut Your Home Computer's Energy Use and Lower Electric Bills</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:22:35Z</news:publication_date>
+      <news:title>State Cyberattacks Expose Vulnerabilities in Critical US Public Sector Infrastructure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4/</loc>
     <news:news>
       <news:publication>
@@ -67,6 +100,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://brightlifewire.live/articles/pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:00:01Z</news:publication_date>
+      <news:title>Pimco Strategist Outlines Bond ETF Strategy to Combat Stock Market Turmoil</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9/</loc>
     <news:news>
       <news:publication>
@@ -75,17 +119,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T14:11:34Z</news:publication_date>
       <news:title>Best Password Managers and Passkey Workflows for US Households in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/state-digital-infrastructure-strains-as-hackers-weaponize-ai-28c596/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:40:39Z</news:publication_date>
-      <news:title>State Digital Infrastructure Strains as Hackers Weaponize AI Against Public Services</news:title>
     </news:news>
   </url>
 </urlset>
