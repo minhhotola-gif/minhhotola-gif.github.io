@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:25:43Z</news:publication_date>
+      <news:title>Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:14:05Z</news:publication_date>
+      <news:title>Restricted Nvidia AI Processors Fuel Chinese Defense Projects Despite Export Bans</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:15:01Z</news:publication_date>
+      <news:title>Microsoft President Brad Smith Addresses Growing Warnings Over Artificial Intelligence Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:30:00Z</news:publication_date>
+      <news:title>China's Persistent Economic Slowdown Reflects Global Manufacturing Pressures</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T14:33:06Z</news:publication_date>
+      <news:title>Sci-Fi Tech Becomes Reality: How Cosmic Sensors Are Tracking Drought</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/</loc>
     <news:news>
       <news:publication>
@@ -53,72 +108,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T12:15:47Z</news:publication_date>
       <news:title>Former Commerce Official Warns Nvidia Chip Smuggling Endangers US AI Dominance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/how-to-choose-a-privacy-first-mesh-wi-fi-router-for-remote-w-4acc3b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:25:37Z</news:publication_date>
-      <news:title>How to Choose a Privacy-First Mesh Wi-Fi Router for Remote Work and Smart Homes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/federal-judge-halts-trump-overhaul-and-keeps-historic-d-c-go-4a5b0a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T05:25:57Z</news:publication_date>
-      <news:title>Federal Judge Halts Trump Overhaul and Keeps Historic D.C. Golf Course Open</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/maryland-declares-emergency-as-payroll-cyber-threats-target--277cbd/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T22:33:44Z</news:publication_date>
-      <news:title>Maryland Declares Emergency As Payroll Cyber Threats Target State Systems</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/janus-henderson-warns-of-fed-dilemma-and-potential-bull-mark-3f4388/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:00:01Z</news:publication_date>
-      <news:title>Janus Henderson Warns of Fed Dilemma and Potential Bull Market Dangers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:00:01Z</news:publication_date>
-      <news:title>Pimco Strategist Outlines Bond ETF Strategy to Combat Stock Market Turmoil</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:11:34Z</news:publication_date>
-      <news:title>Best Password Managers and Passkey Workflows for US Households in 2026</news:title>
     </news:news>
   </url>
 </urlset>

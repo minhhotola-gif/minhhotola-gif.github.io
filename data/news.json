@@ -1,5 +1,55 @@
 [
   {
+    "slug": "local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940",
+    "title": "Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off",
+    "summary": "Compare local AI PCs and cloud AI subscriptions to see which option saves US consumers money over time. Read our expert buying guide to decide.",
+    "url": "/articles/local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940/",
+    "category": "tech-ai",
+    "image": "/assets/images/c5ab24cc97e6.jpg",
+    "published_at": "2026-12-15T11:25:43Z",
+    "source_name": "BrightLife Wire Consumer Desk"
+  },
+  {
+    "slug": "restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9",
+    "title": "Restricted Nvidia AI Processors Fuel Chinese Defense Projects Despite Export Bans",
+    "summary": "A new investigation reveals that advanced Nvidia microprocessors, barred from export to China, are actively powering national defense initiatives.",
+    "url": "/articles/restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-15T11:14:05Z",
+    "source_name": "CBS News US"
+  },
+  {
+    "slug": "microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea",
+    "title": "Microsoft President Brad Smith Addresses Growing Warnings Over Artificial Intelligence Risks",
+    "summary": "Microsoft President Brad Smith recently discussed stark warnings regarding artificial intelligence risks in an interview with NPR Technology.",
+    "url": "/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/",
+    "category": "tech-ai",
+    "image": "/assets/images/63f97712e52c.jpg",
+    "published_at": "2026-12-15T09:15:01Z",
+    "source_name": "NPR Technology"
+  },
+  {
+    "slug": "china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b",
+    "title": "China's Persistent Economic Slowdown Reflects Global Manufacturing Pressures",
+    "summary": "November economic data from China reveals ongoing investment and retail slumps, highlighting broader challenges for the world's second-largest economy.",
+    "url": "/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-15T03:30:00Z",
+    "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601",
+    "title": "Sci-Fi Tech Becomes Reality: How Cosmic Sensors Are Tracking Drought",
+    "summary": "BrightLife Wire investigates new cosmic ray neutron sensors measuring soil moisture to aid drought recovery and wildfire management.",
+    "url": "/articles/sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601/",
+    "category": "health-wellness",
+    "image": "/assets/images/c2e2bfedb79e.jpg",
+    "published_at": "2026-12-14T14:33:06Z",
+    "source_name": "NPR Health"
+  },
+  {
     "slug": "ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd",
     "title": "Ski Guide Negligence Claimed in Historic California Avalanche Tragedy",
     "summary": "The family of a skier killed in California's deadliest avalanche in decades is suing guides, alleging ignored warnings.",
@@ -227,6 +277,16 @@
     "category": "home-energy-prep",
     "image": "/assets/images/0e97f2f8235e.jpg",
     "published_at": "2026-12-03T03:23:42Z",
+    "source_name": "ScienceDaily Energy Tech"
+  },
+  {
+    "slug": "tiny-uv-light-chip-breakthrough-could-shrink-quantum-compute-874180",
+    "title": "Tiny UV Light Chip Breakthrough Could Shrink Quantum Computers and Smart Sensors",
+    "summary": "A newly developed microscopic UV light device could soon pave the way for smaller quantum computers, atomic clocks, and advanced environmental sensors in your home.",
+    "url": "/articles/tiny-uv-light-chip-breakthrough-could-shrink-quantum-compute-874180/",
+    "category": "home-energy-prep",
+    "image": "",
+    "published_at": "2026-11-27T03:22:20Z",
     "source_name": "ScienceDaily Energy Tech"
   }
 ]
