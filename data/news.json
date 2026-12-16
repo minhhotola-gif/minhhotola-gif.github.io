@@ -5,7 +5,7 @@
     "summary": "Compare high-yield savings accounts and Treasury bills to maximize your cash returns safely. Learn about taxes, liquidity, and current US yields.",
     "url": "/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/1f34653b1a0c.jpg",
     "published_at": "2026-12-16T05:55:39Z",
     "source_name": "BrightLife Wire Consumer Desk"
   },
@@ -15,7 +15,7 @@
     "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield months after an initial dismissal.",
     "url": "/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/e5f673d2a96b.jpg",
     "published_at": "2026-12-16T05:02:25Z",
     "source_name": "CBS News US"
   },
@@ -25,7 +25,7 @@
     "summary": "New York Fed President Williams signals potential interest rate hikes ahead, pointing to artificial intelligence and ongoing economic shifts.",
     "url": "/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/95966ae5903f.jpg",
     "published_at": "2026-12-15T20:34:26Z",
     "source_name": "CNBC Finance"
   },
@@ -45,7 +45,7 @@
     "summary": "A new investigation reveals that advanced Nvidia microprocessors, barred from export to China, are actively powering national defense initiatives.",
     "url": "/articles/restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/661bb34ccf5f.jpg",
     "published_at": "2026-12-15T11:14:05Z",
     "source_name": "CBS News US"
   },
@@ -300,6 +300,16 @@
     "source_name": "NPR News"
   },
   {
+    "slug": "berkeley-voters-double-down-on-public-health-approving-histo-55d096",
+    "title": "Berkeley Voters Double Down on Public Health, Approving Historic Soda Tax Hike",
+    "summary": "Berkeley voters recently approved a measure to double their existing tax on sugary beverages, bucking broader economic trends.",
+    "url": "/articles/berkeley-voters-double-down-on-public-health-approving-histo-55d096/",
+    "category": "health-wellness",
+    "image": "/assets/images/370147fa3242.jpg",
+    "published_at": "2026-12-10T10:00:00Z",
+    "source_name": "NPR Health"
+  },
+  {
     "slug": "breakthrough-microchip-transforms-single-laser-light-into-mu-ba7328",
     "title": "Breakthrough Microchip Transforms Single Laser Light Into Multiple Colors",
     "summary": "Researchers develop a tiny chip that reliably converts a single laser color into three new frequencies, solving a major physics challenge.",
@@ -335,7 +345,7 @@
     "summary": "A newly developed microscopic UV light device could soon pave the way for smaller quantum computers, atomic clocks, and advanced environmental sensors in your home.",
     "url": "/articles/tiny-uv-light-chip-breakthrough-could-shrink-quantum-compute-874180/",
     "category": "home-energy-prep",
-    "image": "",
+    "image": "/assets/images/47c707db458b.jpg",
     "published_at": "2026-11-27T03:22:20Z",
     "source_name": "ScienceDaily Energy Tech"
   },

@@ -88,48 +88,4 @@
       <news:title>Persistent NemesIIS Exploits Highlight Deep Vulnerabilities in Enterprise Windows Infrastructure</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:33:06Z</news:publication_date>
-      <news:title>Sci-Fi Tech Becomes Reality: How Cosmic Sensors Are Tracking Drought</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:54:14Z</news:publication_date>
-      <news:title>Ski Guide Negligence Claimed in Historic California Avalanche Tragedy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/new-material-could-cut-your-home-computer-s-energy-use-and-l-689602/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:31:17Z</news:publication_date>
-      <news:title>New Material Could Cut Your Home Computer's Energy Use and Lower Electric Bills</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:22:35Z</news:publication_date>
-      <news:title>State Cyberattacks Expose Vulnerabilities in Critical US Public Sector Infrastructure</news:title>
-    </news:news>
-  </url>
 </urlset>
