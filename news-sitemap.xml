@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:55:39Z</news:publication_date>
+      <news:title>High-Yield Savings Accounts vs. Treasury Bills: Where US Savers Earn More Safely</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:02:25Z</news:publication_date>
+      <news:title>Actor Timothy Busfield Faces Refiled Child Sexual Abuse Charges in New Mexico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:34:26Z</news:publication_date>
+      <news:title>New York Fed Chief Williams Hints at Further Rate Hikes Driven by AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940/</loc>
     <news:news>
       <news:publication>
@@ -45,6 +78,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://brightlifewire.live/articles/persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:38:06Z</news:publication_date>
+      <news:title>Persistent NemesIIS Exploits Highlight Deep Vulnerabilities in Enterprise Windows Infrastructure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601/</loc>
     <news:news>
       <news:publication>
@@ -86,28 +130,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T09:22:35Z</news:publication_date>
       <news:title>State Cyberattacks Expose Vulnerabilities in Critical US Public Sector Infrastructure</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:28:54Z</news:publication_date>
-      <news:title>Escaped Tiger Captured After Eight-Day Hunt in India Leaves Two Dead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:15:47Z</news:publication_date>
-      <news:title>Former Commerce Official Warns Nvidia Chip Smuggling Endangers US AI Dominance</news:title>
     </news:news>
   </url>
 </urlset>

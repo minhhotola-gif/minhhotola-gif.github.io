@@ -1,5 +1,35 @@
 [
   {
+    "slug": "high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f",
+    "title": "High-Yield Savings Accounts vs. Treasury Bills: Where US Savers Earn More Safely",
+    "summary": "Compare high-yield savings accounts and Treasury bills to maximize your cash returns safely. Learn about taxes, liquidity, and current US yields.",
+    "url": "/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-16T05:55:39Z",
+    "source_name": "BrightLife Wire Consumer Desk"
+  },
+  {
+    "slug": "actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495",
+    "title": "Actor Timothy Busfield Faces Refiled Child Sexual Abuse Charges in New Mexico",
+    "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield months after an initial dismissal.",
+    "url": "/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-16T05:02:25Z",
+    "source_name": "CBS News US"
+  },
+  {
+    "slug": "new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a",
+    "title": "New York Fed Chief Williams Hints at Further Rate Hikes Driven by AI",
+    "summary": "New York Fed President Williams signals potential interest rate hikes ahead, pointing to artificial intelligence and ongoing economic shifts.",
+    "url": "/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-15T20:34:26Z",
+    "source_name": "CNBC Finance"
+  },
+  {
     "slug": "local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940",
     "title": "Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off",
     "summary": "Compare local AI PCs and cloud AI subscriptions to see which option saves US consumers money over time. Read our expert buying guide to decide.",
@@ -35,9 +65,19 @@
     "summary": "November economic data from China reveals ongoing investment and retail slumps, highlighting broader challenges for the world's second-largest economy.",
     "url": "/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/a8e5035bcf93.jpg",
     "published_at": "2026-12-15T03:30:00Z",
     "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d",
+    "title": "Persistent NemesIIS Exploits Highlight Deep Vulnerabilities in Enterprise Windows Infrastructure",
+    "summary": "Recent findings reveal that the critical NemesIIS security flaw continues to see heavy exploitation, underscoring ongoing enterprise patching challenges.",
+    "url": "/articles/persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-14T21:38:06Z",
+    "source_name": "Ars Technica"
   },
   {
     "slug": "sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601",
@@ -145,7 +185,7 @@
     "summary": "BrightLife Wire investigates Pimco's playbook for market volatility, highlighting the strategic role of high-yield fixed income exchange-traded funds.",
     "url": "/articles/pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/487469f8e97e.jpg",
     "published_at": "2026-12-12T16:00:01Z",
     "source_name": "CNBC Finance"
   },
@@ -197,6 +237,16 @@
     "category": "health-wellness",
     "image": "/assets/images/9c35bee42b1b.jpg",
     "published_at": "2026-12-11T09:38:22Z",
+    "source_name": "NPR Health"
+  },
+  {
+    "slug": "va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184",
+    "title": "VA Electronic Health Record Overhaul Price Tag Surges, Putting Oracle Under Fire",
+    "summary": "Oracle's Larry Ellison faced a House committee regarding soaring costs for the VA electronic health records modernization contract.",
+    "url": "/articles/va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184/",
+    "category": "health-wellness",
+    "image": "/assets/images/960f321e7790.jpg",
+    "published_at": "2026-12-10T23:03:20Z",
     "source_name": "NPR Health"
   },
   {
@@ -287,6 +337,16 @@
     "category": "home-energy-prep",
     "image": "",
     "published_at": "2026-11-27T03:22:20Z",
+    "source_name": "ScienceDaily Energy Tech"
+  },
+  {
+    "slug": "why-u-s-grid-expansion-is-failing-to-meet-surging-electricit-a113b4",
+    "title": "Why U.S. Grid Expansion Is Failing to Meet Surging Electricity Demand",
+    "summary": "America is building just 10% of the high-voltage power lines it needs, driven by regulatory hurdles and rising demand from data centers and EVs.",
+    "url": "/articles/why-u-s-grid-expansion-is-failing-to-meet-surging-electricit-a113b4/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/311ebe7b1636.jpg",
+    "published_at": "2026-11-24T04:30:23Z",
     "source_name": "ScienceDaily Energy Tech"
   }
 ]
