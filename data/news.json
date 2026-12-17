@@ -1,5 +1,35 @@
 [
   {
+    "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
+    "title": "Jeanine Pirro Criticizes Major Banks Over Trump Debanking Claims",
+    "summary": "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for debanking practices while noting current legal limitations.",
+    "url": "/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-16T23:48:39Z",
+    "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Giving Families AI Controls",
+    "summary": "Google reaches a massive $1 billion settlement with the FTC over children's privacy violations, introducing new AI controls for parents and schools.",
+    "url": "/articles/google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-16T23:19:17Z",
+    "source_name": "NPR Technology"
+  },
+  {
+    "slug": "state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db",
+    "title": "State Department Cable Flags Massive Nvidia Chip Diversion Ahead of Senate Hearing",
+    "summary": "A newly revealed diplomatic cable warns of systemic high-end semiconductor diversion to China, complicating ongoing US trade and export policy debates.",
+    "url": "/articles/state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db/",
+    "category": "us-daily",
+    "image": "/assets/images/9dbb9a760d24.jpg",
+    "published_at": "2026-12-16T23:18:44Z",
+    "source_name": "CBS News US"
+  },
+  {
     "slug": "high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f",
     "title": "High-Yield Savings Accounts vs. Treasury Bills: Where US Savers Earn More Safely",
     "summary": "Compare high-yield savings accounts and Treasury bills to maximize your cash returns safely. Learn about taxes, liquidity, and current US yields.",
@@ -75,7 +105,7 @@
     "summary": "Recent findings reveal that the critical NemesIIS security flaw continues to see heavy exploitation, underscoring ongoing enterprise patching challenges.",
     "url": "/articles/persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d/",
     "category": "tech-ai",
-    "image": "",
+    "image": "/assets/images/03df926a43d2.jpg",
     "published_at": "2026-12-14T21:38:06Z",
     "source_name": "Ars Technica"
   },
@@ -357,6 +387,16 @@
     "category": "home-energy-prep",
     "image": "/assets/images/311ebe7b1636.jpg",
     "published_at": "2026-11-24T04:30:23Z",
+    "source_name": "ScienceDaily Energy Tech"
+  },
+  {
+    "slug": "vitamin-b12-powers-breakthrough-in-sustainable-rechargeable--4bc39c",
+    "title": "Vitamin B12 Powers Breakthrough in Sustainable Rechargeable Battery Design",
+    "summary": "Researchers have developed a sustainable rechargeable battery using vitamin B12, paving the way for safer, eco-friendly energy storage alternatives.",
+    "url": "/articles/vitamin-b12-powers-breakthrough-in-sustainable-rechargeable--4bc39c/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/2c8cca5a07fa.jpg",
+    "published_at": "2026-11-18T12:26:20Z",
     "source_name": "ScienceDaily Energy Tech"
   }
 ]

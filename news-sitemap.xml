@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:48:39Z</news:publication_date>
+      <news:title>Jeanine Pirro Criticizes Major Banks Over Trump Debanking Claims</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:19:17Z</news:publication_date>
+      <news:title>Google Agrees to Record $1 Billion FTC Settlement Giving Families AI Controls</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:18:44Z</news:publication_date>
+      <news:title>State Department Cable Flags Massive Nvidia Chip Diversion Ahead of Senate Hearing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/</loc>
     <news:news>
       <news:publication>
@@ -75,17 +108,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T03:30:00Z</news:publication_date>
       <news:title>China's Persistent Economic Slowdown Reflects Global Manufacturing Pressures</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:38:06Z</news:publication_date>
-      <news:title>Persistent NemesIIS Exploits Highlight Deep Vulnerabilities in Enterprise Windows Infrastructure</news:title>
     </news:news>
   </url>
 </urlset>
