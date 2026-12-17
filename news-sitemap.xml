@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:00:01Z</news:publication_date>
+      <news:title>Why Emerging Cybersecurity Startups Are Winning the War Against AI Hackers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/american-life-expectancy-rebounds-completely-to-reach-histor-4949bf/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:24:27Z</news:publication_date>
+      <news:title>American Life Expectancy Rebounds Completely to Reach Historic High</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47/</loc>
     <news:news>
       <news:publication>
@@ -108,39 +130,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T20:34:26Z</news:publication_date>
       <news:title>New York Fed Chief Williams Hints at Further Rate Hikes Driven by AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:25:43Z</news:publication_date>
-      <news:title>Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:14:05Z</news:publication_date>
-      <news:title>Restricted Nvidia AI Processors Fuel Chinese Defense Projects Despite Export Bans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:15:01Z</news:publication_date>
-      <news:title>Microsoft President Brad Smith Addresses Growing Warnings Over Artificial Intelligence Risks</news:title>
     </news:news>
   </url>
 </urlset>

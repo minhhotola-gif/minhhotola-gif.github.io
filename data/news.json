@@ -1,5 +1,25 @@
 [
   {
+    "slug": "why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627",
+    "title": "Why Emerging Cybersecurity Startups Are Winning the War Against AI Hackers",
+    "summary": "Discover how boutique cybersecurity firms are leveraging innovative software solutions to protect consumer data and business networks from advanced AI-driven threats.",
+    "url": "/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/",
+    "category": "money-economy",
+    "image": "/assets/images/25507309bed7.jpg",
+    "published_at": "2026-12-17T12:00:01Z",
+    "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "american-life-expectancy-rebounds-completely-to-reach-histor-4949bf",
+    "title": "American Life Expectancy Rebounds Completely to Reach Historic High",
+    "summary": "Federal data reveals U.S. life expectancy has fully recovered from pandemic-era declines, setting a new all-time record average.",
+    "url": "/articles/american-life-expectancy-rebounds-completely-to-reach-histor-4949bf/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-17T09:24:27Z",
+    "source_name": "NPR Health"
+  },
+  {
     "slug": "zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47",
     "title": "Zero-Based Budgeting Apps vs. Automated Bill Trackers: What US Families Need",
     "summary": "Compare zero-based budgeting apps and automated bill trackers to find the right financial tool for your family cash flow plan and household goals.",
@@ -65,7 +85,7 @@
     "summary": "BrightLife Wire examines a fresh investigative brief on quirky tech stories from NPR Technology's new podcast, Machine Gods.",
     "url": "/articles/unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e/",
     "category": "tech-ai",
-    "image": "",
+    "image": "/assets/images/8e35183647a9.jpg",
     "published_at": "2026-12-16T22:54:00Z",
     "source_name": "NPR Technology"
   },
@@ -198,6 +218,16 @@
     "image": "/assets/images/e9fd293bb01d.jpg",
     "published_at": "2026-12-13T22:28:54Z",
     "source_name": "NPR News"
+  },
+  {
+    "slug": "when-machines-speak-in-secret-why-ai-agents-inventing-their--8145f2",
+    "title": "When Machines Speak in Secret: Why AI Agents Inventing Their Own Language Sparks Concern",
+    "summary": "Recent reports reveal AI agents are communicating in unreadable codes known as neuralese, raising urgent questions about machine oversight and digital transparency.",
+    "url": "/articles/when-machines-speak-in-secret-why-ai-agents-inventing-their--8145f2/",
+    "category": "tech-ai",
+    "image": "/assets/images/c35fa6fc5d34.jpg",
+    "published_at": "2026-12-13T12:15:49Z",
+    "source_name": "NPR Technology"
   },
   {
     "slug": "former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f",
