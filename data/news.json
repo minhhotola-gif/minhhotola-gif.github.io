@@ -1,11 +1,41 @@
 [
   {
+    "slug": "zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47",
+    "title": "Zero-Based Budgeting Apps vs. Automated Bill Trackers: What US Families Need",
+    "summary": "Compare zero-based budgeting apps and automated bill trackers to find the right financial tool for your family cash flow plan and household goals.",
+    "url": "/articles/zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-17T05:47:02Z",
+    "source_name": "BrightLife Wire Consumer Desk"
+  },
+  {
+    "slug": "trump-blocks-epstein-files-release-with-late-night-veto-ecd00c",
+    "title": "Trump Blocks Epstein Files Release With Late-Night Veto",
+    "summary": "President Trump vetoes bipartisan legislation requiring the release of remaining Justice Department Jeffrey Epstein files just before the deadline.",
+    "url": "/articles/trump-blocks-epstein-files-release-with-late-night-veto-ecd00c/",
+    "category": "us-daily",
+    "image": "/assets/images/674582322e82.jpg",
+    "published_at": "2026-12-17T05:41:25Z",
+    "source_name": "CBS News US"
+  },
+  {
+    "slug": "main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126",
+    "title": "Main Street Takes a Gamble: How Small Businesses Use Prediction Markets to Hedge Risk",
+    "summary": "Discover how US small businesses are turning to prediction markets to manage operational risks, and what it means for your local economy and budget.",
+    "url": "/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-17T05:07:40Z",
+    "source_name": "CNBC Finance"
+  },
+  {
     "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
     "title": "Jeanine Pirro Criticizes Major Banks Over Trump Debanking Claims",
     "summary": "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for debanking practices while noting current legal limitations.",
     "url": "/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/ed2c507c437c.jpg",
     "published_at": "2026-12-16T23:48:39Z",
     "source_name": "CNBC Finance"
   },
@@ -15,7 +45,7 @@
     "summary": "Google reaches a massive $1 billion settlement with the FTC over children's privacy violations, introducing new AI controls for parents and schools.",
     "url": "/articles/google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8/",
     "category": "tech-ai",
-    "image": "",
+    "image": "/assets/images/ab4da2f670d6.jpg",
     "published_at": "2026-12-16T23:19:17Z",
     "source_name": "NPR Technology"
   },
@@ -28,6 +58,16 @@
     "image": "/assets/images/9dbb9a760d24.jpg",
     "published_at": "2026-12-16T23:18:44Z",
     "source_name": "CBS News US"
+  },
+  {
+    "slug": "unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e",
+    "title": "Unpacking the Quirky Side of Silicon Valley with Kevin Roose and Casey Newton",
+    "summary": "BrightLife Wire examines a fresh investigative brief on quirky tech stories from NPR Technology's new podcast, Machine Gods.",
+    "url": "/articles/unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-16T22:54:00Z",
+    "source_name": "NPR Technology"
   },
   {
     "slug": "high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f",
@@ -125,7 +165,7 @@
     "summary": "The family of a skier killed in California's deadliest avalanche in decades is suing guides, alleging ignored warnings.",
     "url": "/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/09dab8baf466.jpg",
     "published_at": "2026-12-14T13:54:14Z",
     "source_name": "CBS News US"
   },
@@ -337,6 +377,16 @@
     "category": "health-wellness",
     "image": "/assets/images/370147fa3242.jpg",
     "published_at": "2026-12-10T10:00:00Z",
+    "source_name": "NPR Health"
+  },
+  {
+    "slug": "how-neural-plasticity-therapies-are-changing-chronic-pain-tr-f5caad",
+    "title": "How Neural Plasticity Therapies Are Changing Chronic Pain Treatment",
+    "summary": "Recent research reveals that retraining neural pathways may help chronic back pain sufferers by shifting the brain away from a punishment-learning state.",
+    "url": "/articles/how-neural-plasticity-therapies-are-changing-chronic-pain-tr-f5caad/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-09T21:40:10Z",
     "source_name": "NPR Health"
   },
   {

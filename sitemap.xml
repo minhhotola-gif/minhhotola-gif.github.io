@@ -2,63 +2,81 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://brightlifewire.live/</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/about.html</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/editorial-policy.html</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/privacy.html</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/dmca.html</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/tech-ai/</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/money-economy/</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/health-wellness/</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/home-energy-prep/</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/us-daily/</loc>
-    <lastmod>2026-12-17T00:01:38Z</lastmod>
+    <lastmod>2026-12-17T05:48:12Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47/</loc>
+    <lastmod>2026-12-17T05:47:02Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/trump-blocks-epstein-files-release-with-late-night-veto-ecd00c/</loc>
+    <lastmod>2026-12-17T05:46:51Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/</loc>
+    <lastmod>2026-12-17T05:46:41Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/</loc>
@@ -75,6 +93,12 @@
   <url>
     <loc>https://brightlifewire.live/articles/state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db/</loc>
     <lastmod>2026-12-17T00:00:48Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e/</loc>
+    <lastmod>2026-12-17T05:46:38Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -261,6 +285,12 @@
   <url>
     <loc>https://brightlifewire.live/articles/berkeley-voters-double-down-on-public-health-approving-histo-55d096/</loc>
     <lastmod>2026-12-16T17:10:18Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/how-neural-plasticity-therapies-are-changing-chronic-pain-tr-f5caad/</loc>
+    <lastmod>2026-12-17T05:46:44Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

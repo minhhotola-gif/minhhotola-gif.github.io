@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T05:47:02Z</news:publication_date>
+      <news:title>Zero-Based Budgeting Apps vs. Automated Bill Trackers: What US Families Need</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/trump-blocks-epstein-files-release-with-late-night-veto-ecd00c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T05:41:25Z</news:publication_date>
+      <news:title>Trump Blocks Epstein Files Release With Late-Night Veto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T05:07:40Z</news:publication_date>
+      <news:title>Main Street Takes a Gamble: How Small Businesses Use Prediction Markets to Hedge Risk</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/</loc>
     <news:news>
       <news:publication>
@@ -31,6 +64,17 @@
       </news:publication>
       <news:publication_date>2026-12-16T23:18:44Z</news:publication_date>
       <news:title>State Department Cable Flags Massive Nvidia Chip Diversion Ahead of Senate Hearing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:54:00Z</news:publication_date>
+      <news:title>Unpacking the Quirky Side of Silicon Valley with Kevin Roose and Casey Newton</news:title>
     </news:news>
   </url>
   <url>
@@ -97,17 +141,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T09:15:01Z</news:publication_date>
       <news:title>Microsoft President Brad Smith Addresses Growing Warnings Over Artificial Intelligence Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:30:00Z</news:publication_date>
-      <news:title>China's Persistent Economic Slowdown Reflects Global Manufacturing Pressures</news:title>
     </news:news>
   </url>
 </urlset>
