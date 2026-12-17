@@ -2,63 +2,75 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://brightlifewire.live/</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/about.html</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/editorial-policy.html</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/privacy.html</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/dmca.html</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/tech-ai/</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/money-economy/</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/health-wellness/</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/home-energy-prep/</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/us-daily/</loc>
-    <lastmod>2026-12-17T19:02:27Z</lastmod>
+    <lastmod>2026-12-17T23:37:43Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/</loc>
+    <lastmod>2026-12-17T23:36:49Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a/</loc>
+    <lastmod>2026-12-17T23:36:58Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</loc>
@@ -69,6 +81,12 @@
   <url>
     <loc>https://brightlifewire.live/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/</loc>
     <lastmod>2026-12-17T18:59:37Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/</loc>
+    <lastmod>2026-12-17T23:36:51Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -343,6 +361,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://brightlifewire.live/articles/navigating-affordable-care-act-marketplaces-amid-evolving-us-8d8544/</loc>
+    <lastmod>2026-12-17T23:36:54Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/how-a-new-physics-theory-solves-a-decades-old-nuclear-fusion-5e4acc/</loc>
     <lastmod>2026-12-13T06:25:20Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -369,6 +393,12 @@
   <url>
     <loc>https://brightlifewire.live/articles/vitamin-b12-powers-breakthrough-in-sustainable-rechargeable--4bc39c/</loc>
     <lastmod>2026-12-17T00:00:43Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/room-temperature-superconductivity-may-face-a-different-obst-70ad0d/</loc>
+    <lastmod>2026-12-17T23:36:56Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

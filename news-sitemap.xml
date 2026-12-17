@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://brightlifewire.live/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:24:30Z</news:publication_date>
+      <news:title>EU Hits TikTok With Massive $2 Billion Fine Over Addictive Algorithm Mechanics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:00:00Z</news:publication_date>
+      <news:title>Nvidia's Internal Shipping Restrictions Differ From Federal Trade Blacklists</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</loc>
     <news:news>
       <news:publication>
@@ -20,6 +42,17 @@
       </news:publication>
       <news:publication_date>2026-12-17T16:27:31Z</news:publication_date>
       <news:title>Federal Reserve Officials Weigh Artificial Intelligence As A Complex New Economic Price Pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BrightLife Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:30:01Z</news:publication_date>
+      <news:title>JPMorgan Equips Wealth Advisors With Dozens of Specialized AI Agents</news:title>
     </news:news>
   </url>
   <url>
@@ -163,17 +196,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T05:02:25Z</news:publication_date>
       <news:title>Actor Timothy Busfield Faces Refiled Child Sexual Abuse Charges in New Mexico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightlifewire.live/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>BrightLife Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:34:26Z</news:publication_date>
-      <news:title>New York Fed Chief Williams Hints at Further Rate Hikes Driven by AI</news:title>
     </news:news>
   </url>
 </urlset>

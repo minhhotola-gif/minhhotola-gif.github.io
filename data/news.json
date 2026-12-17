@@ -1,5 +1,25 @@
 [
   {
+    "slug": "eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7",
+    "title": "EU Hits TikTok With Massive $2 Billion Fine Over Addictive Algorithm Mechanics",
+    "summary": "The European Union penalizes TikTok with a historic fine under digital services laws, targeting the platform's addictive design and user engagement mechanisms.",
+    "url": "/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-17T23:24:30Z",
+    "source_name": "NPR Technology"
+  },
+  {
+    "slug": "nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a",
+    "title": "Nvidia's Internal Shipping Restrictions Differ From Federal Trade Blacklists",
+    "summary": "Recent discussions highlight how voluntary chipmaker restrictions differ from strict government export controls, carrying vastly different legal risks.",
+    "url": "/articles/nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a/",
+    "category": "us-daily",
+    "image": "/assets/images/43280e36d8b4.jpg",
+    "published_at": "2026-12-17T23:00:00Z",
+    "source_name": "CBS News US"
+  },
+  {
     "slug": "justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4",
     "title": "Justice Department Vows Legal Fight Over New Bill to Release More Epstein Files",
     "summary": "The DOJ plans to challenge legislation aimed at forcing the disclosure of additional Jeffrey Epstein documents, according to recent reports.",
@@ -20,6 +40,16 @@
     "source_name": "CNBC Finance"
   },
   {
+    "slug": "jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28",
+    "title": "JPMorgan Equips Wealth Advisors With Dozens of Specialized AI Agents",
+    "summary": "JPMorgan is deploying over 25 AI agents to each wealth advisor to streamline services for ultra-rich clients, according to CNBC Finance.",
+    "url": "/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/",
+    "category": "money-economy",
+    "image": "/assets/images/cc62cc1447e8.jpg",
+    "published_at": "2026-12-17T14:30:01Z",
+    "source_name": "CNBC Finance"
+  },
+  {
     "slug": "why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627",
     "title": "Why Emerging Cybersecurity Startups Are Winning the War Against AI Hackers",
     "summary": "Discover how boutique cybersecurity firms are leveraging innovative software solutions to protect consumer data and business networks from advanced AI-driven threats.",
@@ -35,7 +65,7 @@
     "summary": "Four states are utilizing longstanding laws to address emerging artificial intelligence risks, according to recent reporting from NPR Technology.",
     "url": "/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/",
     "category": "tech-ai",
-    "image": "",
+    "image": "/assets/images/2c6ee1ee0f78.jpg",
     "published_at": "2026-12-17T09:26:44Z",
     "source_name": "NPR Technology"
   },
@@ -425,7 +455,7 @@
     "summary": "Researchers at a Dutch music festival tested what attracts and repels mosquitoes using human volunteers, revealing surprising insights about beer and sunscreen.",
     "url": "/articles/beer-sunscreen-and-mosquitoes-a-festiva-study-investigates-w-d17521/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/f7c2c29faaac.jpg",
     "published_at": "2026-12-10T19:01:50Z",
     "source_name": "NPR News"
   },
@@ -467,36 +497,6 @@
     "category": "home-energy-prep",
     "image": "/assets/images/a14a086a026b.jpg",
     "published_at": "2026-12-09T12:04:16Z",
-    "source_name": "ScienceDaily Energy Tech"
-  },
-  {
-    "slug": "how-a-new-physics-theory-solves-a-decades-old-nuclear-fusion-5e4acc",
-    "title": "How a New Physics Theory Solves a Decades-Old Nuclear Fusion Bottleneck",
-    "summary": "Scientists have cracked a major regulatory and physics puzzle in nuclear fusion, explaining how to keep superheated plasma stable to generate clean energy.",
-    "url": "/articles/how-a-new-physics-theory-solves-a-decades-old-nuclear-fusion-5e4acc/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/dd33536c6746.jpg",
-    "published_at": "2026-12-05T21:29:51Z",
-    "source_name": "ScienceDaily Energy Tech"
-  },
-  {
-    "slug": "oxford-breakthrough-challenges-fundamental-rule-of-solar-ene-523d61",
-    "title": "Oxford Breakthrough Challenges Fundamental Rule of Solar Energy Physics",
-    "summary": "Researchers at Oxford discovered an unusual semiconductor that absorbs sunlight while cutting electrical charge loss by 75%, challenging solar physics.",
-    "url": "/articles/oxford-breakthrough-challenges-fundamental-rule-of-solar-ene-523d61/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/0e97f2f8235e.jpg",
-    "published_at": "2026-12-03T03:23:42Z",
-    "source_name": "ScienceDaily Energy Tech"
-  },
-  {
-    "slug": "tiny-uv-light-chip-breakthrough-could-shrink-quantum-compute-874180",
-    "title": "Tiny UV Light Chip Breakthrough Could Shrink Quantum Computers and Smart Sensors",
-    "summary": "A newly developed microscopic UV light device could soon pave the way for smaller quantum computers, atomic clocks, and advanced environmental sensors in your home.",
-    "url": "/articles/tiny-uv-light-chip-breakthrough-could-shrink-quantum-compute-874180/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/47c707db458b.jpg",
-    "published_at": "2026-11-27T03:22:20Z",
     "source_name": "ScienceDaily Energy Tech"
   }
 ]
