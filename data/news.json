@@ -1,5 +1,25 @@
 [
   {
+    "slug": "justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4",
+    "title": "Justice Department Vows Legal Fight Over New Bill to Release More Epstein Files",
+    "summary": "The DOJ plans to challenge legislation aimed at forcing the disclosure of additional Jeffrey Epstein documents, according to recent reports.",
+    "url": "/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/",
+    "category": "us-daily",
+    "image": "/assets/images/0bb169d9fb3a.jpg",
+    "published_at": "2026-12-17T18:51:16Z",
+    "source_name": "CBS News US"
+  },
+  {
+    "slug": "federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045",
+    "title": "Federal Reserve Officials Weigh Artificial Intelligence As A Complex New Economic Price Pressure",
+    "summary": "Chicago Fed President Austan Goolsbee warns that artificial intelligence could introduce new inflation risks as traditional price pressures begin to ease.",
+    "url": "/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-17T16:27:31Z",
+    "source_name": "CNBC Finance"
+  },
+  {
     "slug": "why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627",
     "title": "Why Emerging Cybersecurity Startups Are Winning the War Against AI Hackers",
     "summary": "Discover how boutique cybersecurity firms are leveraging innovative software solutions to protect consumer data and business networks from advanced AI-driven threats.",
@@ -8,6 +28,16 @@
     "image": "/assets/images/25507309bed7.jpg",
     "published_at": "2026-12-17T12:00:01Z",
     "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68",
+    "title": "State Attorneys General Target Big Tech With Novel AI Safety Lawsuits",
+    "summary": "Four states are utilizing longstanding laws to address emerging artificial intelligence risks, according to recent reporting from NPR Technology.",
+    "url": "/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-17T09:26:44Z",
+    "source_name": "NPR Technology"
   },
   {
     "slug": "american-life-expectancy-rebounds-completely-to-reach-histor-4949bf",
@@ -45,9 +75,19 @@
     "summary": "Discover how US small businesses are turning to prediction markets to manage operational risks, and what it means for your local economy and budget.",
     "url": "/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/58f08f0cb1bf.jpg",
     "published_at": "2026-12-17T05:07:40Z",
     "source_name": "CNBC Finance"
+  },
+  {
+    "slug": "graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2",
+    "title": "Graphene Physics Trick Could Capture Untapped Infrared Solar Energy",
+    "summary": "BrightLife Wire investigates a breakthrough physics technique utilizing magnetic fields and voltages to convert lost infrared light into solar electricity.",
+    "url": "/articles/graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/6d797f59b2fc.jpg",
+    "published_at": "2026-12-17T04:21:43Z",
+    "source_name": "ScienceDaily Energy Tech"
   },
   {
     "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
@@ -457,26 +497,6 @@
     "category": "home-energy-prep",
     "image": "/assets/images/47c707db458b.jpg",
     "published_at": "2026-11-27T03:22:20Z",
-    "source_name": "ScienceDaily Energy Tech"
-  },
-  {
-    "slug": "why-u-s-grid-expansion-is-failing-to-meet-surging-electricit-a113b4",
-    "title": "Why U.S. Grid Expansion Is Failing to Meet Surging Electricity Demand",
-    "summary": "America is building just 10% of the high-voltage power lines it needs, driven by regulatory hurdles and rising demand from data centers and EVs.",
-    "url": "/articles/why-u-s-grid-expansion-is-failing-to-meet-surging-electricit-a113b4/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/311ebe7b1636.jpg",
-    "published_at": "2026-11-24T04:30:23Z",
-    "source_name": "ScienceDaily Energy Tech"
-  },
-  {
-    "slug": "vitamin-b12-powers-breakthrough-in-sustainable-rechargeable--4bc39c",
-    "title": "Vitamin B12 Powers Breakthrough in Sustainable Rechargeable Battery Design",
-    "summary": "Researchers have developed a sustainable rechargeable battery using vitamin B12, paving the way for safer, eco-friendly energy storage alternatives.",
-    "url": "/articles/vitamin-b12-powers-breakthrough-in-sustainable-rechargeable--4bc39c/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/2c8cca5a07fa.jpg",
-    "published_at": "2026-11-18T12:26:20Z",
     "source_name": "ScienceDaily Energy Tech"
   }
 ]

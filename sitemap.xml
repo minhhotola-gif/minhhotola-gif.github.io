@@ -2,67 +2,85 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://brightlifewire.live/</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/about.html</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/editorial-policy.html</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/privacy.html</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/dmca.html</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/tech-ai/</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/money-economy/</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/health-wellness/</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/home-energy-prep/</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://brightlifewire.live/category/us-daily/</loc>
-    <lastmod>2026-12-17T12:59:07Z</lastmod>
+    <lastmod>2026-12-17T19:02:27Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</loc>
+    <lastmod>2026-12-17T19:00:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/</loc>
+    <lastmod>2026-12-17T18:59:37Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://brightlifewire.live/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/</loc>
     <lastmod>2026-12-17T12:57:14Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/</loc>
+    <lastmod>2026-12-17T18:59:32Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -87,6 +105,12 @@
   <url>
     <loc>https://brightlifewire.live/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/</loc>
     <lastmod>2026-12-17T05:46:41Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightlifewire.live/articles/graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2/</loc>
+    <lastmod>2026-12-17T18:59:53Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
