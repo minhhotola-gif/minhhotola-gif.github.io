@@ -1,5 +1,35 @@
 [
   {
+    "slug": "congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a",
+    "title": "Congress Overrides Epstein Veto as Luigi Mangione Faces Sentencing",
+    "summary": "Congress overrides a presidential veto to release Epstein documents while Luigi Mangione faces a potential life sentence.",
+    "url": "/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/",
+    "category": "us-daily",
+    "image": "/assets/images/511e65cca944.jpg",
+    "published_at": "2026-12-18T12:24:39Z",
+    "source_name": "NPR News"
+  },
+  {
+    "slug": "keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115",
+    "title": "Keeping Calm Through the Chaos: Expert Strategies for Holiday Stress Relief",
+    "summary": "Discover practical advice from mental health professionals on how to navigate holiday stress, set healthy boundaries, and protect your well-being.",
+    "url": "/articles/keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-18T09:10:37Z",
+    "source_name": "NPR Health"
+  },
+  {
+    "slug": "classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693",
+    "title": "Classrooms Swap Screens for Textbooks as Districts Roll Back EdTech",
+    "summary": "School districts nationwide are reversing heavy digital adoption, scaling back device usage and screen time in favor of traditional hands-on learning methods.",
+    "url": "/articles/classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693/",
+    "category": "tech-ai",
+    "image": "/assets/images/634f0dcb5575.jpg",
+    "published_at": "2026-12-18T09:08:18Z",
+    "source_name": "NPR Technology"
+  },
+  {
     "slug": "how-to-audit-recurring-subscriptions-and-cut-monthly-househo-227793",
     "title": "How to Audit Recurring Subscriptions and Cut Monthly Household Expenses by 20 Percent",
     "summary": "Learn how to conduct a thorough subscription audit, eliminate hidden recurring costs, and build a household savings strategy to cut monthly bills by 20%.",
@@ -15,7 +45,7 @@
     "summary": "A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, pushing the total death toll past 250.",
     "url": "/articles/caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/723b8c0e7eba.jpg",
     "published_at": "2026-12-18T04:38:45Z",
     "source_name": "CBS News US"
   },
@@ -467,36 +497,6 @@
     "category": "us-daily",
     "image": "/assets/images/f53628ae3330.jpg",
     "published_at": "2026-12-10T22:40:57Z",
-    "source_name": "NPR News"
-  },
-  {
-    "slug": "veteran-journalist-diane-rehm-chooses-physician-assisted-dea-a6abeb",
-    "title": "Veteran Journalist Diane Rehm Chooses Physician-Assisted Death Following Cancer Diagnosis",
-    "summary": "Legendary radio host Diane Rehm speaks about her cancer diagnosis and her personal decision to pursue physician-assisted death, according to NPR News.",
-    "url": "/articles/veteran-journalist-diane-rehm-chooses-physician-assisted-dea-a6abeb/",
-    "category": "us-daily",
-    "image": "/assets/images/290656767df7.jpg",
-    "published_at": "2026-12-10T22:00:00Z",
-    "source_name": "NPR News"
-  },
-  {
-    "slug": "nvidia-house-intelligence-hearing-sparks-counterintelligence-f2de20",
-    "title": "Nvidia House Intelligence Hearing Sparks Counterintelligence Concerns",
-    "summary": "House lawmakers called Nvidia's security practices a counterintelligence catastrophe after CEO Jensen Huang's testimony before the Intelligence Committee.",
-    "url": "/articles/nvidia-house-intelligence-hearing-sparks-counterintelligence-f2de20/",
-    "category": "us-daily",
-    "image": "/assets/images/5c69db607ffd.jpg",
-    "published_at": "2026-12-10T20:19:00Z",
-    "source_name": "NPR News"
-  },
-  {
-    "slug": "beer-sunscreen-and-mosquitoes-a-festiva-study-investigates-w-d17521",
-    "title": "Beer, Sunscreen, and Mosquitoes: A Festiva Study Investigates What Attracts Pests",
-    "summary": "Researchers at a Dutch music festival tested what attracts and repels mosquitoes using human volunteers, revealing surprising insights about beer and sunscreen.",
-    "url": "/articles/beer-sunscreen-and-mosquitoes-a-festiva-study-investigates-w-d17521/",
-    "category": "us-daily",
-    "image": "/assets/images/f7c2c29faaac.jpg",
-    "published_at": "2026-12-10T19:01:50Z",
     "source_name": "NPR News"
   }
 ]
