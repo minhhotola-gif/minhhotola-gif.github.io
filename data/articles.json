@@ -1175,7 +1175,7 @@
     "rss_summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 1
+    "write_attempts": 2
   },
   {
     "id": "5da7cc33e7475a60",
@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 1
+    "write_attempts": 2
   },
   {
     "id": "05c032c7a37da031",
@@ -6761,7 +6761,7 @@
     "rss_summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 1
+    "write_attempts": 2
   },
   {
     "id": "fa59bd944155ae79",
@@ -6776,5 +6776,119 @@
     "rss_summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "73ef5ccb07689e59",
+    "title": "3 arrested in deadly Florida campsite shooting",
+    "source_title": "3 arrested in deadly Florida campsite shooting",
+    "source_url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
+    "canonical_source_url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T23:05:09Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "Three people have been arrested, and a fourth person is wanted, in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "512ba90ab60db0a2",
+    "title": "Missing this year-end retirement deadline can cost you thousands",
+    "source_title": "Missing this year-end retirement deadline can cost you thousands",
+    "source_url": "https://www.cbsnews.com/news/rmd-deadline-retirees-irs-penalty-vanguard/",
+    "canonical_source_url": "https://www.cbsnews.com/news/rmd-deadline-retirees-irs-penalty-vanguard",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T20:56:13Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "Americans 73 and older have until Dec. 31 to complete a mandatory withdrawal from their 401(k) accounts or risk getting stuck with a hefty fine.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ce1c4ea8a26781c6",
+    "title": "First lawsuits filed seeking more Epstein records under new law",
+    "source_title": "First lawsuits filed seeking more Epstein records under new law",
+    "source_url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+    "canonical_source_url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T20:48:00Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "5ff5be79a6df73cd",
+    "title": "Air traffic controller alleges FAA's AI rollout endangers flyers",
+    "source_title": "Air traffic controller alleges FAA's AI rollout endangers flyers",
+    "source_url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
+    "canonical_source_url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T20:17:00Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "The system, rolled out nationwide in November, is meant to reduce flight delays. The FAA says it thoroughly investigates all safety reports.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "19e7417e8a276de4",
+    "title": "CEO's widow reveals last text he sent before he was killed",
+    "source_title": "CEO's widow reveals last text he sent before he was killed",
+    "source_url": "https://www.cbsnews.com/news/mangione-sentencing-united-healthcare-ceo-widow-family-shattered-killing/",
+    "canonical_source_url": "https://www.cbsnews.com/news/mangione-sentencing-united-healthcare-ceo-widow-family-shattered-killing",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T20:05:00Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "Paulette Thompson cried in court as she read her victim impact statement and remarks on behalf of her sons Friday.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "c980978e7fd8a0af",
+    "title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a terrorist group",
+    "source_title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a terrorist group",
+    "source_url": "https://www.cbsnews.com/news/us-designates-maniac-murder-cult-terrorist-group/",
+    "canonical_source_url": "https://www.cbsnews.com/news/us-designates-maniac-murder-cult-terrorist-group",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T19:24:41Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "The decentralized group espouses violence against most nonwhite groups, including Jews, African Americans and LGBTQ+ individuals.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "c486fcf1c2ec5e33",
+    "title": "Architect for Trump's D.C. golf course overhaul no longer involved",
+    "source_title": "Architect for Trump's D.C. golf course overhaul no longer involved",
+    "source_url": "https://www.cbsnews.com/news/tom-fazio-east-potomac-golf-links-trump-washington-dc-course/",
+    "canonical_source_url": "https://www.cbsnews.com/news/tom-fazio-east-potomac-golf-links-trump-washington-dc-course",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-18T18:56:00Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "President Trump has for months touted golf course designer Tom Fazio's work on his plan to overhaul East Potomac Golf Links in Washington, D.C.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "c8b29c540f5d4524",
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "source_title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "canonical_source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+    "source_name": "Ars Technica",
+    "category": "tech-ai",
+    "published_at": "2026-12-18T22:55:08Z",
+    "fetched_at": "2026-12-18T23:40:56Z",
+    "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
   }
 ]
