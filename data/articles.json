@@ -1175,7 +1175,7 @@
     "rss_summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 3
+    "write_attempts": 4
   },
   {
     "id": "5da7cc33e7475a60",
@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 3
+    "write_attempts": 4
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 2
+    "write_attempts": 3
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7051,6 +7051,49 @@
     "rss_summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
     "status": "pending",
     "article_type": "news",
+    "write_attempts": 2
+  },
+  {
+    "id": "3758e0bc26972787",
+    "title": "High fuel costs are eating into city budgets, which has a domino effect",
+    "source_title": "High fuel costs are eating into city budgets, which has a domino effect",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-19T11:00:00Z",
+    "fetched_at": "2026-12-19T11:58:12Z",
+    "rss_summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+    "status": "pending",
+    "article_type": "news",
     "write_attempts": 1
+  },
+  {
+    "id": "a99c6c9ba564fe37",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "source_title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-19T10:00:00Z",
+    "fetched_at": "2026-12-19T11:58:12Z",
+    "rss_summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "4060376306d376bd",
+    "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+    "source_title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+    "source_url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-19T07:29:05Z",
+    "fetched_at": "2026-12-19T11:58:12Z",
+    "rss_summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+    "status": "pending",
+    "article_type": "news"
   }
 ]
