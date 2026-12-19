@@ -1175,7 +1175,7 @@
     "rss_summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 4
+    "write_attempts": 5
   },
   {
     "id": "5da7cc33e7475a60",
@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 4
+    "write_attempts": 5
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 3
+    "write_attempts": 4
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7093,6 +7093,92 @@
     "published_at": "2026-12-19T07:29:05Z",
     "fetched_at": "2026-12-19T11:58:12Z",
     "rss_summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "776dabb9ab45b78c",
+    "title": "As in-laws take their property, these widows have no time to mourn",
+    "source_title": "As in-laws take their property, these widows have no time to mourn",
+    "source_url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-19T11:58:09Z",
+    "fetched_at": "2026-12-19T16:59:30Z",
+    "rss_summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "f9872330f62dbb02",
+    "title": "NYC's iconic Plaza Hotel prepares to close for yearslong renovations",
+    "source_title": "NYC's iconic Plaza Hotel prepares to close for yearslong renovations",
+    "source_url": "https://www.cbsnews.com/video/nycs-iconic-plaza-hotel-prepares-to-close-for-yearslong-renovations/",
+    "canonical_source_url": "https://www.cbsnews.com/video/nycs-iconic-plaza-hotel-prepares-to-close-for-yearslong-renovations",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T16:22:02Z",
+    "fetched_at": "2026-12-19T16:59:30Z",
+    "rss_summary": "The Plaza Hotel in New York City has appeared in novels, television and film. Now, the hotel will close for several years for renovations.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "70f016dc0aa2bf99",
+    "title": "Kentucky inmates rescue family from home engulfed in flame and smoke",
+    "source_title": "Kentucky inmates rescue family from home engulfed in flame and smoke",
+    "source_url": "https://www.cbsnews.com/video/kentucky-inmates-rescue-family-from-home-engulfed-in-flame-and-smoke/",
+    "canonical_source_url": "https://www.cbsnews.com/video/kentucky-inmates-rescue-family-from-home-engulfed-in-flame-and-smoke",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T15:57:01Z",
+    "fetched_at": "2026-12-19T16:59:30Z",
+    "rss_summary": "Three men serving time in Kentucky were on a work detail when they spotted smoke and flames coming from a nearby home. The inmates rescued the family inside.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ec6b25a3c4bcfbdc",
+    "title": "Holiday travel troubles",
+    "source_title": "Holiday travel troubles",
+    "source_url": "https://www.cbsnews.com/video/holiday-travel-troubles-3/",
+    "canonical_source_url": "https://www.cbsnews.com/video/holiday-travel-troubles-3",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T15:21:58Z",
+    "fetched_at": "2026-12-19T16:59:30Z",
+    "rss_summary": "Millions will travel to visit loved ones this holiday season. Kris Van Cleave has more on travel conditions, plus John Elliott has the forecast.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "dd2302fa31cdbe20",
+    "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+    "source_title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2026-12-19T12:37:30Z",
+    "fetched_at": "2026-12-19T16:59:30Z",
+    "rss_summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "fdd57b5847ef3e53",
+    "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+    "source_title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2026-12-19T12:37:28Z",
+    "fetched_at": "2026-12-19T16:59:30Z",
+    "rss_summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
     "status": "pending",
     "article_type": "news"
   }
