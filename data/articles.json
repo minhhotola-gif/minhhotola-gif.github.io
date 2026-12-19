@@ -1175,7 +1175,7 @@
     "rss_summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 5
+    "write_attempts": 6
   },
   {
     "id": "5da7cc33e7475a60",
@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 5
+    "write_attempts": 6
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 4
+    "write_attempts": 5
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7166,7 +7166,7 @@
     "rss_summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 1
+    "write_attempts": 2
   },
   {
     "id": "fdd57b5847ef3e53",
@@ -7179,6 +7179,63 @@
     "published_at": "2026-12-19T12:37:28Z",
     "fetched_at": "2026-12-19T16:59:30Z",
     "rss_summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a475be70ac5492bf",
+    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "source_title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-19T21:00:36Z",
+    "fetched_at": "2026-12-19T21:13:40Z",
+    "rss_summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "72a999f7fda1298b",
+    "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+    "source_title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+    "source_url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+    "canonical_source_url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T19:26:14Z",
+    "fetched_at": "2026-12-19T21:13:41Z",
+    "rss_summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ee5f35b3a6a4677f",
+    "title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
+    "source_title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
+    "source_url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
+    "canonical_source_url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T18:30:08Z",
+    "fetched_at": "2026-12-19T21:13:41Z",
+    "rss_summary": "In June, several Giants players added Bible verses to their rainbow-themed caps as San Francisco hosted its annual game celebrating LGBTQ+ fans.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "242e9b20168489fa",
+    "title": "12/19: CBS Saturday Morning",
+    "source_title": "12/19: CBS Saturday Morning",
+    "source_url": "https://www.cbsnews.com/video/121926-cbs-saturday-morning/",
+    "canonical_source_url": "https://www.cbsnews.com/video/121926-cbs-saturday-morning",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T14:00:00Z",
+    "fetched_at": "2026-12-19T21:13:41Z",
+    "rss_summary": "Wicked weather casts a cloud over holiday travel plans. Plus, Luigi Mangione is sentenced to more than 35 years in prison. All this and more.",
     "status": "pending",
     "article_type": "news"
   }
