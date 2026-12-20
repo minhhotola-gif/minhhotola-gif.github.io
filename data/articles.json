@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 8
+    "write_attempts": 9
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 7
+    "write_attempts": 8
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7323,7 +7323,7 @@
     "rss_summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 2
+    "write_attempts": 3
   },
   {
     "id": "fa30de75b317ef71",
@@ -7367,5 +7367,161 @@
     "rss_summary": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "7e02db33f5c928de",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "source_title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "source_url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T14:12:40Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "96fc6ea961e2471d",
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "source_title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "source_url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T13:41:34Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "2771b46878ee2474",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "source_title": "4 million Americans have no vote in Congress. Who represents them?",
+    "source_url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T10:00:00Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "1814f23a8005e42d",
+    "title": "What to know about Trump Accounts — and its $1,000 gift",
+    "source_title": "What to know about Trump Accounts — and its $1,000 gift",
+    "source_url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T10:00:00Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a70389e790aad5e3",
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "source_title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "source_url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T08:27:10Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "0de297279bd4dbde",
+    "title": "Almanac: December 20",
+    "source_title": "Almanac: December 20",
+    "source_url": "https://www.cbsnews.com/video/almanac-december-20-2026/",
+    "canonical_source_url": "https://www.cbsnews.com/video/almanac-december-20-2026",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T14:17:02Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "\"Sunday Morning\" looks back at historical events on this date.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "b78eddc365844343",
+    "title": "\"Dial-A-Carol\" makes holiday cheer just a phone call away",
+    "source_title": "\"Dial-A-Carol\" makes holiday cheer just a phone call away",
+    "source_url": "https://www.cbsnews.com/video/dial-a-carol-makes-holiday-cheer-just-a-phone-call-away/",
+    "canonical_source_url": "https://www.cbsnews.com/video/dial-a-carol-makes-holiday-cheer-just-a-phone-call-away",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T14:15:11Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "Since 1960, for one week every December, people from around the world having been calling \"Dial-A-Carol,\" and students and volunteers at the University of Illinois in Champaign have been answering requests to sing holiday songs on their 24-hour phone line. Correspondent Lee Cowan reports on a campus tradition in which students devote some of their finals week study time to spreading comfort and joy.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "77863b3cace78940",
+    "title": "Senate approves spy authority while defense bill falls short",
+    "source_title": "Senate approves spy authority while defense bill falls short",
+    "source_url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+    "canonical_source_url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T14:08:54Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "272140543110d44c",
+    "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+    "source_title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+    "source_url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+    "canonical_source_url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T13:46:59Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "875a5c69f54a998c",
+    "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+    "source_title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+    "source_url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+    "canonical_source_url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T12:15:01Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "524d956372ca98a3",
+    "title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
+    "source_title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
+    "source_url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2026-12-20T12:02:55Z",
+    "fetched_at": "2026-12-20T14:29:44Z",
+    "rss_summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
   }
 ]
