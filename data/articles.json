@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 6
+    "write_attempts": 7
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 5
+    "write_attempts": 6
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7166,7 +7166,7 @@
     "rss_summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 2
+    "write_attempts": 3
   },
   {
     "id": "fdd57b5847ef3e53",
@@ -7236,6 +7236,106 @@
     "published_at": "2026-12-19T14:00:00Z",
     "fetched_at": "2026-12-19T21:13:41Z",
     "rss_summary": "Wicked weather casts a cloud over holiday travel plans. Plus, Luigi Mangione is sentenced to more than 35 years in prison. All this and more.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "f55818279cf1e7aa",
+    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "source_title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T00:38:41Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "2d202ea3c721d8a5",
+    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+    "source_title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-19T22:31:42Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "3a0aa09a3f35416c",
+    "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+    "source_title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+    "source_url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+    "canonical_source_url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T23:56:26Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "dd9e44d0951a77ed",
+    "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+    "source_title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+    "source_url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+    "canonical_source_url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T22:19:15Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "fd2f29725545e836",
+    "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+    "source_title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+    "source_url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+    "canonical_source_url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-19T21:50:38Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "69bf67bddba99c1e",
+    "title": "California bans quartz countertop fabrication",
+    "source_title": "California bans quartz countertop fabrication",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+    "source_name": "NPR Health",
+    "category": "health-wellness",
+    "published_at": "2026-12-19T22:27:18Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "fa30de75b317ef71",
+    "title": "AI toys and why child development experts are concerned about them",
+    "source_title": "AI toys and why child development experts are concerned about them",
+    "source_url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+    "canonical_source_url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+    "source_name": "NPR Health",
+    "category": "health-wellness",
+    "published_at": "2026-12-19T22:27:14Z",
+    "fetched_at": "2026-12-20T00:55:02Z",
+    "rss_summary": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.",
     "status": "pending",
     "article_type": "news"
   }
