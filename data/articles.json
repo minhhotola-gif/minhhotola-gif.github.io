@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 10
+    "write_attempts": 11
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 9
+    "write_attempts": 10
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7323,7 +7323,7 @@
     "rss_summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 4
+    "write_attempts": 5
   },
   {
     "id": "fa30de75b317ef71",
@@ -7522,7 +7522,7 @@
     "rss_summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 2
+    "write_attempts": 3
   },
   {
     "id": "2250bf3d6c91605d",
@@ -7650,5 +7650,20 @@
     "rss_summary": "The minister of the largest Methodist congregation in the country, now heading to the U.S. Senate representing Kansas, speaks to the ability of all of us to overcome darkness through a focus on kindness and compassion for others.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "20e6a2f22108395f",
+    "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+    "source_title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+    "source_url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
+    "canonical_source_url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T20:04:17Z",
+    "fetched_at": "2026-12-20T23:30:06Z",
+    "rss_summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sens. John Kennedy and Bernie Sanders join Margaret Brennan.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
   }
 ]
