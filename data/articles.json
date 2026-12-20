@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 9
+    "write_attempts": 10
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 8
+    "write_attempts": 9
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7323,7 +7323,7 @@
     "rss_summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 3
+    "write_attempts": 4
   },
   {
     "id": "fa30de75b317ef71",
@@ -7522,6 +7522,133 @@
     "rss_summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
     "status": "pending",
     "article_type": "news",
+    "write_attempts": 2
+  },
+  {
+    "id": "2250bf3d6c91605d",
+    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+    "source_title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+    "source_url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T17:02:00Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "89f1032cd34f335a",
+    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "source_title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "source_url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-20T15:23:20Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "602d989ed766ee2f",
+    "title": "Face the Nation: Spanberger, Gottlieb, Johnson",
+    "source_title": "Face the Nation: Spanberger, Gottlieb, Johnson",
+    "source_url": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/",
+    "canonical_source_url": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T19:43:36Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "Missed the second half of the show? Virginia Gov. Abigail Spanberger, former FDA commissioner Dr. Scott Gottlieb and Wisconsin Health Secretary Kirsten Johnson join.",
+    "status": "pending",
+    "article_type": "news",
     "write_attempts": 1
+  },
+  {
+    "id": "160e4ccba74cf151",
+    "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
+    "source_title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
+    "source_url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+    "canonical_source_url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T19:08:15Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "729504cba9270c32",
+    "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
+    "source_title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
+    "source_url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
+    "canonical_source_url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T18:58:00Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "58fe85a0a0f38065",
+    "title": "Nature: Snow geese and trumpeter swans",
+    "source_title": "Nature: Snow geese and trumpeter swans",
+    "source_url": "https://www.cbsnews.com/video/nature-snow-geese-and-trumpeter-swans/",
+    "canonical_source_url": "https://www.cbsnews.com/video/nature-snow-geese-and-trumpeter-swans",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T15:30:15Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "We leave you this Sunday morning with snow geese and trumpeter swans at the Loess Bluffs National Wildlife Refuge in Missouri. Videographer: Keven Kjergaard.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "1db58a8f95660701",
+    "title": "12/20: Face The Nation",
+    "source_title": "12/20: Face The Nation",
+    "source_url": "https://www.cbsnews.com/video/122026-face-the-nation/",
+    "canonical_source_url": "https://www.cbsnews.com/video/122026-face-the-nation",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T15:30:00Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "This week on \"Face the Nation with Margaret Brennan,\" Sens. John Kennedy and Bernie Sanders join after a marathon overnight Senate sprint before Democrats take control of the chamber in January. Plus, as the number of measles cases nationwide nears 10,000, Wisconsin Health Secretary Kirsten Johnson, whose state now has more infections than any other, and former FDA commissioner Dr. Scott Gottlieb join.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ae3d931cf039bfe1",
+    "title": "Senator-elect Adam Hamilton on \"knocking holes in the darkness\"",
+    "source_title": "Senator-elect Adam Hamilton on \"knocking holes in the darkness\"",
+    "source_url": "https://www.cbsnews.com/news/senator-elect-adam-hamilton-on-knocking-holes-in-the-darkness/",
+    "canonical_source_url": "https://www.cbsnews.com/news/senator-elect-adam-hamilton-on-knocking-holes-in-the-darkness",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T15:26:30Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "The minister of the largest Methodist congregation in the country, now heading to the U.S. Senate representing Kansas, speaks to the ability of all of us to overcome darkness through a focus on kindness and compassion for others.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "800323c963557504",
+    "title": "Sen.-elect Adam Hamilton on knocking holes in the darkness",
+    "source_title": "Sen.-elect Adam Hamilton on knocking holes in the darkness",
+    "source_url": "https://www.cbsnews.com/video/sen-elect-adam-hamilton-on-knocking-holes-in-the-darkness/",
+    "canonical_source_url": "https://www.cbsnews.com/video/sen-elect-adam-hamilton-on-knocking-holes-in-the-darkness",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-20T15:24:19Z",
+    "fetched_at": "2026-12-20T20:01:00Z",
+    "rss_summary": "The minister of the largest Methodist congregation in the country, now heading to the U.S. Senate representing Kansas, speaks to the ability of all of us to overcome darkness through a focus on kindness and compassion for others.",
+    "status": "pending",
+    "article_type": "news"
   }
 ]
