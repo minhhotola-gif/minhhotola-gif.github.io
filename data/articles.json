@@ -1567,7 +1567,7 @@
     "rss_summary": "For nearly 90 years, scientists believed magnetism fell into just two categories, but researchers have now confirmed a remarkable third type called altermagnetism. Using specialized X-rays, they uncovered a unique magnetic signature that proves these materials behave differently from conventional magnets. Altermagnets combine stability with the ability to efficiently carry information, potentially overcoming major limitations in today's electronics. The discovery could lead to faster computers, more efficient data centers, and breakthroughs in quantum technology.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 11
+    "write_attempts": 12
   },
   {
     "id": "05c032c7a37da031",
@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 10
+    "write_attempts": 11
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7323,7 +7323,7 @@
     "rss_summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 5
+    "write_attempts": 6
   },
   {
     "id": "fa30de75b317ef71",
@@ -7522,7 +7522,7 @@
     "rss_summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 3
+    "write_attempts": 4
   },
   {
     "id": "2250bf3d6c91605d",
@@ -7665,5 +7665,132 @@
     "status": "pending",
     "article_type": "news",
     "write_attempts": 1
+  },
+  {
+    "id": "e444f7db01ff7fea",
+    "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+    "source_title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+    "source_url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "canonical_source_url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-21T00:08:55Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "889ef5b0b27b15d1",
+    "title": "Frankie Valli, Four Seasons frontman, dies at 92",
+    "source_title": "Frankie Valli, Four Seasons frontman, dies at 92",
+    "source_url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
+    "canonical_source_url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T04:59:47Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "cbbcd1b61541f1ba",
+    "title": "Family uses AI-powered Christmas decorations to \"tech the halls\"",
+    "source_title": "Family uses AI-powered Christmas decorations to \"tech the halls\"",
+    "source_url": "https://www.cbsnews.com/video/family-uses-ai-powered-christmas-decorations-tech-halls/",
+    "canonical_source_url": "https://www.cbsnews.com/video/family-uses-ai-powered-christmas-decorations-tech-halls",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T01:15:03Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "A California family is using artificial intelligence to power their Christmas decorations. Itay Hod has the story.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "863352e8450fe8e4",
+    "title": "\"Dunesday\" blockbuster showdown officially has a winner",
+    "source_title": "\"Dunesday\" blockbuster showdown officially has a winner",
+    "source_url": "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/",
+    "canonical_source_url": "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T01:05:39Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "The blockbuster showdown between \"Avengers: Doomsday\" and \"Dune: Part Three\" has a winner. Carter Evans has the details.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "437821b546cba0b7",
+    "title": "Prospective homeowners finding \"huge gamechanger\" workarounds amid high mortgage rates",
+    "source_title": "Prospective homeowners finding \"huge gamechanger\" workarounds amid high mortgage rates",
+    "source_url": "https://www.cbsnews.com/video/prospective-homeowners-finding-huge-gamechanger-workarounds-amid-high-mortgage-rates/",
+    "canonical_source_url": "https://www.cbsnews.com/video/prospective-homeowners-finding-huge-gamechanger-workarounds-amid-high-mortgage-rates",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T00:56:00Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "Historically, high mortgage rates have kept prospective homeowners on the sidelines, but some are finding success by opting to buy a fraction of a home. Akiko Fujita explains.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ee572d71a75ae14e",
+    "title": "Trump admin. launching online tool for name changes after marriage",
+    "source_title": "Trump admin. launching online tool for name changes after marriage",
+    "source_url": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
+    "canonical_source_url": "https://www.cbsnews.com/news/name-change-marriage-online-tool",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T00:26:01Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "bbf01ffc65554208",
+    "title": "Republican-controlled Senate moves at breakneck speed before Democrats take over",
+    "source_title": "Republican-controlled Senate moves at breakneck speed before Democrats take over",
+    "source_url": "https://www.cbsnews.com/video/republican-controlled-senate-moves-breakneck-speed-before-democrats-take-over/",
+    "canonical_source_url": "https://www.cbsnews.com/video/republican-controlled-senate-moves-breakneck-speed-before-democrats-take-over",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T00:19:00Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "The Republican-controlled Senate pushed through a number of President Trump's priorities overnight, scrambling before losing its majority in January. Cristian Benavides has the details on the congressional all-nighter.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "bcc2baeb5ae6ae81",
+    "title": "Powerful storm already grounding flights, impacting holiday week travel",
+    "source_title": "Powerful storm already grounding flights, impacting holiday week travel",
+    "source_url": "https://www.cbsnews.com/video/powerful-storm-already-grounding-flights-impacting-holiday-week-travel/",
+    "canonical_source_url": "https://www.cbsnews.com/video/powerful-storm-already-grounding-flights-impacting-holiday-week-travel",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T00:10:00Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "With just five days until Christmas and its accompanying travel rush, a powerful winter storm is moving in. Shanelle Kaul reports on the cross-country storm and Andrew Kozak has the forecast.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "8356bfb77c4007a0",
+    "title": "12/20/2026: Up In Smoke; Singapore; Olivia Rodrigo",
+    "source_title": "12/20/2026: Up In Smoke; Singapore; Olivia Rodrigo",
+    "source_url": "https://www.cbsnews.com/video/60minutes-2026-12-20/",
+    "canonical_source_url": "https://www.cbsnews.com/video/60minutes-2026-12-20",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-21T00:00:00Z",
+    "fetched_at": "2026-12-21T05:31:47Z",
+    "rss_summary": "First, examining the FDA's stance change on flavored vapes. Then, Singapore caught between the U.S. and China on AI. And, Olivia Rodrigo: The 60 Minutes Interview.",
+    "status": "pending",
+    "article_type": "news"
   }
 ]
