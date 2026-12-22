@@ -99,7 +99,8 @@ def _build_article_prompt(item: dict[str, Any]) -> str:
         "- 60-120 words in 2 short paragraphs, using only <p> tags. Shorter is fine; never pad.\n"
         "- Name the source outlet in the first paragraph (e.g. 'according to NPR News').\n"
         "- Plain, neutral wording. Do not claim any reporting, testing or interviews of our own.\n"
-        "- New headline in your own words, 40-100 characters.\n\n"
+        "- New headline in your own words, 40-100 characters. Copy names of people, companies, laws and programs "
+        "exactly as written: 'Trump Accounts' is a program, never 'Trump's accounts'.\n\n"
         "Return valid JSON with exact keys:\n"
         '{"title": "string", "summary": "one sentence, max 160 chars", "body_html": "<p>...</p><p>...</p>", '
         '"tags": ["tag1", "tag2", "tag3"]}'
