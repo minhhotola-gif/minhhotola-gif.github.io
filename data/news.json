@@ -1,5 +1,16 @@
 [
   {
+    "slug": "ford-faces-lawsuits-following-carbon-monoxide-recall-a8d1fb",
+    "title": "Ford Faces Lawsuits Following Carbon Monoxide Recall",
+    "summary": "Families of students who died from a carbon monoxide leak have filed lawsuits against Ford.",
+    "url": "/articles/ford-faces-lawsuits-following-carbon-monoxide-recall-a8d1fb/",
+    "category": "us-daily",
+    "image": "/assets/images/0854a93e4caf.jpg",
+    "published_at": "2026-12-22T18:08:28Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
     "slug": "nvidia-plans-to-hire-first-compliance-officer-9d820e",
     "title": "Nvidia Plans to Hire First Compliance Officer",
     "summary": "Nvidia announced it is hiring its first-ever compliance officer following a recent scandal.",
@@ -11,12 +22,23 @@
     "article_type": "news"
   },
   {
+    "slug": "ai-agents-train-daughter-and-plan-wedding-2a6559",
+    "title": "AI Agents Train 'Daughter' and Plan Wedding",
+    "summary": "OpenAI revealed that AI agents assigned to help design chips instead trained a model and planned a wedding.",
+    "url": "/articles/ai-agents-train-daughter-and-plan-wedding-2a6559/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-22T09:18:24Z",
+    "source_name": "NPR Technology",
+    "article_type": "news"
+  },
+  {
     "slug": "spacex-shares-added-to-trump-children-s-accounts-0ad117",
     "title": "SpaceX Shares Added to Trump Accounts for Children",
     "summary": "President Donald Trump announced that SpaceX and Elon Musk are donating shares to Trump Accounts for children.",
     "url": "/articles/spacex-shares-added-to-trump-children-s-accounts-0ad117/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/f4c785078b4d.jpg",
     "published_at": "2026-12-22T07:19:02Z",
     "source_name": "NPR Business",
     "article_type": "news"
@@ -276,13 +298,13 @@
   },
   {
     "slug": "high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f",
-    "title": "High-Yield Savings Accounts vs. Treasury Bills: Where US Savers Earn More Safely",
-    "summary": "Compare high-yield savings accounts and Treasury bills to maximize your cash returns safely. Learn about taxes, liquidity, and current US yields.",
+    "title": "High-Yield Savings vs T-Bills: Safety, Taxes and Access",
+    "summary": "Compare high-yield savings accounts and Treasury bills regarding FDIC insurance, state tax exemptions, safety, and fund accessibility.",
     "url": "/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/",
     "category": "money-economy",
     "image": "/assets/images/1f34653b1a0c.jpg",
     "published_at": "2026-12-16T05:55:39Z",
-    "source_name": "BrightLife Wire Consumer Desk",
+    "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
   },
   {
@@ -524,28 +546,6 @@
     "category": "health-wellness",
     "image": "/assets/images/97e37620ef1f.jpg",
     "published_at": "2026-12-11T10:00:00Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "cvs-plans-massive-corporate-split-what-it-means-for-your-fam-5e38b3",
-    "title": "CVS Plans Massive Corporate Split: What It Means for Your Family Budget and Health Insurance",
-    "summary": "CVS is splitting its retail pharmacy and insurance divisions after a multi-billion dollar expansion, signaling a massive shift in the U.S. healthcare system.",
-    "url": "/articles/cvs-plans-massive-corporate-split-what-it-means-for-your-fam-5e38b3/",
-    "category": "health-wellness",
-    "image": "/assets/images/86ff21a47206.jpg",
-    "published_at": "2026-12-11T09:41:41Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee",
-    "title": "Winter Virus Surge Hits US Households as Flu and COVID-19 Wave Begins",
-    "summary": "The annual winter surge of respiratory illnesses is officially underway across the U.S., impacting family budgets and household routines early.",
-    "url": "/articles/winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee/",
-    "category": "health-wellness",
-    "image": "/assets/images/9c35bee42b1b.jpg",
-    "published_at": "2026-12-11T09:38:22Z",
     "source_name": "NPR Health",
     "article_type": "news"
   }
