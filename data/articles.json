@@ -6895,7 +6895,7 @@
     "rss_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 13
+    "write_attempts": 14
   },
   {
     "id": "d464d9e4f94d9f9a",
@@ -7323,7 +7323,7 @@
     "rss_summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 8
+    "write_attempts": 9
   },
   {
     "id": "fa30de75b317ef71",
@@ -7975,7 +7975,7 @@
     "rss_summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
     "status": "pending",
     "article_type": "news",
-    "write_attempts": 2
+    "write_attempts": 3
   },
   {
     "id": "a59e488b4575ad49",
@@ -8188,5 +8188,133 @@
     "rss_summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "82019ed4ae086b22",
+    "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
+    "source_title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
+    "source_url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
+    "canonical_source_url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T03:35:37Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
+  },
+  {
+    "id": "865ef0c43329a541",
+    "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
+    "source_title": "Judge orders release of woman in ICE arrest video at Seattle airport",
+    "source_url": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
+    "canonical_source_url": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T02:10:28Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "bb633d6219365a30",
+    "title": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
+    "source_title": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
+    "source_url": "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit/",
+    "canonical_source_url": "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T00:51:30Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Thieves smashed a window and stole dozens of bags of toys and bicycles for kids in Atlanta's homeless shelters. Word about the \"gang of Grinches\" spread, and the group received more donated toys than it had before.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "d5abad8415a078c2",
+    "title": "Surfers try out giant waves hitting California coast: \"Worst wipeout\"",
+    "source_title": "Surfers try out giant waves hitting California coast: \"Worst wipeout\"",
+    "source_url": "https://www.cbsnews.com/video/surfers-try-out-giant-waves-hitting-california-coast-worst-wipeout/",
+    "canonical_source_url": "https://www.cbsnews.com/video/surfers-try-out-giant-waves-hitting-california-coast-worst-wipeout",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T00:49:00Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Over the weekend, waves as high as 30 feet rolled into Mavericks, 25 miles south of San Francisco. Jonathan Vigliotti shows how some surfers took on the giant waves.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "305143d429e01164",
+    "title": "How Frankie Valli skyrocketed to fame and created hits like \"Sherry\"",
+    "source_title": "How Frankie Valli skyrocketed to fame and created hits like \"Sherry\"",
+    "source_url": "https://www.cbsnews.com/video/how-frankie-valli-skyrocketed-fame-created-hits-like-sherry/",
+    "canonical_source_url": "https://www.cbsnews.com/video/how-frankie-valli-skyrocketed-fame-created-hits-like-sherry",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T00:47:15Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Iconic singer Frankie Valli died of pneumonia over the weekend at age 92. Anthony Mason takes a look at his life and music.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "0df0199f02740d2e",
+    "title": "Timothée Chalamet makes AI plea hours before OpenAI announces model shutdown",
+    "source_title": "Timothée Chalamet makes AI plea hours before OpenAI announces model shutdown",
+    "source_url": "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/",
+    "canonical_source_url": "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T00:43:15Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Timothée Chalamet did not mince words during his \"Saturday Night Live\" sign-off, pleading for guardrails on artificial intelligence development. This came hours before OpenAI announced it was shutting down an experimental model. Kelly O'Grady has more.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "e7de87ce84078a86",
+    "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+    "source_title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+    "source_url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+    "canonical_source_url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-22T00:42:27Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "b7d42fd00ac2ae90",
+    "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
+    "source_title": "Merger of two banks creates largest Black-owned bank in the U.S.",
+    "source_url": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+    "canonical_source_url": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2026-12-22T00:05:31Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "532124829f4bb73c",
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "source_title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "source_url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "canonical_source_url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "source_name": "CNBC Finance",
+    "category": "money-economy",
+    "published_at": "2026-12-22T05:53:00Z",
+    "fetched_at": "2026-12-22T06:41:00Z",
+    "rss_summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1
   }
 ]
