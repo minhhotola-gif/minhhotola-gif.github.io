@@ -7,7 +7,8 @@
     "category": "us-daily",
     "image": "/assets/images/511e65cca944.jpg",
     "published_at": "2026-12-18T12:24:39Z",
-    "source_name": "NPR News"
+    "source_name": "NPR News",
+    "article_type": "news"
   },
   {
     "slug": "keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115",
@@ -17,7 +18,8 @@
     "category": "health-wellness",
     "image": "/assets/images/ac94b5efb3aa.jpg",
     "published_at": "2026-12-18T09:10:37Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693",
@@ -27,7 +29,8 @@
     "category": "tech-ai",
     "image": "/assets/images/634f0dcb5575.jpg",
     "published_at": "2026-12-18T09:08:18Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "how-to-audit-recurring-subscriptions-and-cut-monthly-househo-227793",
@@ -37,7 +40,8 @@
     "category": "money-economy",
     "image": "/assets/images/5a2295a5c8ee.jpg",
     "published_at": "2026-12-18T05:16:09Z",
-    "source_name": "BrightLife Wire Consumer Desk"
+    "source_name": "BrightLife Wire Consumer Desk",
+    "article_type": "evergreen_seo"
   },
   {
     "slug": "caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809",
@@ -47,7 +51,8 @@
     "category": "us-daily",
     "image": "/assets/images/723b8c0e7eba.jpg",
     "published_at": "2026-12-18T04:38:45Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f",
@@ -57,7 +62,8 @@
     "category": "health-wellness",
     "image": "/assets/images/fe16a1a12b70.jpg",
     "published_at": "2026-12-17T23:28:53Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7",
@@ -67,7 +73,8 @@
     "category": "tech-ai",
     "image": "/assets/images/1ebe8321eb4a.jpg",
     "published_at": "2026-12-17T23:24:30Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a",
@@ -77,7 +84,8 @@
     "category": "us-daily",
     "image": "/assets/images/43280e36d8b4.jpg",
     "published_at": "2026-12-17T23:00:00Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886",
@@ -87,7 +95,8 @@
     "category": "tech-ai",
     "image": "/assets/images/9e187324500a.jpg",
     "published_at": "2026-12-17T22:31:50Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4",
@@ -97,7 +106,8 @@
     "category": "us-daily",
     "image": "/assets/images/0bb169d9fb3a.jpg",
     "published_at": "2026-12-17T18:51:16Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045",
@@ -107,7 +117,8 @@
     "category": "money-economy",
     "image": "/assets/images/d7815b30d2c2.jpg",
     "published_at": "2026-12-17T16:27:31Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28",
@@ -117,7 +128,8 @@
     "category": "money-economy",
     "image": "/assets/images/cc62cc1447e8.jpg",
     "published_at": "2026-12-17T14:30:01Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627",
@@ -127,7 +139,8 @@
     "category": "money-economy",
     "image": "/assets/images/25507309bed7.jpg",
     "published_at": "2026-12-17T12:00:01Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68",
@@ -137,7 +150,8 @@
     "category": "tech-ai",
     "image": "/assets/images/2c6ee1ee0f78.jpg",
     "published_at": "2026-12-17T09:26:44Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "american-life-expectancy-rebounds-completely-to-reach-histor-4949bf",
@@ -147,7 +161,8 @@
     "category": "health-wellness",
     "image": "/assets/images/e45f63602b3f.jpg",
     "published_at": "2026-12-17T09:24:27Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47",
@@ -157,7 +172,8 @@
     "category": "money-economy",
     "image": "/assets/images/5cb16cd9760c.jpg",
     "published_at": "2026-12-17T05:47:02Z",
-    "source_name": "BrightLife Wire Consumer Desk"
+    "source_name": "BrightLife Wire Consumer Desk",
+    "article_type": "evergreen_seo"
   },
   {
     "slug": "trump-blocks-epstein-files-release-with-late-night-veto-ecd00c",
@@ -167,7 +183,8 @@
     "category": "us-daily",
     "image": "/assets/images/674582322e82.jpg",
     "published_at": "2026-12-17T05:41:25Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126",
@@ -177,7 +194,8 @@
     "category": "money-economy",
     "image": "/assets/images/58f08f0cb1bf.jpg",
     "published_at": "2026-12-17T05:07:40Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2",
@@ -187,7 +205,8 @@
     "category": "home-energy-prep",
     "image": "/assets/images/6d797f59b2fc.jpg",
     "published_at": "2026-12-17T04:21:43Z",
-    "source_name": "ScienceDaily Energy Tech"
+    "source_name": "ScienceDaily Energy Tech",
+    "article_type": "news"
   },
   {
     "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
@@ -197,7 +216,8 @@
     "category": "money-economy",
     "image": "/assets/images/ed2c507c437c.jpg",
     "published_at": "2026-12-16T23:48:39Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8",
@@ -207,7 +227,8 @@
     "category": "tech-ai",
     "image": "/assets/images/ab4da2f670d6.jpg",
     "published_at": "2026-12-16T23:19:17Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db",
@@ -217,7 +238,8 @@
     "category": "us-daily",
     "image": "/assets/images/9dbb9a760d24.jpg",
     "published_at": "2026-12-16T23:18:44Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e",
@@ -227,7 +249,8 @@
     "category": "tech-ai",
     "image": "/assets/images/8e35183647a9.jpg",
     "published_at": "2026-12-16T22:54:00Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f",
@@ -237,7 +260,8 @@
     "category": "money-economy",
     "image": "/assets/images/1f34653b1a0c.jpg",
     "published_at": "2026-12-16T05:55:39Z",
-    "source_name": "BrightLife Wire Consumer Desk"
+    "source_name": "BrightLife Wire Consumer Desk",
+    "article_type": "evergreen_seo"
   },
   {
     "slug": "actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495",
@@ -247,7 +271,8 @@
     "category": "us-daily",
     "image": "/assets/images/e5f673d2a96b.jpg",
     "published_at": "2026-12-16T05:02:25Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a",
@@ -257,7 +282,8 @@
     "category": "money-economy",
     "image": "/assets/images/95966ae5903f.jpg",
     "published_at": "2026-12-15T20:34:26Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940",
@@ -267,7 +293,8 @@
     "category": "tech-ai",
     "image": "/assets/images/c5ab24cc97e6.jpg",
     "published_at": "2026-12-15T11:25:43Z",
-    "source_name": "BrightLife Wire Consumer Desk"
+    "source_name": "BrightLife Wire Consumer Desk",
+    "article_type": "evergreen_seo"
   },
   {
     "slug": "restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9",
@@ -277,7 +304,8 @@
     "category": "us-daily",
     "image": "/assets/images/661bb34ccf5f.jpg",
     "published_at": "2026-12-15T11:14:05Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea",
@@ -287,7 +315,8 @@
     "category": "tech-ai",
     "image": "/assets/images/63f97712e52c.jpg",
     "published_at": "2026-12-15T09:15:01Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b",
@@ -297,7 +326,8 @@
     "category": "money-economy",
     "image": "/assets/images/a8e5035bcf93.jpg",
     "published_at": "2026-12-15T03:30:00Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d",
@@ -307,7 +337,8 @@
     "category": "tech-ai",
     "image": "/assets/images/03df926a43d2.jpg",
     "published_at": "2026-12-14T21:38:06Z",
-    "source_name": "Ars Technica"
+    "source_name": "Ars Technica",
+    "article_type": "news"
   },
   {
     "slug": "sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601",
@@ -317,7 +348,8 @@
     "category": "health-wellness",
     "image": "/assets/images/c2e2bfedb79e.jpg",
     "published_at": "2026-12-14T14:33:06Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd",
@@ -327,7 +359,8 @@
     "category": "us-daily",
     "image": "/assets/images/09dab8baf466.jpg",
     "published_at": "2026-12-14T13:54:14Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "new-material-could-cut-your-home-computer-s-energy-use-and-l-689602",
@@ -337,7 +370,8 @@
     "category": "home-energy-prep",
     "image": "/assets/images/f599fccfd5ef.jpg",
     "published_at": "2026-12-14T11:31:17Z",
-    "source_name": "ScienceDaily Energy Tech"
+    "source_name": "ScienceDaily Energy Tech",
+    "article_type": "news"
   },
   {
     "slug": "state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f",
@@ -347,7 +381,8 @@
     "category": "tech-ai",
     "image": "/assets/images/dbce6d70af88.jpg",
     "published_at": "2026-12-14T09:22:35Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4",
@@ -357,7 +392,8 @@
     "category": "us-daily",
     "image": "/assets/images/e9fd293bb01d.jpg",
     "published_at": "2026-12-13T22:28:54Z",
-    "source_name": "NPR News"
+    "source_name": "NPR News",
+    "article_type": "news"
   },
   {
     "slug": "when-machines-speak-in-secret-why-ai-agents-inventing-their--8145f2",
@@ -367,7 +403,8 @@
     "category": "tech-ai",
     "image": "/assets/images/c35fa6fc5d34.jpg",
     "published_at": "2026-12-13T12:15:49Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f",
@@ -377,7 +414,8 @@
     "category": "money-economy",
     "image": "/assets/images/f3a89878466f.jpg",
     "published_at": "2026-12-13T12:15:47Z",
-    "source_name": "NPR Business"
+    "source_name": "NPR Business",
+    "article_type": "news"
   },
   {
     "slug": "how-to-choose-a-privacy-first-mesh-wi-fi-router-for-remote-w-4acc3b",
@@ -387,7 +425,8 @@
     "category": "tech-ai",
     "image": "/assets/images/da1a99dd77dd.jpg",
     "published_at": "2026-12-13T06:25:37Z",
-    "source_name": "BrightLife Wire Consumer Desk"
+    "source_name": "BrightLife Wire Consumer Desk",
+    "article_type": "evergreen_seo"
   },
   {
     "slug": "federal-judge-halts-trump-overhaul-and-keeps-historic-d-c-go-4a5b0a",
@@ -397,7 +436,8 @@
     "category": "us-daily",
     "image": "/assets/images/effd4b056f2c.jpg",
     "published_at": "2026-12-13T05:25:57Z",
-    "source_name": "CBS News US"
+    "source_name": "CBS News US",
+    "article_type": "news"
   },
   {
     "slug": "maryland-declares-emergency-as-payroll-cyber-threats-target--277cbd",
@@ -407,7 +447,8 @@
     "category": "tech-ai",
     "image": "/assets/images/fb85bef577f4.jpg",
     "published_at": "2026-12-12T22:33:44Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "janus-henderson-warns-of-fed-dilemma-and-potential-bull-mark-3f4388",
@@ -417,7 +458,8 @@
     "category": "money-economy",
     "image": "/assets/images/815e3a93031b.jpg",
     "published_at": "2026-12-12T18:00:01Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "pimco-strategist-outlines-bond-etf-strategy-to-combat-stock--52880b",
@@ -427,7 +469,8 @@
     "category": "money-economy",
     "image": "/assets/images/487469f8e97e.jpg",
     "published_at": "2026-12-12T16:00:01Z",
-    "source_name": "CNBC Finance"
+    "source_name": "CNBC Finance",
+    "article_type": "news"
   },
   {
     "slug": "best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9",
@@ -437,7 +480,8 @@
     "category": "tech-ai",
     "image": "/assets/images/69a44dea4e19.jpg",
     "published_at": "2026-12-12T14:11:34Z",
-    "source_name": "BrightLife Wire Consumer Desk"
+    "source_name": "BrightLife Wire Consumer Desk",
+    "article_type": "evergreen_seo"
   },
   {
     "slug": "state-digital-infrastructure-strains-as-hackers-weaponize-ai-28c596",
@@ -447,7 +491,8 @@
     "category": "tech-ai",
     "image": "/assets/images/da35cd743ced.jpg",
     "published_at": "2026-12-12T12:40:39Z",
-    "source_name": "NPR Technology"
+    "source_name": "NPR Technology",
+    "article_type": "news"
   },
   {
     "slug": "how-author-elizabeth-gilbert-uses-radical-self-love-to-silen-b80f26",
@@ -457,7 +502,8 @@
     "category": "health-wellness",
     "image": "/assets/images/97e37620ef1f.jpg",
     "published_at": "2026-12-11T10:00:00Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "cvs-plans-massive-corporate-split-what-it-means-for-your-fam-5e38b3",
@@ -467,7 +513,8 @@
     "category": "health-wellness",
     "image": "/assets/images/86ff21a47206.jpg",
     "published_at": "2026-12-11T09:41:41Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee",
@@ -477,7 +524,8 @@
     "category": "health-wellness",
     "image": "/assets/images/9c35bee42b1b.jpg",
     "published_at": "2026-12-11T09:38:22Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184",
@@ -487,7 +535,8 @@
     "category": "health-wellness",
     "image": "/assets/images/960f321e7790.jpg",
     "published_at": "2026-12-10T23:03:20Z",
-    "source_name": "NPR Health"
+    "source_name": "NPR Health",
+    "article_type": "news"
   },
   {
     "slug": "birmingham-outdoor-exhibit-challenges-public-perception-of-h-75cb46",
@@ -497,6 +546,7 @@
     "category": "us-daily",
     "image": "/assets/images/f53628ae3330.jpg",
     "published_at": "2026-12-10T22:40:57Z",
-    "source_name": "NPR News"
+    "source_name": "NPR News",
+    "article_type": "news"
   }
 ]

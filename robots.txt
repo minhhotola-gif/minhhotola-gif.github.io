@@ -3,4 +3,3 @@ Allow: /
 Disallow: /dashboard.html
 
 Sitemap: https://brightlifewire.live/sitemap.xml
-Sitemap: https://brightlifewire.live/news-sitemap.xml

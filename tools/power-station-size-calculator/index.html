@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power Station Size Calculator for Blackouts | BrightLife Wire</title>
+  <meta name="description" content="Work out how many watt-hours you need to run a fridge, router and lights in an outage. Editable wattages and a clear formula." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://brightlifewire.live/tools/power-station-size-calculator/" />
+  <link rel="alternate" type="application/rss+xml" title="BrightLife Wire RSS Feed" href="https://brightlifewire.live/feed.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BrightLife Wire" />
+  <meta property="og:title" content="Power Station Size Calculator for Blackouts | BrightLife Wire" />
+  <meta property="og:description" content="Work out how many watt-hours you need to run a fridge, router and lights in an outage. Editable wattages and a clear formula." />
+  <meta property="og:url" content="https://brightlifewire.live/tools/power-station-size-calculator/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "BrightLife Wire", "url": "https://brightlifewire.live", "email": "contact@brightlifewire.live", "sameAs": ["https://bsky.app/profile/brightlifewire.live"], "publishingPrinciples": "https://brightlifewire.live/editorial-policy.html"}</script>
+  <script src="/assets/js/analytics.js" defer></script>
+</head>
+<body data-category="home-energy-prep">
+  <div class="site-topbar">
+    <div class="container">
+      <span>Sourced Guides, Calculators &amp; Daily US Briefs</span>
+      <span><a href="/feed.xml">RSS</a> &middot; <a href="/editorial-policy.html">Editorial Standards</a></span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-brand-row">
+        <a class="site-logo" href="/">BrightLife Wire</a>
+        <span class="site-tagline">Practical guides built on official US sources</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary Categories">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link is-active" href="/tools/">Calculators</a>
+        <a class="nav-link" href="/category/tech-ai/">Tech &amp; AI</a>
+        <a class="nav-link" href="/category/money-economy/">Money &amp; Economy</a>
+        <a class="nav-link" href="/category/health-wellness/">Health &amp; Wellness</a>
+        <a class="nav-link" href="/category/home-energy-prep/">Home Energy &amp; Prep</a>
+        <a class="nav-link" href="/category/us-daily/">US Daily</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="editorial-layout">
+  <article>
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/tools/">Tools</a></div>
+    <header class="article-header"><h1>Power Station Size Calculator for Blackouts</h1></header>
+    <div class="article-body">
+<p>To run essentials through an outage, add up each device's watts multiplied by the hours it actually runs, then add a margin for conversion losses. Change the numbers below to match the labels on your own appliances.</p>
+<form class="tool-form" id="tool" data-tool="power">
+  <table class="tool-table">
+    <thead><tr><th>Device</th><th>Watts</th><th>Hours in use</th><th>% of time running</th></tr></thead>
+    <tbody>
+      <tr><td>Refrigerator</td><td><input type="number" min="0" value="150" aria-label="Refrigerator watts"></td><td><input type="number" min="0" value="24" aria-label="Refrigerator hours"></td><td><input type="number" min="0" max="100" value="33" aria-label="Refrigerator percent running"></td></tr>
+      <tr><td>Wi-Fi router</td><td><input type="number" min="0" value="12" aria-label="Router watts"></td><td><input type="number" min="0" value="24" aria-label="Router hours"></td><td><input type="number" min="0" max="100" value="100" aria-label="Router percent running"></td></tr>
+      <tr><td>LED lights</td><td><input type="number" min="0" value="30" aria-label="Lights watts"></td><td><input type="number" min="0" value="6" aria-label="Lights hours"></td><td><input type="number" min="0" max="100" value="100" aria-label="Lights percent running"></td></tr>
+      <tr><td>Phone and laptop charging</td><td><input type="number" min="0" value="65" aria-label="Charging watts"></td><td><input type="number" min="0" value="4" aria-label="Charging hours"></td><td><input type="number" min="0" max="100" value="100" aria-label="Charging percent running"></td></tr>
+      <tr><td>Other device</td><td><input type="number" min="0" value="0" aria-label="Other watts"></td><td><input type="number" min="0" value="0" aria-label="Other hours"></td><td><input type="number" min="0" max="100" value="100" aria-label="Other percent running"></td></tr>
+    </tbody>
+  </table>
+  <label>Usable share of rated capacity (%) <input type="number" id="efficiency" min="1" max="100" value="85"></label>
+  <output class="tool-result" id="result" aria-live="polite"></output>
+</form>
+<h2>How the calculation works</h2>
+<p>Energy needed = watts &times; hours &times; share of time running, added up for every device. Dividing by the usable share covers what is lost converting battery power to household AC. The 85% starting value is our assumption; use the figure in your power station's manual if it gives one.</p>
+<p>A refrigerator is plugged in all day but its compressor cycles on and off. The U.S. Department of Energy suggests dividing the plugged-in time by three to estimate running time, which is why the default is 33%.</p>
+<h2>Check the output rating too</h2>
+<p>Capacity (watt-hours) tells you how long a unit lasts. Output (watts) tells you what it can run at once. The power station's continuous output must be higher than the combined watts shown above, and motors such as refrigerator compressors briefly draw more when they start, so compare the unit's surge rating with your appliance's label or manual.</p>
+<h2>If you cannot power the fridge</h2>
+<p>The CDC says a closed refrigerator keeps food safe for up to 4 hours, a full freezer for 48 hours, and a half-full freezer for 24 hours.</p>
+</div>
+    <div data-promo-slot="true" data-promo-layout="inline"></div>
+    <aside class="source-box"><h3>Sources</h3><ul>
+    <li><a href="https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use" rel="noopener" target="_blank">Energy.gov: Estimating Appliance Energy Use</a></li>
+    <li><a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html" rel="noopener" target="_blank">CDC: Protect Yourself During a Power Outage</a></li>
+    </ul></aside>
+  </article>
+  <aside class="article-sidebar"><div data-promo-slot="true" data-promo-layout="sidebar"></div></aside>
+</div>
+<script src="/assets/js/tools.js" defer></script>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong>BrightLife Wire</strong>
+          <p>Guides and calculators for US households, drafted with AI assistance from linked official sources, plus short attributed news briefs.</p>
+          <p>Newsroom contact: <a href="mailto:contact@brightlifewire.live">contact@brightlifewire.live</a></p>
+        </div>
+        <div>
+          <strong>Sections</strong>
+          <ul class="footer-links">
+            <li><a href="/category/tech-ai/">Tech &amp; AI</a></li>
+            <li><a href="/category/money-economy/">Money &amp; Economy</a></li>
+            <li><a href="/category/health-wellness/">Health &amp; Wellness</a></li>
+            <li><a href="/category/home-energy-prep/">Home Energy &amp; Prep</a></li>
+            <li><a href="/category/us-daily/">US Daily</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Transparency &amp; Feeds</strong>
+          <ul class="footer-links">
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/editorial-policy.html">Editorial Policy</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/dmca.html">DMCA &amp; Licensing</a></li>
+            <li><a href="/feed.xml">RSS 2.0 Feed</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Affiliate disclosure: some links may earn BrightLife Wire a commission at no extra cost to you. Image credits appear under each picture.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div data-promo-sticky="true"></div>
+  <script src="/assets/js/promo.js" defer></script>
+  <script src="/assets/js/newsletter.js" defer></script>
+</body>
+</html>
