@@ -1,5 +1,27 @@
 [
   {
+    "slug": "nvidia-plans-to-hire-first-compliance-officer-9d820e",
+    "title": "Nvidia Plans to Hire First Compliance Officer",
+    "summary": "Nvidia announced it is hiring its first-ever compliance officer following a recent scandal.",
+    "url": "/articles/nvidia-plans-to-hire-first-compliance-officer-9d820e/",
+    "category": "tech-ai",
+    "image": "/assets/images/f3b65da61857.jpg",
+    "published_at": "2026-12-22T09:45:42Z",
+    "source_name": "NPR Technology",
+    "article_type": "news"
+  },
+  {
+    "slug": "spacex-shares-added-to-trump-children-s-accounts-0ad117",
+    "title": "SpaceX Shares Added to Trump Children's Accounts",
+    "summary": "President Donald Trump announced that SpaceX and Elon Musk are donating shares to children's accounts.",
+    "url": "/articles/spacex-shares-added-to-trump-children-s-accounts-0ad117/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-22T07:19:02Z",
+    "source_name": "NPR Business",
+    "article_type": "news"
+  },
+  {
     "slug": "congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a",
     "title": "Congress Overrides Epstein Veto as Luigi Mangione Faces Sentencing",
     "summary": "Congress overrides a presidential veto to release Epstein documents while Luigi Mangione faces a potential life sentence.",
@@ -34,13 +56,13 @@
   },
   {
     "slug": "how-to-audit-recurring-subscriptions-and-cut-monthly-househo-227793",
-    "title": "How to Audit Recurring Subscriptions and Cut Monthly Household Expenses by 20 Percent",
-    "summary": "Learn how to conduct a thorough subscription audit, eliminate hidden recurring costs, and build a household savings strategy to cut monthly bills by 20%.",
+    "title": "How to Audit Recurring Subscriptions and Cancel Auto-Renewals",
+    "summary": "Practical consumer guide on conducting a subscription audit checklist, stopping free trial charges, handling negative options, and filing chargebacks.",
     "url": "/articles/how-to-audit-recurring-subscriptions-and-cut-monthly-househo-227793/",
     "category": "money-economy",
     "image": "/assets/images/5a2295a5c8ee.jpg",
     "published_at": "2026-12-18T05:16:09Z",
-    "source_name": "BrightLife Wire Consumer Desk",
+    "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
   },
   {
@@ -525,28 +547,6 @@
     "image": "/assets/images/9c35bee42b1b.jpg",
     "published_at": "2026-12-11T09:38:22Z",
     "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184",
-    "title": "VA Electronic Health Record Overhaul Price Tag Surges, Putting Oracle Under Fire",
-    "summary": "Oracle's Larry Ellison faced a House committee regarding soaring costs for the VA electronic health records modernization contract.",
-    "url": "/articles/va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184/",
-    "category": "health-wellness",
-    "image": "/assets/images/960f321e7790.jpg",
-    "published_at": "2026-12-10T23:03:20Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "birmingham-outdoor-exhibit-challenges-public-perception-of-h-75cb46",
-    "title": "Birmingham Outdoor Exhibit Challenges Public Perception of Historic Civil Rights Sites",
-    "summary": "An innovative outdoor art exhibit in Alabama prompts a critical national debate on which everyday civil rights landmarks deserve urgent historic preservation.",
-    "url": "/articles/birmingham-outdoor-exhibit-challenges-public-perception-of-h-75cb46/",
-    "category": "us-daily",
-    "image": "/assets/images/f53628ae3330.jpg",
-    "published_at": "2026-12-10T22:40:57Z",
-    "source_name": "NPR News",
     "article_type": "news"
   }
 ]

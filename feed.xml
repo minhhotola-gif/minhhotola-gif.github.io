@@ -5,8 +5,28 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:29:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:37:55 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia Plans to Hire First Compliance Officer</title>
+      <link>https://brightlifewire.live/articles/nvidia-plans-to-hire-first-compliance-officer-9d820e/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/nvidia-plans-to-hire-first-compliance-officer-9d820e/</guid>
+      <description>Nvidia announced it is hiring its first-ever compliance officer following a recent scandal.</description>
+      <pubDate>Tue, 22 Dec 2026 09:45:42 +0000</pubDate>
+      <dc:creator>NPR Technology</dc:creator>
+      <category>Tech &amp; AI</category>
+      <media:content url="https://brightlifewire.live/assets/images/f3b65da61857.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/f3b65da61857.jpg" length="204423" type="image/jpeg" />
+    </item>
+    <item>
+      <title>SpaceX Shares Added to Trump Children's Accounts</title>
+      <link>https://brightlifewire.live/articles/spacex-shares-added-to-trump-children-s-accounts-0ad117/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/spacex-shares-added-to-trump-children-s-accounts-0ad117/</guid>
+      <description>President Donald Trump announced that SpaceX and Elon Musk are donating shares to children's accounts.</description>
+      <pubDate>Tue, 22 Dec 2026 07:19:02 +0000</pubDate>
+      <dc:creator>NPR Business</dc:creator>
+      <category>Money &amp; Economy</category>
+    </item>
     <item>
       <title>Congress Overrides Epstein Veto as Luigi Mangione Faces Sentencing</title>
       <link>https://brightlifewire.live/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/</link>
@@ -41,12 +61,12 @@
       <enclosure url="https://brightlifewire.live/assets/images/634f0dcb5575.jpg" length="167954" type="image/jpeg" />
     </item>
     <item>
-      <title>How to Audit Recurring Subscriptions and Cut Monthly Household Expenses by 20 Percent</title>
+      <title>How to Audit Recurring Subscriptions and Cancel Auto-Renewals</title>
       <link>https://brightlifewire.live/articles/how-to-audit-recurring-subscriptions-and-cut-monthly-househo-227793/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/how-to-audit-recurring-subscriptions-and-cut-monthly-househo-227793/</guid>
-      <description>Learn how to conduct a thorough subscription audit, eliminate hidden recurring costs, and build a household savings strategy to cut monthly bills by 20%.</description>
+      <description>Practical consumer guide on conducting a subscription audit checklist, stopping free trial charges, handling negative options, and filing chargebacks.</description>
       <pubDate>Fri, 18 Dec 2026 05:16:09 +0000</pubDate>
-      <dc:creator>BrightLife Wire Consumer Desk</dc:creator>
+      <dc:creator>BrightLife Wire Guides</dc:creator>
       <category>Money &amp; Economy</category>
       <media:content url="https://brightlifewire.live/assets/images/5a2295a5c8ee.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/5a2295a5c8ee.jpg" length="182363" type="image/jpeg" />
@@ -314,28 +334,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/661bb34ccf5f.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/661bb34ccf5f.jpg" length="157275" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Microsoft President Brad Smith Addresses Growing Warnings Over Artificial Intelligence Risks</title>
-      <link>https://brightlifewire.live/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/</guid>
-      <description>Microsoft President Brad Smith recently discussed stark warnings regarding artificial intelligence risks in an interview with NPR Technology.</description>
-      <pubDate>Tue, 15 Dec 2026 09:15:01 +0000</pubDate>
-      <dc:creator>NPR Technology</dc:creator>
-      <category>Tech &amp; AI</category>
-      <media:content url="https://brightlifewire.live/assets/images/63f97712e52c.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/63f97712e52c.jpg" length="100077" type="image/jpeg" />
-    </item>
-    <item>
-      <title>China's Persistent Economic Slowdown Reflects Global Manufacturing Pressures</title>
-      <link>https://brightlifewire.live/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/</guid>
-      <description>November economic data from China reveals ongoing investment and retail slumps, highlighting broader challenges for the world's second-largest economy.</description>
-      <pubDate>Tue, 15 Dec 2026 03:30:00 +0000</pubDate>
-      <dc:creator>CNBC Finance</dc:creator>
-      <category>Money &amp; Economy</category>
-      <media:content url="https://brightlifewire.live/assets/images/a8e5035bcf93.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/a8e5035bcf93.jpg" length="175169" type="image/jpeg" />
     </item>
   </channel>
 </rss>
