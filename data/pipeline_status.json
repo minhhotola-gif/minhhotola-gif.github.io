@@ -1,0 +1,20 @@
+{
+  "news_briefs": {
+    "checked_at": "2026-12-22T18:29:09Z",
+    "published": 0,
+    "gemini": {
+      "ok": 0,
+      "failed": 2,
+      "last_error": "gemini-3.1-flash-lite: HTTP 401 {   \"error\": {     \"code\": 401,     \"message\": \"API key not valid. Please pass a valid API key.\",     \"status\": \"UNAUTHENTICATED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",         \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",         \"metadata\": {           "
+    }
+  },
+  "guides": {
+    "checked_at": "2026-12-22T18:29:26Z",
+    "published": 0,
+    "gemini": {
+      "ok": 0,
+      "failed": 3,
+      "last_error": "gemini-3.1-flash-lite: HTTP 401 {   \"error\": {     \"code\": 401,     \"message\": \"API key not valid. Please pass a valid API key.\",     \"status\": \"UNAUTHENTICATED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",         \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",         \"metadata\": {           "
+    }
+  }
+}
