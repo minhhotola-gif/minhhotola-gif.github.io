@@ -54,3 +54,6 @@ jobs:
           fi
           git pull --rebase -X ours origin main
           git push origin main
+
+      - name: Report an AI outage or a silent pipeline
+        run: python scripts/check_pipeline.py

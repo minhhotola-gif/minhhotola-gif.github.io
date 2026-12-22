@@ -735,3 +735,56 @@ img {
   font-size: 0.8rem;
   color: var(--ink-muted);
 }
+
+/* Calculators */
+.tool-form {
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.tool-form label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  max-width: 420px;
+  margin-bottom: 10px;
+}
+
+.tool-form input {
+  width: 110px;
+  padding: 8px;
+  font: inherit;
+  border: 1px solid var(--ink-muted);
+  border-radius: 6px;
+}
+
+.tool-table input {
+  width: 72px;
+}
+
+.tool-result {
+  display: block;
+  margin-top: 14px;
+  padding: 14px;
+  background: var(--bg);
+  border-left: 4px solid var(--success);
+  font-weight: 600;
+}
+
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.article-body th,
+.article-body td {
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}

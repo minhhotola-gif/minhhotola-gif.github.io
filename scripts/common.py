@@ -27,6 +27,7 @@ NEWS_PATH = DATA_DIR / "news.json"
 USED_MEDIA_PATH = DATA_DIR / "used_media_urls.json"
 PROMO_PRODUCTS_PATH = DATA_DIR / "promo_products.json"
 ANALYTICS_CONFIG_PATH = DATA_DIR / "analytics_config.json"
+PIPELINE_STATUS_PATH = DATA_DIR / "pipeline_status.json"
 NEWSLETTER_CONFIG_PATH = DATA_DIR / "newsletter_config.json"
 
 TRACKING_QUERY_PREFIXES = ("utm_", "fbclid", "gclid", "mc_", "yclid", "ref")
@@ -67,6 +68,18 @@ def today_in_tz(tz_name: str = "America/New_York") -> str:
     except Exception:
         tz = timezone.utc
     return datetime.now(tz).strftime("%Y-%m-%d")
+
+
+def record_step_status(step: str, *, published: int, gemini_stats: dict[str, Any]) -> None:
+    """Save one pipeline step's outcome so check_pipeline.py can flag an outage."""
+    status = load_json(PIPELINE_STATUS_PATH, {})
+    status[step] = {"checked_at": now_utc_iso(), "published": published, "gemini": dict(gemini_stats)}
+    save_json(PIPELINE_STATUS_PATH, status)
+
+
+def is_indexable(article: dict[str, Any]) -> bool:
+    """Only in-depth guides go to search engines; short news briefs stay on-site only."""
+    return article.get("article_type") == "evergreen_seo"
 
 
 def normalize_url(url: str) -> str:

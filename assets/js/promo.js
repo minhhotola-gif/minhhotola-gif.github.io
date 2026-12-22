@@ -13,6 +13,7 @@
   function buildUtmUrl(baseUrl, source, medium, campaign, content) {
     try {
       var url = new URL(baseUrl, window.location.origin);
+      if (/(^|\.)amazon\.com$/.test(url.hostname)) return url.toString();
       url.searchParams.set("utm_source", source || "brightlifewire");
       url.searchParams.set("utm_medium", medium || "affiliate_card");
       url.searchParams.set("utm_campaign", campaign || "evergreen");
@@ -31,6 +32,19 @@
       return false;
     }
     return val.indexOf("https://") === 0 || val.indexOf("http://") === 0;
+  }
+
+  function resolveProductUrls(data) {
+    var tag = String((data && data.amazon_tag) || "").trim();
+    var categories = (data && data.categories) || {};
+    Object.keys(categories).forEach(function (key) {
+      categories[key].forEach(function (product) {
+        if (!product.url && product.amazon_search && tag) {
+          product.url = "https://www.amazon.com/s?k=" + encodeURIComponent(product.amazon_search) +
+            "&tag=" + encodeURIComponent(tag);
+        }
+      });
+    });
   }
 
   function pickProducts(data, category) {
@@ -181,6 +195,8 @@
     if (!data || data.enabled === false) {
       return;
     }
+
+    resolveProductUrls(data);
 
     var category = (document.body && document.body.dataset && document.body.dataset.category) || "general";
     var products = pickProducts(data, category);

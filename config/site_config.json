@@ -1,256 +1,517 @@
 {
-    "site_name":  "BrightLife Wire",
-    "domain":  "brightlifewire.live",
-    "base_url":  "https://brightlifewire.live",
-    "contact_email":  "contact@brightlifewire.live",
-    "github_user":  "minhhotola-gif",
-    "language":  "en-US",
-    "target_timezone":  "America/New_York",
-    "niche":  "US Tech, Personal Finance, Health, Home Energy \u0026 Daily News",
-    "categories":  [
-                       {
-                           "slug":  "tech-ai",
-                           "name":  "Tech \u0026 AI",
-                           "description":  "Artificial intelligence, consumer cybersecurity, productivity hardware, and US tech policy updates."
-                       },
-                       {
-                           "slug":  "money-economy",
-                           "name":  "Money \u0026 Economy",
-                           "description":  "US personal finance, interest rates, inflation trends, retirement planning, and consumer banking tools."
-                       },
-                       {
-                           "slug":  "health-wellness",
-                           "name":  "Health \u0026 Wellness",
-                           "description":  "Evidence-based health reporting, preventive care, sleep science, nutrition, and medical research."
-                       },
-                       {
-                           "slug":  "home-energy-prep",
-                           "name":  "Home Energy \u0026 Prep",
-                           "description":  "Residential solar, backup power, home efficiency upgrades, smart thermostats, and storm readiness."
-                       },
-                       {
-                           "slug":  "us-daily",
-                           "name":  "US Daily",
-                           "description":  "National headlines, infrastructure, consumer safety alerts, and practical daily briefings across America."
-                       }
-                   ],
-    "rss_feeds":  [
-                      {
-                          "name":  "NPR News",
-                          "url":  "https://feeds.npr.org/1001/rss.xml",
-                          "category":  "us-daily"
-                      },
-                      {
-                          "name":  "CBS News US",
-                          "url":  "https://www.cbsnews.com/latest/rss/us",
-                          "category":  "us-daily"
-                      },
-                      {
-                          "name":  "NPR Technology",
-                          "url":  "https://feeds.npr.org/1019/rss.xml",
-                          "category":  "tech-ai"
-                      },
-                      {
-                          "name":  "Ars Technica",
-                          "url":  "https://feeds.arstechnica.com/arstechnica/technology-lab",
-                          "category":  "tech-ai"
-                      },
-                      {
-                          "name":  "NPR Business",
-                          "url":  "https://feeds.npr.org/1006/rss.xml",
-                          "category":  "money-economy"
-                      },
-                      {
-                          "name":  "CNBC Finance",
-                          "url":  "https://www.cnbc.com/id/10000664/device/rss/rss.html",
-                          "category":  "money-economy"
-                      },
-                      {
-                          "name":  "NPR Health",
-                          "url":  "https://feeds.npr.org/1128/rss.xml",
-                          "category":  "health-wellness"
-                      },
-                      {
-                          "name":  "ScienceDaily Energy Tech",
-                          "url":  "https://www.sciencedaily.com/rss/matter_energy/energy_technology.xml",
-                          "category":  "home-energy-prep"
-                      }
-                  ],
-    "editorial_styles":  [
-                             "investigative_brief",
-                             "consumer_impact",
-                             "policy_breakdown",
-                             "practical_checklist",
-                             "trend_analysis"
-                         ],
-    "niche_seo":  {
-                      "daily_count":  1,
-                      "min_words":  800,
-                      "max_words":  1050,
-                      "seed_topics":  [
-                                          {
-                                              "id":  "tech-ai-1",
-                                              "category":  "tech-ai",
-                                              "title":  "Best Password Managers and Passkey Workflows for US Households in 2026",
-                                              "target_keywords":  [
-                                                                      "best password manager",
-                                                                      "passkey setup guide",
-                                                                      "household cybersecurity"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "tech-ai-2",
-                                              "category":  "tech-ai",
-                                              "title":  "How to Choose a Privacy-First Mesh Wi-Fi Router for Remote Work and Smart Homes",
-                                              "target_keywords":  [
-                                                                      "best mesh wifi router",
-                                                                      "home network security",
-                                                                      "remote work router"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "tech-ai-3",
-                                              "category":  "tech-ai",
-                                              "title":  "Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off",
-                                              "target_keywords":  [
-                                                                      "ai laptop buying guide",
-                                                                      "local ai hardware",
-                                                                      "npu pc comparison"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "money-economy-1",
-                                              "category":  "money-economy",
-                                              "title":  "High-Yield Savings Accounts vs. Treasury Bills: Where US Savers Earn More Safely",
-                                              "target_keywords":  [
-                                                                      "high yield savings vs t-bills",
-                                                                      "best cash management",
-                                                                      "fdic insured savings"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "money-economy-2",
-                                              "category":  "money-economy",
-                                              "title":  "Zero-Based Budgeting Apps and Automated Bill Trackers Compared for American Families",
-                                              "target_keywords":  [
-                                                                      "best budgeting app",
-                                                                      "automated bill tracker",
-                                                                      "family cash flow plan"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "money-economy-3",
-                                              "category":  "money-economy",
-                                              "title":  "How to Audit Recurring Subscriptions and Cut Monthly Household Expenses by 20 Percent",
-                                              "target_keywords":  [
-                                                                      "cut monthly bills",
-                                                                      "subscription audit checklist",
-                                                                      "household savings strategy"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "health-wellness-1",
-                                              "category":  "health-wellness",
-                                              "title":  "Clinical-Grade Home Blood Pressure Monitors: Accuracy Standards and Buyer Checklist",
-                                              "target_keywords":  [
-                                                                      "best home blood pressure monitor",
-                                                                      "validated bp cuff",
-                                                                      "cardiovascular tracking"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "health-wellness-2",
-                                              "category":  "health-wellness",
-                                              "title":  "HEPA Air Purifiers for Wildfire Smoke and Seasonal Allergies: CADR Sizing Guide",
-                                              "target_keywords":  [
-                                                                      "hepa air purifier sizing",
-                                                                      "wildfire smoke air cleaner",
-                                                                      "cadr rating guide"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "health-wellness-3",
-                                              "category":  "health-wellness",
-                                              "title":  "Sleep Trackers, Cooling Mattresses, and Evidence-Based Habits for Deep Rest",
-                                              "target_keywords":  [
-                                                                      "sleep tracker comparison",
-                                                                      "bedroom cooling setup",
-                                                                      "better sleep checklist"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "home-energy-prep-1",
-                                              "category":  "home-energy-prep",
-                                              "title":  "LiFePO4 Portable Power Stations for Blackouts: Sizing Watt-Hours for Essential Appliances",
-                                              "target_keywords":  [
-                                                                      "lifepo4 power station guide",
-                                                                      "home blackout backup",
-                                                                      "watt hour calculator"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "home-energy-prep-2",
-                                              "category":  "home-energy-prep",
-                                              "title":  "Smart Thermostats and Heat Pump Rebates: Maximizing US Federal Energy Tax Credits",
-                                              "target_keywords":  [
-                                                                      "smart thermostat savings",
-                                                                      "energy tax credit guide",
-                                                                      "heat pump efficiency"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "home-energy-prep-3",
-                                              "category":  "home-energy-prep",
-                                              "title":  "72-Hour Storm and Grid Outage Preparedness Kit: Water, Lighting, and Weather Radio Essentials",
-                                              "target_keywords":  [
-                                                                      "72 hour emergency kit",
-                                                                      "noaa weather radio",
-                                                                      "storm readiness checklist"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "us-daily-1",
-                                              "category":  "us-daily",
-                                              "title":  "US Travel Readiness Checklist: REAL ID Requirements, TSA PreCheck, and Carry-On Tech",
-                                              "target_keywords":  [
-                                                                      "real id travel checklist",
-                                                                      "tsa precheck guide",
-                                                                      "domestic flight prep"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "us-daily-2",
-                                              "category":  "us-daily",
-                                              "title":  "Home Dashcam and Vehicle Safety Gear Guide for American Commuters",
-                                              "target_keywords":  [
-                                                                      "best commuter dashcam",
-                                                                      "roadside safety kit",
-                                                                      "car emergency gear"
-                                                                  ]
-                                          },
-                                          {
-                                              "id":  "us-daily-3",
-                                              "category":  "us-daily",
-                                              "title":  "Protecting Your Household From US Mail Theft and Identity Fraud: Practical Safeguards",
-                                              "target_keywords":  [
-                                                                      "prevent identity theft",
-                                                                      "credit freeze checklist",
-                                                                      "usps informed delivery"
-                                                                  ]
-                                          }
-                                      ]
-                  },
-    "social_same_as":  [
-                           "https://bsky.app/profile/brightlifewire.live"
-                       ],
-    "promo":  {
-                  "enabled":  true,
-                  "target_store_url":  "https://your-store.com/",
-                  "utm_source":  "brightlife-wire",
-                  "utm_medium":  "editorial_promo"
-              },
-    "analytics":  {
-                      "goatcounter_site":  "",
-                      "ga4_measurement_id":  "G-N2QEL0RM4L"
-                  }
+  "site_name": "BrightLife Wire",
+  "domain": "brightlifewire.live",
+  "base_url": "https://brightlifewire.live",
+  "contact_email": "contact@brightlifewire.live",
+  "github_user": "minhhotola-gif",
+  "language": "en-US",
+  "target_timezone": "America/New_York",
+  "niche": "US Tech, Personal Finance, Health, Home Energy & Daily News",
+  "categories": [
+    {
+      "slug": "tech-ai",
+      "name": "Tech & AI",
+      "description": "Artificial intelligence, consumer cybersecurity, productivity hardware, and US tech policy updates."
+    },
+    {
+      "slug": "money-economy",
+      "name": "Money & Economy",
+      "description": "US personal finance, interest rates, inflation trends, retirement planning, and consumer banking tools."
+    },
+    {
+      "slug": "health-wellness",
+      "name": "Health & Wellness",
+      "description": "Evidence-based health reporting, preventive care, sleep science, nutrition, and medical research."
+    },
+    {
+      "slug": "home-energy-prep",
+      "name": "Home Energy & Prep",
+      "description": "Residential solar, backup power, home efficiency upgrades, smart thermostats, and storm readiness."
+    },
+    {
+      "slug": "us-daily",
+      "name": "US Daily",
+      "description": "National headlines, infrastructure, consumer safety alerts, and practical daily briefings across America."
+    }
+  ],
+  "rss_feeds": [
+    {
+      "name": "NPR News",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "category": "us-daily"
+    },
+    {
+      "name": "CBS News US",
+      "url": "https://www.cbsnews.com/latest/rss/us",
+      "category": "us-daily"
+    },
+    {
+      "name": "NPR Technology",
+      "url": "https://feeds.npr.org/1019/rss.xml",
+      "category": "tech-ai"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+      "category": "tech-ai"
+    },
+    {
+      "name": "NPR Business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "category": "money-economy"
+    },
+    {
+      "name": "CNBC Finance",
+      "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+      "category": "money-economy"
+    },
+    {
+      "name": "NPR Health",
+      "url": "https://feeds.npr.org/1128/rss.xml",
+      "category": "health-wellness"
+    },
+    {
+      "name": "ScienceDaily Energy Tech",
+      "url": "https://www.sciencedaily.com/rss/matter_energy/energy_technology.xml",
+      "category": "home-energy-prep"
+    }
+  ],
+  "niche_seo": {
+    "daily_count": 2,
+    "min_words": 700,
+    "max_words": 1300,
+    "seed_topics": [
+      {
+        "id": "money-economy-1",
+        "category": "money-economy",
+        "title": "High-Yield Savings Accounts vs. Treasury Bills: Safety, State Tax and Access Compared",
+        "target_keywords": [
+          "high yield savings vs t-bills",
+          "are t-bills exempt from state tax",
+          "fdic insured savings"
+        ],
+        "sources": [
+          {
+            "name": "FDIC: Understanding Deposit Insurance",
+            "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+          },
+          {
+            "name": "IRS Topic 403: Interest Received",
+            "url": "https://www.irs.gov/taxtopics/tc403"
+          },
+          {
+            "name": "Investor.gov: Bonds",
+            "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-3",
+        "category": "money-economy",
+        "title": "How to Audit Recurring Subscriptions and Cancel Auto-Renewals",
+        "target_keywords": [
+          "subscription audit checklist",
+          "cancel auto renewal",
+          "stop free trial charges"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Free Trials and Auto-Renewals",
+            "url": "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions"
+          },
+          {
+            "name": "Consumer.gov: Making a Budget",
+            "url": "https://consumer.gov/your-money/making-budget"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-2",
+        "category": "money-economy",
+        "title": "How to Build a Household Budget Without Paying for an App",
+        "target_keywords": [
+          "household budget template",
+          "zero based budget",
+          "family cash flow plan"
+        ],
+        "sources": [
+          {
+            "name": "Consumer.gov: Making a Budget",
+            "url": "https://consumer.gov/your-money/making-budget"
+          },
+          {
+            "name": "FTC: Free Trials and Auto-Renewals",
+            "url": "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-1",
+        "category": "tech-ai",
+        "title": "Passkeys vs. Password Managers: How to Set Up Both at Home",
+        "target_keywords": [
+          "passkey setup guide",
+          "password manager vs passkey",
+          "household cybersecurity"
+        ],
+        "sources": [
+          {
+            "name": "FIDO Alliance: Passkeys",
+            "url": "https://fidoalliance.org/passkeys/"
+          },
+          {
+            "name": "CISA: Use Strong Passwords",
+            "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords"
+          },
+          {
+            "name": "CISA: Project Upskill Module 5",
+            "url": "https://www.cisa.gov/audiences/high-risk-communities/projectupskill/module5"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-2",
+        "category": "tech-ai",
+        "title": "How to Secure a Home Wi-Fi Network for Remote Work",
+        "target_keywords": [
+          "home network security",
+          "secure home wifi router",
+          "remote work router"
+        ],
+        "sources": [
+          {
+            "name": "FTC: How To Secure Your Home Wi-Fi Network",
+            "url": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+          },
+          {
+            "name": "CISA: Project Upskill Module 5",
+            "url": "https://www.cisa.gov/audiences/high-risk-communities/projectupskill/module5"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-1",
+        "category": "home-energy-prep",
+        "title": "What Size Power Station Do You Need for a Blackout?",
+        "target_keywords": [
+          "what size power station for refrigerator",
+          "home blackout backup",
+          "watt hour calculator"
+        ],
+        "sources": [
+          {
+            "name": "Energy.gov: Estimating Appliance Energy Use",
+            "url": "https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use"
+          },
+          {
+            "name": "Ready.gov: Power Outages",
+            "url": "https://www.ready.gov/power-outages"
+          },
+          {
+            "name": "CDC: Keep Food Safe After a Disaster or Emergency",
+            "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+          },
+          {
+            "name": "CDC: Protect Yourself During a Power Outage",
+            "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-4",
+        "category": "home-energy-prep",
+        "title": "How Long Does Food Last in the Fridge and Freezer When the Power Goes Out?",
+        "target_keywords": [
+          "how long does food last without power",
+          "refrigerator power outage 4 hours",
+          "freezer power outage"
+        ],
+        "sources": [
+          {
+            "name": "CDC: Keep Food Safe After a Disaster or Emergency",
+            "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+          },
+          {
+            "name": "CDC: Protect Yourself During a Power Outage",
+            "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+          },
+          {
+            "name": "Ready.gov: Power Outages",
+            "url": "https://www.ready.gov/power-outages"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-5",
+        "category": "home-energy-prep",
+        "title": "Portable Generator Safety: Where to Put It and How to Avoid Carbon Monoxide",
+        "target_keywords": [
+          "how far should generator be from house",
+          "generator carbon monoxide safety",
+          "generator safety tips"
+        ],
+        "sources": [
+          {
+            "name": "CDC: Carbon Monoxide Poisoning Basics",
+            "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+          },
+          {
+            "name": "CDC: Protect Yourself During a Power Outage",
+            "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+          },
+          {
+            "name": "Ready.gov: Power Outages",
+            "url": "https://www.ready.gov/power-outages"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-3",
+        "category": "home-energy-prep",
+        "title": "72-Hour Emergency Kit List: Water, Food, Light and Weather Radio",
+        "target_keywords": [
+          "72 hour emergency kit",
+          "noaa weather radio",
+          "emergency water per person"
+        ],
+        "sources": [
+          {
+            "name": "Ready.gov: Build a Kit",
+            "url": "https://www.ready.gov/kit"
+          },
+          {
+            "name": "National Weather Service: NOAA Weather Radio",
+            "url": "https://www.weather.gov/nwr/"
+          },
+          {
+            "name": "CDC: Keep Food Safe After a Disaster or Emergency",
+            "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-2",
+        "category": "home-energy-prep",
+        "title": "Heat Pump and Smart Thermostat Savings After the Federal Tax Credits Ended",
+        "target_keywords": [
+          "heat pump tax credit 2026",
+          "smart thermostat savings",
+          "25c credit ended"
+        ],
+        "sources": [
+          {
+            "name": "IRS: FAQs on Changes to Energy Credits",
+            "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb"
+          },
+          {
+            "name": "ENERGY STAR: Smart Thermostats",
+            "url": "https://www.energystar.gov/products/smart_thermostats"
+          },
+          {
+            "name": "Energy.gov: Heat Pump Systems",
+            "url": "https://www.energy.gov/energysaver/heat-pump-systems"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-6",
+        "category": "home-energy-prep",
+        "title": "What Size Dehumidifier Do You Need? Humidity Targets and Capacity",
+        "target_keywords": [
+          "what size dehumidifier do i need",
+          "ideal indoor humidity",
+          "basement dehumidifier size"
+        ],
+        "sources": [
+          {
+            "name": "ENERGY STAR: Dehumidifiers",
+            "url": "https://www.energystar.gov/products/dehumidifiers"
+          },
+          {
+            "name": "EPA: Mold Course, Humidity Control",
+            "url": "https://www.epa.gov/mold/mold-course-chapter-2"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-2",
+        "category": "health-wellness",
+        "title": "What Size Air Purifier Do You Need? CADR and Room Size Explained",
+        "target_keywords": [
+          "what size air purifier do i need",
+          "cadr rating guide",
+          "air purifier for wildfire smoke"
+        ],
+        "sources": [
+          {
+            "name": "ENERGY STAR: How to Choose a Room Air Cleaner",
+            "url": "https://www.energystar.gov/products/ask-the-experts/how-choose-room-air-cleaner"
+          },
+          {
+            "name": "ENERGY STAR: Air Cleaners in High-Risk Wildfire Areas",
+            "url": "https://www.energystar.gov/products/ask-the-experts/air-cleaner-can-be-helpful-high-risk-wildfire-areas"
+          },
+          {
+            "name": "EPA: Air Cleaners and Air Filters in the Home",
+            "url": "https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-1",
+        "category": "health-wellness",
+        "title": "How to Choose and Use a Home Blood Pressure Monitor Correctly",
+        "target_keywords": [
+          "best home blood pressure monitor",
+          "how to take blood pressure at home",
+          "validated bp cuff"
+        ],
+        "sources": [
+          {
+            "name": "American Heart Association: Monitoring Your Blood Pressure at Home",
+            "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home"
+          },
+          {
+            "name": "MedlinePlus: Blood Pressure Monitors for Home",
+            "url": "https://medlineplus.gov/ency/article/007482.htm"
+          },
+          {
+            "name": "AMA: What Doctors Wish Patients Knew About Home BP Measurement",
+            "url": "https://www.ama-assn.org/public-health/prevention-wellness/what-doctors-wish-patients-knew-about-home-bp-measurement"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-3",
+        "category": "health-wellness",
+        "title": "How Much Sleep Do Adults Need, and What Actually Helps",
+        "target_keywords": [
+          "how much sleep do adults need",
+          "better sleep checklist",
+          "healthy sleep habits"
+        ],
+        "sources": [
+          {
+            "name": "CDC: About Sleep",
+            "url": "https://www.cdc.gov/sleep/about/index.html"
+          },
+          {
+            "name": "NHLBI: Get Enough Good-Quality Sleep",
+            "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/sleep"
+          }
+        ]
+      },
+      {
+        "id": "us-daily-3",
+        "category": "us-daily",
+        "title": "How to Protect Your Household From Mail Theft and Identity Fraud",
+        "target_keywords": [
+          "prevent identity theft",
+          "credit freeze checklist",
+          "mail theft protection"
+        ],
+        "sources": [
+          {
+            "name": "U.S. Postal Inspection Service: Mail and Package Theft",
+            "url": "https://www.uspis.gov/tips-prevention/mail-theft"
+          },
+          {
+            "name": "FTC: Credit Freezes and Fraud Alerts",
+            "url": "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts"
+          },
+          {
+            "name": "IdentityTheft.gov: Recovery Steps",
+            "url": "https://www.identitytheft.gov/Steps"
+          }
+        ]
+      },
+      {
+        "id": "us-daily-1",
+        "category": "us-daily",
+        "title": "REAL ID and TSA PreCheck: What You Need Before You Fly",
+        "target_keywords": [
+          "real id requirements",
+          "tsa precheck guide",
+          "domestic flight id"
+        ],
+        "sources": [
+          {
+            "name": "TSA: REAL ID",
+            "url": "https://www.tsa.gov/real-id"
+          },
+          {
+            "name": "TSA PreCheck",
+            "url": "https://www.tsa.gov/precheck"
+          }
+        ]
+      },
+      {
+        "id": "us-daily-2",
+        "category": "us-daily",
+        "title": "Winter Car Emergency Kit and Driving Checklist",
+        "target_keywords": [
+          "winter car emergency kit",
+          "roadside safety kit",
+          "winter driving tips"
+        ],
+        "sources": [
+          {
+            "name": "NHTSA: Winter Driving Tips",
+            "url": "https://www.nhtsa.gov/road-safety/winter-driving-tips"
+          },
+          {
+            "name": "Ready.gov: Car Safety",
+            "url": "https://www.ready.gov/car"
+          },
+          {
+            "name": "Ready.gov: Build a Kit",
+            "url": "https://www.ready.gov/kit"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-4",
+        "category": "money-economy",
+        "title": "CDs vs. Savings Accounts: Terms, Early Withdrawal and FDIC Limits",
+        "target_keywords": [
+          "cd vs savings account",
+          "cd early withdrawal penalty",
+          "fdic coverage limit"
+        ],
+        "sources": [
+          {
+            "name": "CFPB: What Is a Certificate of Deposit?",
+            "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/"
+          },
+          {
+            "name": "FDIC: Understanding Deposit Insurance",
+            "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+          },
+          {
+            "name": "IRS Topic 403: Interest Received",
+            "url": "https://www.irs.gov/taxtopics/tc403"
+          }
+        ]
+      }
+    ]
+  },
+  "social_same_as": [
+    "https://bsky.app/profile/brightlifewire.live"
+  ],
+  "promo": {
+    "enabled": true,
+    "target_store_url": "https://your-store.com/",
+    "utm_source": "brightlife-wire",
+    "utm_medium": "editorial_promo"
+  },
+  "analytics": {
+    "goatcounter_site": "",
+    "ga4_measurement_id": "G-N2QEL0RM4L"
+  },
+  "news_briefs": {
+    "max_per_day": 4,
+    "max_per_run": 2,
+    "max_age_hours": 36,
+    "min_summary_words": 25
+  }
 }

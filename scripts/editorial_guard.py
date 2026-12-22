@@ -33,7 +33,31 @@ BANNED_AI_PHRASES = (
     "unlock the power of",
 )
 
+# The pipeline has no testing lab and no human reporter, so copy must never claim one.
+FALSE_EXPERIENCE_RE = re.compile(
+    r"\b(as an? (?:[a-z]+ ){0,3}(?:journalist|editor|reporter|expert)|"
+    r"(?:i|we)(?:'ve| have)? (?:personally )?(?:tested|reviewed|interviewed|spoke|evaluated)|"
+    r"in our (?:tests?|testing|lab|experience)|our (?:reporters?|experts?|testers?))\b",
+    re.IGNORECASE,
+)
+_FIGURE_RE = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?(?:%|percent\b)", re.IGNORECASE)
+_NUMBER_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
+
 NEAR_DUPLICATE_THRESHOLD = 0.82
+
+
+def _number_set(text: str) -> set[str]:
+    """Return every number in text, without thousands separators."""
+    return {m.replace(",", "").rstrip(".") for m in _NUMBER_RE.findall(text or "")}
+
+
+def unsupported_figures(body_html: str, source_text: str, *, money_and_percent_only: bool = False) -> list[str]:
+    """List numbers in the copy that do not appear anywhere in the source text."""
+    plain = strip_html_text(body_html)
+    known = _number_set(source_text)
+    pattern = _FIGURE_RE if money_and_percent_only else _NUMBER_RE
+    missing = [m.strip() for m in pattern.findall(plain) if not _number_set(m) <= known]
+    return sorted(set(missing))
 
 
 def _normalize_headline(title: str) -> str:
@@ -118,6 +142,10 @@ def validate_article(
     for phrase in BANNED_AI_PHRASES:
         if phrase in plain_lower:
             reasons.append(f"Contains banned AI phrase: {phrase}")
+
+    claim = FALSE_EXPERIENCE_RE.search(plain_lower)
+    if claim:
+        reasons.append(f"Claims first-hand experience the site does not have: {claim.group(0)}")
 
     # Source attribution check for wire-derived news items
     is_news = (article.get("article_type") or "news") == "news"

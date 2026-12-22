@@ -1,11 +1,12 @@
 """
-write_articles.py — Rewrite up to 5 pending RSS items per run into original
-reporting across 5 rotating editorial styles via gemini_client.generate_json,
-validated by editorial_guard.py and assigned deterministic slugs.
+write_articles.py — Turn a few pending RSS items per day into short, attributed
+news briefs that state only what the feed summary states. The feed gives us one
+or two sentences, so anything longer would have to be invented.
 """
 
 from __future__ import annotations
 
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import sys
 from typing import Any
@@ -17,31 +18,35 @@ if str(SCRIPTS_DIR) not in sys.path:
 from build_seo import build_fixed_slug  # noqa: E402
 from common import (  # noqa: E402
     ARTICLES_PATH,
+    count_words,
     load_json,
     load_site_config,
     now_utc_iso,
+    record_step_status,
     save_json,
     strip_html_text,
 )
-from editorial_guard import validate_article  # noqa: E402
-from gemini_client import THINKING_CONFIG, GeminiError, generate_json, get_gemini_key_pool  # noqa: E402
+from editorial_guard import unsupported_figures, validate_article  # noqa: E402
+from gemini_client import CALL_STATS, GeminiError, generate_json, get_gemini_key_pool  # noqa: E402
 
-MAX_ITEMS_PER_RUN = 5
-
-STYLE_GUIDANCE = {
-    "investigative_brief": "Write a crisp investigative brief highlighting key facts, timeline, and open questions.",
-    "consumer_impact": "Focus on how this development affects US households, budgets, privacy, or daily decisions.",
-    "policy_breakdown": "Explain the regulatory, legal, or institutional mechanics clearly for general readers.",
-    "practical_checklist": "Summarize the story and include a short practical reader action checklist using <ul><li>.",
-    "trend_analysis": "Place the event in a broader US industry or economic trend without hype or speculation.",
-}
+SKIP_TITLE_PREFIXES = ("almanac", "full transcript", "transcript", "face the nation", "how to watch")
 
 
-def _choose_style(styles: list[str], index: int) -> str:
-    """Rotate deterministically across the 5 configured editorial styles."""
-    if not styles:
-        return "consumer_impact"
-    return styles[index % len(styles)]
+def _parse_utc(value: Any) -> datetime:
+    """Parse an ISO timestamp; unknown values sort as very old."""
+    try:
+        return datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+
+def _is_usable(item: dict[str, Any], cutoff: datetime, min_summary_words: int) -> bool:
+    """Keep fresh items whose feed summary carries enough facts for a brief."""
+    if _parse_utc(item.get("published_at")) < cutoff:
+        return False
+    if str(item.get("source_title") or "").lower().startswith(SKIP_TITLE_PREFIXES):
+        return False
+    return count_words(item.get("rss_summary") or "") >= min_summary_words
 
 
 def _select_balanced_pending(
@@ -81,72 +86,77 @@ def _select_balanced_pending(
     return selected
 
 
-def _build_article_prompt(item: dict[str, Any], style: str, site_name: str) -> str:
-    """Construct the structured JSON prompt for rewriting an RSS item."""
-    guidance = STYLE_GUIDANCE.get(style, "Write clear, accurate, original US news analysis.")
+def _build_article_prompt(item: dict[str, Any]) -> str:
+    """Construct the structured JSON prompt for one attributed news brief."""
     return (
-        f"You are a senior US newsroom editor at {site_name}.\n"
-        f"Editorial style: {style} — {guidance}\n\n"
+        "Write a short news brief for US readers from the wire item below.\n\n"
         f"Source outlet: {item.get('source_name', 'US Wire')}\n"
-        f"Source URL: {item.get('source_url', '')}\n"
-        f"Category: {item.get('category', 'us-daily')}\n"
         f"Original headline: {item.get('source_title') or item.get('title')}\n"
         f"Wire summary: {item.get('rss_summary', '')}\n\n"
         "Requirements:\n"
-        "- Write an original, engaging US-English headline (50-110 chars), NOT copied verbatim from the source.\n"
-        "- Write 320-520 words of original reporting formatted as clean HTML using only <p>, <h2>, <ul>, <li> tags.\n"
-        "- NEVER include <img>, <script>, markdown syntax, or unverified facts beyond the wire summary.\n"
-        "- Explicitly attribute the reporting to the source outlet name inside the article body (e.g., 'according to NPR News').\n"
-        "- Avoid AI clichés like 'delve into', 'tapestry of', 'in today's fast-paced world', or 'game-changer'.\n\n"
+        "- The headline and summary above are ALL the facts you have. Do not add names, numbers, quotes, dates, "
+        "causes, reactions or background that are not in them.\n"
+        "- 60-120 words in 2 short paragraphs, using only <p> tags. Shorter is fine; never pad.\n"
+        "- Name the source outlet in the first paragraph (e.g. 'according to NPR News').\n"
+        "- Plain, neutral wording. Do not claim any reporting, testing or interviews of our own.\n"
+        "- New headline in your own words, 40-100 characters.\n\n"
         "Return valid JSON with exact keys:\n"
-        '{\n'
-        '  "title": "string",\n'
-        '  "summary": "1-2 sentence meta description (120-165 chars)",\n'
-        '  "body_html": "<p>...</p><h2>...</h2><p>...</p>",\n'
-        '  "key_takeaways": ["bullet 1", "bullet 2", "bullet 3"],\n'
-        '  "tags": ["tag1", "tag2", "tag3"]\n'
-        '}'
+        '{"title": "string", "summary": "one sentence, max 160 chars", "body_html": "<p>...</p><p>...</p>", '
+        '"tags": ["tag1", "tag2", "tag3"]}'
     )
 
 
 def main() -> None:
-    """Process up to 5 pending RSS items into published editorial articles."""
+    """Publish up to the daily cap of attributed news briefs."""
     keys = get_gemini_key_pool()
     if not keys:
         print("[write_articles] No Gemini API keys configured; skipping generation.")
         return
 
     config = load_site_config()
-    styles = config.get("editorial_styles") or list(STYLE_GUIDANCE.keys())
+    news_cfg = config.get("news_briefs") or {}
     category_order = [
         str(c.get("slug")) for c in (config.get("categories") or []) if isinstance(c, dict) and c.get("slug")
     ]
-    site_name = config.get("site_name", "BrightLife Wire")
     articles: list[dict[str, Any]] = load_json(ARTICLES_PATH, [])
 
-    pending = [a for a in articles if a.get("status") == "pending"]
-    if not pending:
-        print("[write_articles] No pending articles to process.")
+    now = datetime.now(timezone.utc)
+    published_today = sum(
+        1
+        for a in articles
+        if a.get("status") == "published"
+        and a.get("article_type") == "news"
+        and _parse_utc(a.get("written_at")) >= now - timedelta(hours=24)
+    )
+    limit = min(int(news_cfg.get("max_per_run", 2)), int(news_cfg.get("max_per_day", 4)) - published_today)
+    if limit <= 0:
+        print("[write_articles] Daily news brief cap reached.")
         return
 
-    batch = _select_balanced_pending(pending, category_order, MAX_ITEMS_PER_RUN)
-    published_count = sum(1 for a in articles if a.get("status") == "published")
+    cutoff = now - timedelta(hours=int(news_cfg.get("max_age_hours", 36)))
+    min_summary_words = int(news_cfg.get("min_summary_words", 25))
+    pending = [
+        a for a in articles if a.get("status") == "pending" and _is_usable(a, cutoff, min_summary_words)
+    ]
+    if not pending:
+        print("[write_articles] No usable pending items.")
+        return
+
+    batch = _select_balanced_pending(pending, category_order, limit)
     written = 0
 
     for item in batch:
-        style = _choose_style(styles, published_count + written)
-        prompt = _build_article_prompt(item, style, site_name)
+        prompt = _build_article_prompt(item)
 
         try:
             result = generate_json(
                 prompt,
-                system_instruction="You are an authoritative US digital news editor. Output strict JSON only.",
-                temperature=0.45,
+                system_instruction="You are a careful wire-desk editor. Never state a fact that is not in the input. Output strict JSON only.",
+                temperature=0.2,
                 max_output_tokens=2048,
             )
         except GeminiError as exc:
             print(f"[write_articles] Gemini error for {item.get('id')}: {exc}")
-            item["write_attempts"] = int(item.get("write_attempts") or 0) + 1
             continue
 
         if not isinstance(result, dict):
@@ -158,14 +168,15 @@ def main() -> None:
             "title": strip_html_text(str(result.get("title") or item.get("title") or "")),
             "summary": strip_html_text(str(result.get("summary") or ""))[:240],
             "body_html": str(result.get("body_html") or "").strip(),
-            "key_takeaways": [
-                strip_html_text(str(t)) for t in (result.get("key_takeaways") or []) if str(t).strip()
-            ][:5],
             "tags": [strip_html_text(str(t)) for t in (result.get("tags") or []) if str(t).strip()][:6],
-            "editorial_style": style,
         }
 
-        is_valid, reasons = validate_article(candidate, existing_articles=articles, min_words=180)
+        is_valid, reasons = validate_article(candidate, existing_articles=articles, min_words=35, max_words=180)
+        source_text = f"{item.get('source_title') or ''} {item.get('rss_summary') or ''}"
+        invented = unsupported_figures(f"{candidate['title']} {candidate['body_html']}", source_text)
+        if invented:
+            is_valid = False
+            reasons.append(f"Numbers not in the source: {', '.join(invented)}")
         if not is_valid:
             print(f"[write_articles] Guard rejected {item.get('id')}: {'; '.join(reasons)}")
             item["write_attempts"] = int(item.get("write_attempts") or 0) + 1
@@ -187,6 +198,7 @@ def main() -> None:
         written += 1
 
     save_json(ARTICLES_PATH, articles)
+    record_step_status("news_briefs", published=written, gemini_stats=CALL_STATS)
     print(f"[write_articles] Processed {len(batch)} balanced pending items; published {written}.")
 
 

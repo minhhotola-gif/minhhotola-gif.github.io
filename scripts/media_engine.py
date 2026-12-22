@@ -1,6 +1,6 @@
 """
 media_engine.py — 3-step DMCA-safe image pipeline:
-1. Gemini Text JSON (thinkingBudget: 0) routes wikipedia_person / stock_photo / ai_illustration
+1. Gemini Text JSON routes wikipedia_person / stock_photo / ai_illustration
    with is_politician_or_real_person guard and 2-3 English queries.
 2. Fetches up to 4 landscape candidates (deduped via data/used_media_urls.json) from 6 clean sources:
    Wikimedia Commons/Wikipedia, Unsplash (rate-capped + download_location + UTM credit),
@@ -45,13 +45,12 @@ load_dotenv()
 
 ALLOWED_LICENSES = {"cc0", "pdm", "by", "by-sa"}
 DISALLOWED_LICENSE_TOKENS = ("nc", "nd")
-THINKING_CONFIG = {"thinkingBudget": 0}
 IMAGE_WIDTH = 1200
 IMAGE_HEIGHT = 675
 MAX_IMAGE_BYTES = 200 * 1024
 MAX_CANDIDATES = 4
 HTTP_TIMEOUT = 20
-USER_AGENT = "YourNewsBrandMediaBot/2.0 (https://your-domain.com/dmca.html)"
+USER_AGENT = "BrightLifeWireMediaBot/2.0 (https://brightlifewire.live/dmca.html)"
 
 MAX_UNSPLASH_CALLS_PER_RUN = 15
 _unsplash_calls_this_run = 0

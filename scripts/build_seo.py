@@ -2,7 +2,7 @@
 build_seo.py — Render static HTML pages with fixed slug + 6-char hash,
 sanitize_credit_html, max-image-preview:large, OG 1200x675, JSON-LD
 NewsArticle + NewsMediaOrganization, category hubs, dashboard.html shell,
-sitemap.xml, news-sitemap.xml, feed.xml (RSS 2.0), robots.txt, legal pages,
+sitemap.xml, /tools/ calculators, feed.xml (RSS 2.0), robots.txt, legal pages,
 and data/news.json (latest 50 items).
 """
 
@@ -25,10 +25,12 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from build_tools import TOOLS, render_tool_body, render_tool_card, render_tools_hub  # noqa: E402
 from common import (  # noqa: E402
     ARTICLES_PATH,
     NEWS_PATH,
     REPO_ROOT,
+    is_indexable,
     load_json,
     load_site_config,
     now_utc_iso,
@@ -114,6 +116,7 @@ def _build_news_json_items(published: list[dict[str, Any]]) -> list[dict[str, st
                 "image": f"/{img}" if img else "",
                 "published_at": str(art.get("published_at") or art.get("written_at") or now_utc_iso()),
                 "source_name": str(art.get("source_name") or "Editorial Desk"),
+                "article_type": str(art.get("article_type") or "news"),
             }
         )
     return items
@@ -124,6 +127,8 @@ def _render_nav(categories: list[dict[str, Any]], active_slug: str = "") -> str:
     links = [
         f'<a class="nav-link{" is-active" if active_slug == "home" else ""}" href="/">Home</a>'
     ]
+    tools_cls = "nav-link is-active" if active_slug == "tools" else "nav-link"
+    links.append(f'<a class="{tools_cls}" href="/tools/">Calculators</a>')
     for cat in categories:
         slug = html.escape(cat["slug"])
         name = html.escape(cat["name"])
@@ -201,7 +206,7 @@ def _render_layout(
 <body data-category="{html.escape(body_category)}">
   <div class="site-topbar">
     <div class="container">
-      <span>Independent US News, Consumer Finance, Health &amp; Home Readiness</span>
+      <span>Sourced Guides, Calculators &amp; Daily US Briefs</span>
       <span><a href="/feed.xml">RSS</a> &middot; <a href="/editorial-policy.html">Editorial Standards</a></span>
     </div>
   </div>
@@ -209,7 +214,7 @@ def _render_layout(
     <div class="container">
       <div class="header-brand-row">
         <a class="site-logo" href="/">{safe_site}</a>
-        <span class="site-tagline">Verified US Reporting &amp; Practical Consumer Guides</span>
+        <span class="site-tagline">Practical guides built on official US sources</span>
       </div>
       <nav class="site-nav" aria-label="Primary Categories">
         {_render_nav(categories, active_nav)}
@@ -228,7 +233,7 @@ def _render_layout(
       <div class="footer-grid">
         <div>
           <strong>{safe_site}</strong>
-          <p>Independent digital publication covering US tech, economy, health, home energy preparedness, and national briefings.</p>
+          <p>Guides and calculators for US households, drafted with AI assistance from linked official sources, plus short attributed news briefs.</p>
           <p>Newsroom contact: <a href="mailto:{html.escape(contact_email)}">{html.escape(contact_email)}</a></p>
         </div>
         <div>
@@ -250,7 +255,7 @@ def _render_layout(
         </div>
       </div>
       <div class="footer-bottom">
-        <p>Affiliate Disclosure: {safe_site} may earn commissions from qualifying partner links at no additional cost to readers. Visual media uses local verified public-domain or commercial-safe assets.</p>
+        <p>Affiliate disclosure: some links may earn {safe_site} a commission at no extra cost to you. Image credits appear under each picture.</p>
       </div>
     </div>
   </footer>
@@ -316,8 +321,11 @@ def _render_homepage(config: dict[str, Any], published: list[dict[str, Any]]) ->
     categories = config.get("categories") or []
     cat_names = _category_name_map(config)
 
+    guides = [a for a in published if is_indexable(a)]
+    briefs = [a for a in published if not is_indexable(a)]
+
     if published:
-        lead = published[0]
+        lead = (guides or published)[0]
         lead_slug = html.escape(lead["slug"])
         lead_title = html.escape(lead.get("title") or "")
         lead_summary = html.escape(lead.get("summary") or "")
@@ -336,13 +344,13 @@ def _render_homepage(config: dict[str, Any], published: list[dict[str, Any]]) ->
         <h1><a href="/articles/{lead_slug}/">{lead_title}</a></h1>
         <p>{lead_summary}</p>
         <div class="article-meta">
-          <span>{_format_display_date(lead.get("published_at"))}</span>
+          <span>{_format_display_date(lead.get("written_at") or lead.get("published_at"))}</span>
           <span>&middot;</span>
           <span>{html.escape(lead.get("source_name") or "Editorial Desk")}</span>
         </div>
       </div>
     </article>"""
-        cards_html = "\n".join(_render_article_card(a, cat_names) for a in published[1:13])
+        cards_html = "\n".join(_render_article_card(a, cat_names) for a in guides if a is not lead)
     else:
         lead_block = f"""<section class="hero-lead">
       <div class="hero-lead-body">
@@ -356,14 +364,14 @@ def _render_homepage(config: dict[str, Any], published: list[dict[str, Any]]) ->
     category_blocks = ""
     for cat in categories:
         c_slug = cat["slug"]
-        c_items = [a for a in published if a.get("category") == c_slug][:3]
+        c_items = [a for a in briefs if a.get("category") == c_slug][:3]
         if not c_items:
             continue
         c_cards = "\n".join(_render_article_card(a, cat_names) for a in c_items)
         category_blocks += f"""
 <section aria-labelledby="sec-{html.escape(c_slug)}">
   <div class="section-header">
-    <h2 id="sec-{html.escape(c_slug)}">{html.escape(cat["name"])}</h2>
+    <h2 id="sec-{html.escape(c_slug)}">{html.escape(cat["name"])} Briefs</h2>
     <a class="section-more" href="/category/{html.escape(c_slug)}/">View All &rarr;</a>
   </div>
   <div class="card-grid">
@@ -382,11 +390,18 @@ def _render_homepage(config: dict[str, Any], published: list[dict[str, Any]]) ->
     </div>
 
     <div class="section-header">
-      <h2>Latest Dispatches</h2>
-      <a class="section-more" href="/feed.xml">RSS Feed &rarr;</a>
+      <h2>Free Calculators</h2>
+      <a class="section-more" href="/tools/">All calculators &rarr;</a>
     </div>
     <div class="card-grid">
-      {cards_html or '<p>No articles published yet. Trigger the update-news workflow to publish stories.</p>'}
+      {"".join(render_tool_card(t) for t in TOOLS)}
+    </div>
+
+    <div class="section-header">
+      <h2>Guides</h2>
+    </div>
+    <div class="card-grid">
+      {cards_html or '<p>New guides are on the way.</p>'}
     </div>
     {category_blocks}
   </div>
@@ -410,8 +425,8 @@ def _render_homepage(config: dict[str, Any], published: list[dict[str, Any]]) ->
     }
     return _render_layout(
         config=config,
-        title=f"{site_name} — US Tech, Money, Health, Home Energy & Daily News",
-        description=config.get("niche", "US news and practical consumer guides."),
+        title=f"{site_name} — Home Backup, Health & Money Guides and Calculators",
+        description="Free calculators and plain-English guides for US households, built on official sources: outage backup, indoor air, savings, home security and more.",
         canonical_url=f"{base_url}/",
         body_html=body_html,
         body_category="general",
@@ -433,7 +448,12 @@ def _render_category_page(
     c_desc = cat.get("description") or f"Latest {c_name} reporting and consumer guides."
 
     matching = [a for a in published if a.get("category") == c_slug]
-    cards_html = "\n".join(_render_article_card(a, cat_names) for a in matching[:24])
+    guides = [a for a in matching if is_indexable(a)]
+    briefs = [a for a in matching if not is_indexable(a)][:12]
+    cards_html = "\n".join(
+        [render_tool_card(t) for t in TOOLS if t["category"] == c_slug]
+        + [_render_article_card(a, cat_names) for a in guides + briefs]
+    )
 
     body_html = f"""<div class="breadcrumb"><a href="/">Home</a> &rsaquo; {html.escape(c_name)}</div>
 <div class="section-header" style="margin-top: 8px;">
@@ -464,7 +484,49 @@ def _render_category_page(
     )
 
 
-def _render_article_page(config: dict[str, Any], art: dict[str, Any]) -> str:
+def _render_sources_box(art: dict[str, Any], site_name: str) -> str:
+    """List every source page behind a guide, or the outlet behind a news brief."""
+    policy = 'See our <a href="/editorial-policy.html">Editorial Policy</a>.'
+    if art.get("sources"):
+        items = "".join(
+            f'<li><a href="{html.escape(s["url"], quote=True)}" rel="noopener" target="_blank">{html.escape(s["name"])}</a></li>'
+            for s in art["sources"]
+        )
+        return f"""<aside class="source-box">
+      <h3>Sources</h3>
+      <ul>{items}</ul>
+      <p>Drafted with AI assistance from the pages above. {policy}</p>
+    </aside>"""
+    source_url = (art.get("source_url") or "").strip()
+    if source_url.startswith(("https://", "http://")):
+        link = (
+            f'<a href="{html.escape(source_url, quote=True)}" rel="noopener noreferrer nofollow" '
+            f'target="_blank">{html.escape(art.get("source_name") or "the original report")}</a>'
+        )
+        return f"""<aside class="source-box">
+      <h3>Read the original report</h3>
+      <p>This AI-assisted brief summarizes reporting by {link}. {policy}</p>
+    </aside>"""
+    return f"""<aside class="source-box">
+      <h3>About this page</h3>
+      <p>Drafted with AI assistance by {html.escape(site_name)}. {policy}</p>
+    </aside>"""
+
+
+def _render_related(art: dict[str, Any], published: list[dict[str, Any]], cat_names: dict[str, str]) -> str:
+    """Link to calculators and guides, same category first."""
+    category = art.get("category")
+    tools = [t for t in TOOLS if t["category"] == category]
+    guides = [a for a in published if is_indexable(a) and a["slug"] != art["slug"]]
+    guides.sort(key=lambda a: a.get("category") != category)
+    cards = [render_tool_card(t) for t in tools] + [_render_article_card(a, cat_names) for a in guides]
+    if not cards:
+        return ""
+    return f"""<section class="section-header"><h2>Related Guides &amp; Calculators</h2></section>
+    <div class="card-grid">{"".join(cards[:3])}</div>"""
+
+
+def _render_article_page(config: dict[str, Any], art: dict[str, Any], published: list[dict[str, Any]]) -> str:
     base_url = config.get("base_url", "https://your-domain.com").rstrip("/")
     site_name = config.get("site_name", "Your News Brand")
     cat_names = _category_name_map(config)
@@ -504,15 +566,9 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any]) -> str:
   </ul>
 </section>"""
 
-    source_name = art.get("source_name") or f"{site_name} Desk"
-    source_url = (art.get("source_url") or "").strip()
-    if source_url.startswith(("https://", "http://")):
-        source_link = (
-            f'<a href="{html.escape(source_url, quote=True)}" '
-            f'rel="noopener noreferrer nofollow" target="_blank">{html.escape(source_name)}</a>'
-        )
-    else:
-        source_link = html.escape(source_name)
+    updated_html = ""
+    if is_indexable(art) and modified_iso[:10] > published_iso[:10]:
+        updated_html = f' &middot; Updated <time datetime="{html.escape(modified_iso)}">{_format_display_date(modified_iso)}</time>'
 
     body_content = _sanitize_article_body_html(art.get("body_html") or "")
 
@@ -529,7 +585,7 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any]) -> str:
       <p class="article-dek">{html.escape(summary)}</p>
       <div class="article-byline">
         By <strong>{html.escape(site_name)} Editorial Desk</strong> &middot;
-        Published <time datetime="{html.escape(published_iso)}">{_format_display_date(published_iso)}</time>
+        Published <time datetime="{html.escape(published_iso)}">{_format_display_date(published_iso)}</time>{updated_html}
       </div>
     </header>
     {figure_html}
@@ -538,10 +594,8 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any]) -> str:
       {body_content}
     </div>
     <div data-promo-slot="true" data-promo-layout="inline"></div>
-    <aside class="source-box">
-      <h3>Source Attribution</h3>
-      <p>Reported and analyzed using information from {source_link}. Read our <a href="/editorial-policy.html">Editorial Policy</a> for verification standards.</p>
-    </aside>
+    {_render_sources_box(art, site_name)}
+    {_render_related(art, published, cat_names)}
     <div data-newsletter-slot="true"></div>
   </article>
   <aside class="article-sidebar">
@@ -551,7 +605,7 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any]) -> str:
 
     news_article_ld: dict[str, Any] = {
         "@context": "https://schema.org",
-        "@type": "NewsArticle",
+        "@type": "Article" if is_indexable(art) else "NewsArticle",
         "headline": title[:110],
         "description": summary,
         "datePublished": published_iso,
@@ -576,6 +630,7 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any]) -> str:
         body_html=article_html,
         body_category=cat_slug,
         active_nav=cat_slug,
+        robots="index, follow, max-image-preview:large" if is_indexable(art) else "noindex, follow",
         og_type="article",
         og_image_url=og_image_url,
         json_ld_blocks=[news_article_ld, _org_json_ld(config)],
@@ -596,8 +651,8 @@ def _render_legal_pages(config: dict[str, Any]) -> None:
             f"About {site_name}, our 5-niche US editorial mission, and newsroom contacts.",
             f"""<div class="page-prose">
   <h1>About {safe_site}</h1>
-  <p>{safe_site} is an independent US digital news and consumer research hub covering Technology &amp; AI, Money &amp; Economy, Health &amp; Wellness, Home Energy &amp; Preparedness, and US Daily briefings.</p>
-  <p>Our goal is to pair timely wire reporting with practical, evidence-based guides that help American households make informed decisions.</p>
+  <p>{safe_site} publishes free calculators, practical guides for US households, and short news briefs that link to the original report.</p>
+  <p>It is a small, largely automated site. Guides are drafted by AI software from the official pages listed at the end of each guide. We do not run a testing lab, and we say so rather than implying hands-on reviews.</p>
   <p>Editorial &amp; Business Inquiries: <a href="mailto:{safe_email}">{safe_email}</a></p>
 </div>""",
         ),
@@ -606,18 +661,22 @@ def _render_legal_pages(config: dict[str, Any]) -> None:
             f"Verification, attribution, AI-assistance disclosure, and correction standards at {site_name}.",
             f"""<div class="page-prose">
   <h1>Editorial Policy &amp; Standards</h1>
-  <p>{safe_site} attributes primary wire reporting to named authoritative outlets and separates factual reporting from partner recommendations.</p>
-  <p>Every draft passes automated editorial quality gates checking source attribution, factual framing, and non-duplication. Visual assets are sourced exclusively from verified public-domain or commercial-safe licenses and stored locally.</p>
+  <p><strong>Guides</strong> are drafted with AI from official sources, such as federal agencies, that are linked on the page. Automated checks reject a draft if a dollar amount or percentage does not appear in those sources, or if it claims first-hand testing. Older guides without a source list are being rewritten to this standard.</p>
+  <p><strong>News briefs</strong> are AI-written summaries of a headline and summary published by a named outlet, with a link to the original. We do not add reporting of our own, and we ask search engines not to index them.</p>
+  <p><strong>Affiliate links</strong> are labelled. They do not affect which guides we publish or what the calculators show.</p>
+  <p>Automated checks do not catch everything. For health, tax or financial decisions, check the linked source or ask a professional.</p>
   <p>To request a correction, email <a href="mailto:{safe_email}">{safe_email}</a>.</p>
 </div>""",
         ),
         "privacy.html": (
             f"Privacy Policy | {site_name}",
-            f"Reader privacy, cookie-free analytics, and newsletter data handling at {site_name}.",
+            f"Reader privacy, analytics cookies, and newsletter data handling at {site_name}.",
             f"""<div class="page-prose">
   <h1>Privacy Policy</h1>
   <p>{safe_site} respects reader privacy. Newsletter email addresses submitted through our signup forms are used solely to deliver requested briefings and may be unsubscribed at any time.</p>
-  <p>Traffic measurement is configured via privacy-respecting analytics tools. Partner affiliate links include campaign UTM parameters and may earn commissions when readers make qualifying purchases.</p>
+  <p>We use Google Analytics 4 to measure traffic. It sets cookies and sends usage data, such as pages viewed, device type and approximate location, to Google. You can block it with your browser's cookie settings or <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a>.</p>
+  <p>Newsletter sign-ups are delivered to us through FormSubmit. Calculator inputs stay in your browser.</p>
+  <p>Affiliate links take you to retailers such as Amazon, which may set their own cookies and pay us a commission on qualifying purchases.</p>
   <p>Privacy questions: <a href="mailto:{safe_email}">{safe_email}</a></p>
 </div>""",
         ),
@@ -806,70 +865,42 @@ def _write_robots_txt(config: dict[str, Any]) -> None:
         "Allow: /\n"
         "Disallow: /dashboard.html\n\n"
         f"Sitemap: {base_url}/sitemap.xml\n"
-        f"Sitemap: {base_url}/news-sitemap.xml\n"
     )
     (REPO_ROOT / "robots.txt").write_text(content, encoding="utf-8")
 
 
-def _write_sitemaps(config: dict[str, Any], published: list[dict[str, Any]]) -> None:
+def _write_sitemap(config: dict[str, Any], published: list[dict[str, Any]]) -> None:
+    """Write sitemap.xml with only the pages meant for search engines."""
     base_url = config.get("base_url", "https://your-domain.com").rstrip("/")
-    site_name = config.get("site_name", "Your News Brand")
     categories = config.get("categories") or []
-    today_iso = now_utc_iso()
-
-    # 1. Standard sitemap.xml
     urlset = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
 
-    def add_url(loc: str, lastmod: str, changefreq: str, priority: str) -> None:
+    def add_url(loc: str, lastmod: str = "") -> None:
         u = ET.SubElement(urlset, "url")
         ET.SubElement(u, "loc").text = loc
-        ET.SubElement(u, "lastmod").text = lastmod
-        ET.SubElement(u, "changefreq").text = changefreq
-        ET.SubElement(u, "priority").text = priority
+        if lastmod:
+            ET.SubElement(u, "lastmod").text = lastmod
 
-    add_url(f"{base_url}/", today_iso, "hourly", "1.0")
+    guides = [a for a in published if is_indexable(a)]
+
+    def newest(items: list[dict[str, Any]]) -> str:
+        """Last real change; an always-now lastmod teaches Google to ignore the field."""
+        return max((str(a.get("written_at") or a.get("published_at")) for a in items), default="")
+
+    add_url(f"{base_url}/", newest(published))
     for legal in ("about.html", "editorial-policy.html", "privacy.html", "dmca.html"):
-        add_url(f"{base_url}/{legal}", today_iso, "monthly", "0.4")
+        add_url(f"{base_url}/{legal}")
+    add_url(f"{base_url}/tools/")
+    for tool in TOOLS:
+        add_url(f"{base_url}/tools/{tool['slug']}/")
     for cat in categories:
-        add_url(f"{base_url}/category/{cat['slug']}/", today_iso, "daily", "0.8")
-    for art in published:
-        lastmod = str(art.get("written_at") or art.get("published_at") or today_iso)
-        add_url(f"{base_url}/articles/{art['slug']}/", lastmod, "weekly", "0.7")
+        add_url(f"{base_url}/category/{cat['slug']}/", newest([a for a in published if a.get("category") == cat["slug"]]))
+    for art in guides:
+        add_url(f"{base_url}/articles/{art['slug']}/", newest([art]))
 
     ET.indent(urlset, space="  ")
     (REPO_ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(urlset, encoding="unicode") + "\n",
-        encoding="utf-8",
-    )
-
-    # 2. Google News sitemap (news-sitemap.xml)
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
-    recent_news = [a for a in published if _parse_iso_dt(a.get("published_at")) >= cutoff]
-    if not recent_news:
-        recent_news = published[:20]
-
-    news_root = ET.Element(
-        "urlset",
-        {
-            "xmlns": "http://www.sitemaps.org/schemas/sitemap/0.9",
-            "xmlns:news": "http://www.google.com/schemas/sitemap-news/0.9",
-        },
-    )
-    for art in recent_news[:100]:
-        u = ET.SubElement(news_root, "url")
-        ET.SubElement(u, "loc").text = f"{base_url}/articles/{art['slug']}/"
-        news_el = ET.SubElement(u, "news:news")
-        pub_el = ET.SubElement(news_el, "news:publication")
-        ET.SubElement(pub_el, "news:name").text = site_name
-        ET.SubElement(pub_el, "news:language").text = "en"
-        ET.SubElement(news_el, "news:publication_date").text = str(
-            art.get("published_at") or art.get("written_at") or today_iso
-        )
-        ET.SubElement(news_el, "news:title").text = str(art.get("title") or "")
-
-    ET.indent(news_root, space="  ")
-    (REPO_ROOT / "news-sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(news_root, encoding="unicode") + "\n",
         encoding="utf-8",
     )
 
@@ -965,20 +996,42 @@ def main() -> None:
             encoding="utf-8",
         )
 
-    # 3. Article detail pages
+    # 3. Calculators
+    base_url = config.get("base_url", "").rstrip("/")
+    site_name = config.get("site_name", "")
+    tool_pages = [("", "Free Calculators", "Free calculators for outage backup, indoor air and savings.", "general", render_tools_hub())]
+    tool_pages += [(t["slug"], t["title"], t["description"], t["category"], render_tool_body(t)) for t in TOOLS]
+    for slug, title, description, category, body_html in tool_pages:
+        path = f"tools/{slug}/" if slug else "tools/"
+        (REPO_ROOT / path).mkdir(parents=True, exist_ok=True)
+        (REPO_ROOT / path / "index.html").write_text(
+            _render_layout(
+                config=config,
+                title=f"{title} | {site_name}",
+                description=description,
+                canonical_url=f"{base_url}/{path}",
+                body_html=body_html,
+                body_category=category,
+                active_nav="tools",
+                json_ld_blocks=[_org_json_ld(config)],
+            ),
+            encoding="utf-8",
+        )
+
+    # 4. Article detail pages
     for art in published:
         art_dir = REPO_ROOT / "articles" / art["slug"]
         art_dir.mkdir(parents=True, exist_ok=True)
         (art_dir / "index.html").write_text(
-            _render_article_page(config, art),
+            _render_article_page(config, art, published),
             encoding="utf-8",
         )
 
-    # 4. E-E-A-T legal pages, dashboard shell, robots.txt, sitemaps, RSS, and data/news.json
+    # 5. E-E-A-T legal pages, dashboard shell, robots.txt, sitemaps, RSS, and data/news.json
     _render_legal_pages(config)
     _render_dashboard_shell(config)
     _write_robots_txt(config)
-    _write_sitemaps(config, published)
+    _write_sitemap(config, published)
     _write_rss_feed(config, published)
 
     news_items = _build_news_json_items(published)

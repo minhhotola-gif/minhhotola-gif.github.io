@@ -42,7 +42,7 @@ STUB_PREFIXES = (
 
 MAX_ITEMS_PER_FEED = 12
 FEED_TIMEOUT_SECONDS = 20
-USER_AGENT = "YourNewsBrandBot/2.0 (+https://your-domain.com/editorial-policy.html)"
+USER_AGENT = "BrightLifeWireBot/2.0 (+https://brightlifewire.live/editorial-policy.html)"
 
 
 def is_stub_title(title: str) -> bool:

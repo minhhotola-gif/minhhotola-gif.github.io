@@ -1,6 +1,6 @@
 """
 gemini_client.py — REST client for Google Gemini v1beta API with multi-key rotation,
-strict thinkingBudget=0 JSON enforcement, and multimodal Vision JSON support.
+model fallback, JSON output, and multimodal Vision JSON support.
 """
 
 from __future__ import annotations
@@ -18,12 +18,31 @@ import requests
 load_dotenv()
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
-DEFAULT_TEXT_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
-DEFAULT_VISION_MODEL = os.getenv("GEMINI_VISION_MODEL", DEFAULT_TEXT_MODEL).strip() or DEFAULT_TEXT_MODEL
-THINKING_CONFIG = {"thinkingBudget": 0}
+
+
+def _model_list(env_name: str, default: str) -> list[str]:
+    """Read a comma-separated model preference list from the environment."""
+    raw = os.getenv(env_name, "").strip() or default
+    return [m.strip() for m in raw.split(",") if m.strip()]
+
+
+# Tried in order: a retired or rejected model falls through to the next one.
+TEXT_MODELS = _model_list("GEMINI_MODEL", "gemini-3.5-flash-lite,gemini-3.1-flash-lite")
+VISION_MODELS = _model_list("GEMINI_VISION_MODEL", ",".join(TEXT_MODELS))
+LONGFORM_MODELS = _model_list("GEMINI_LONGFORM_MODEL", "gemini-3.8-flash," + ",".join(TEXT_MODELS))
 MIN_JSON_OUTPUT_TOKENS = 1024
-REQUEST_TIMEOUT_SECONDS = 60
+REQUEST_TIMEOUT_SECONDS = 90
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
+
+# Outcome of every call in this process, so scripts can report an AI outage.
+CALL_STATS: dict[str, Any] = {"ok": 0, "failed": 0, "last_error": ""}
+
+
+def _thinking_config(model: str) -> dict[str, Any]:
+    """Lowest thinking setting each model family accepts (Gemini 3+ rejects thinkingBudget=0)."""
+    if model.startswith("gemini-2."):
+        return {"thinkingBudget": 0}
+    return {"thinkingLevel": "minimal" if "lite" in model else "low"}
 
 
 class GeminiError(RuntimeError):
@@ -70,84 +89,90 @@ def _parse_json_payload(raw_text: str) -> Any:
             start = cleaned.find(open_ch)
             end = cleaned.rfind(close_ch)
             if start != -1 and end > start:
-                return json.loads(cleaned[start : end + 1])
-        raise
+                try:
+                    return json.loads(cleaned[start : end + 1])
+                except json.JSONDecodeError:
+                    continue
+        raise GeminiError("Gemini returned text that is not valid JSON")
 
 
 def _post_generate_content(
     *,
-    model: str,
+    models: list[str],
     contents: list[dict[str, Any]],
     generation_config: dict[str, Any],
     system_instruction: str | None = None,
     timeout: int = REQUEST_TIMEOUT_SECONDS,
 ) -> dict[str, Any]:
-    """Call Gemini REST generateContent endpoint, rotating API keys on 429/5xx."""
+    """Call generateContent, rotating API keys on 429/5xx and models on 400/404."""
     keys = get_gemini_key_pool()
     if not keys:
         raise GeminiError("No Gemini API keys configured (GEMINI_API_KEYS / GEMINI_API_KEY_4 / GEMINI_API_KEY_5).")
 
-    url = f"{GEMINI_API_BASE}/{model}:generateContent"
-    body: dict[str, Any] = {
-        "contents": contents,
-        "generationConfig": generation_config,
-    }
-    if system_instruction:
-        body["systemInstruction"] = {"parts": [{"text": system_instruction}]}
+    last_error = ""
+    for model in models:
+        config = {**generation_config, "thinkingConfig": _thinking_config(model)}
+        body: dict[str, Any] = {"contents": contents, "generationConfig": config}
+        if system_instruction:
+            body["systemInstruction"] = {"parts": [{"text": system_instruction}]}
 
-    last_error: Exception | None = None
-    total_attempts = max(len(keys), 2) if len(keys) > 1 else 2
+        total_attempts = max(len(keys), 2)
+        attempt = 0
+        while attempt < total_attempts:
+            try:
+                resp = requests.post(
+                    f"{GEMINI_API_BASE}/{model}:generateContent",
+                    headers={"Content-Type": "application/json", "x-goog-api-key": keys[attempt % len(keys)]},
+                    json=body,
+                    timeout=timeout,
+                )
+            except requests.RequestException as exc:
+                last_error = f"{model}: {type(exc).__name__}"
+                attempt += 1
+                time.sleep(min(1.5 * attempt, 5.0))
+                continue
 
-    for attempt in range(total_attempts):
-        api_key = keys[attempt % len(keys)]
-        try:
-            resp = requests.post(
-                url,
-                headers={
-                    "Content-Type": "application/json",
-                    "x-goog-api-key": api_key,
-                },
-                json=body,
-                timeout=timeout,
-            )
-        except requests.RequestException as exc:
-            last_error = exc
-            time.sleep(min(1.5 * (attempt + 1), 5.0))
-            continue
+            if resp.status_code == 200:
+                CALL_STATS["ok"] += 1
+                return resp.json()
 
-        if resp.status_code == 200:
-            return resp.json()
+            snippet = resp.text[:300].replace("\n", " ")
+            last_error = f"{model}: HTTP {resp.status_code} {snippet}"
+            print(f"[gemini_client] {last_error}")
 
-        if resp.status_code in RETRYABLE_STATUS_CODES or resp.status_code in (401, 403):
-            last_error = GeminiError(f"Gemini HTTP {resp.status_code} on key index {attempt % len(keys)}")
-            if attempt + 1 < total_attempts:
-                time.sleep(min(1.5 * (attempt + 1), 6.0))
-            continue
+            if resp.status_code == 400 and "thinkingConfig" in config:
+                # Thinking options change between model versions; retry once without them.
+                del config["thinkingConfig"]
+                continue
+            if resp.status_code in RETRYABLE_STATUS_CODES or resp.status_code in (400, 401, 403):
+                # 400 is also what an invalid API key returns, so give the other keys a chance.
+                attempt += 1
+                if attempt < total_attempts:
+                    time.sleep(min(1.5 * attempt, 6.0))
+                continue
+            break  # e.g. 404: this model is gone, move on to the next one
 
-        snippet = resp.text[:300].replace("\n", " ")
-        raise GeminiError(f"Gemini HTTP {resp.status_code}: {snippet}")
-
-    raise GeminiError(f"Gemini request failed after {total_attempts} attempts: {last_error}")
+    CALL_STATS["failed"] += 1
+    CALL_STATS["last_error"] = last_error
+    raise GeminiError(f"Gemini request failed on every model and key: {last_error}")
 
 
 def generate_text(
     prompt: str,
     *,
     system_instruction: str | None = None,
-    model: str | None = None,
+    models: list[str] | None = None,
     temperature: float = 0.7,
     max_output_tokens: int = 2048,
 ) -> str:
     """Generate plain text using Gemini REST API."""
-    chosen_model = model or DEFAULT_TEXT_MODEL
     payload = _post_generate_content(
-        model=chosen_model,
+        models=models or TEXT_MODELS,
         contents=[{"role": "user", "parts": [{"text": prompt}]}],
         system_instruction=system_instruction,
         generation_config={
             "temperature": temperature,
             "maxOutputTokens": max(256, int(max_output_tokens)),
-            "thinkingConfig": dict(THINKING_CONFIG),
         },
     )
     return _extract_text_from_response(payload)
@@ -157,22 +182,20 @@ def generate_json(
     prompt: str,
     *,
     system_instruction: str | None = None,
-    model: str | None = None,
+    models: list[str] | None = None,
     temperature: float = 0.4,
     max_output_tokens: int = 2048,
 ) -> Any:
-    """Generate structured JSON via Gemini REST API with thinkingBudget=0 and >=1024 tokens."""
-    chosen_model = model or DEFAULT_TEXT_MODEL
+    """Generate structured JSON via Gemini REST API."""
     enforced_tokens = max(MIN_JSON_OUTPUT_TOKENS, int(max_output_tokens))
     payload = _post_generate_content(
-        model=chosen_model,
+        models=models or TEXT_MODELS,
         contents=[{"role": "user", "parts": [{"text": prompt}]}],
         system_instruction=system_instruction,
         generation_config={
             "temperature": temperature,
             "maxOutputTokens": enforced_tokens,
             "responseMimeType": "application/json",
-            "thinkingConfig": dict(THINKING_CONFIG),
         },
     )
     raw_text = _extract_text_from_response(payload)
@@ -184,15 +207,14 @@ def generate_vision_json(
     images: list[tuple[bytes, str]],
     *,
     system_instruction: str | None = None,
-    model: str | None = None,
+    models: list[str] | None = None,
     temperature: float = 0.2,
     max_output_tokens: int = 1024,
 ) -> Any:
-    """Generate structured JSON from multimodal text + base64 images with thinkingBudget=0."""
+    """Generate structured JSON from multimodal text + base64 images."""
     if not images:
         raise ValueError("generate_vision_json requires at least one (bytes, mime_type) image.")
 
-    chosen_model = model or DEFAULT_VISION_MODEL
     enforced_tokens = max(MIN_JSON_OUTPUT_TOKENS, int(max_output_tokens))
     parts: list[dict[str, Any]] = [{"text": prompt}]
     for img_bytes, mime_type in images:
@@ -206,14 +228,13 @@ def generate_vision_json(
         )
 
     payload = _post_generate_content(
-        model=chosen_model,
+        models=models or VISION_MODELS,
         contents=[{"role": "user", "parts": parts}],
         system_instruction=system_instruction,
         generation_config={
             "temperature": temperature,
             "maxOutputTokens": enforced_tokens,
             "responseMimeType": "application/json",
-            "thinkingConfig": dict(THINKING_CONFIG),
         },
     )
     raw_text = _extract_text_from_response(payload)
