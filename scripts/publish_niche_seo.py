@@ -34,7 +34,7 @@ from fact_check import find_contradictions  # noqa: E402
 from gemini_client import CALL_STATS, LONGFORM_MODELS, GeminiError, generate_json, get_gemini_key_pool  # noqa: E402
 from source_reader import read_sources  # noqa: E402
 
-MIN_WORDS = 700
+MIN_WORDS = 450
 MAX_WORDS = 1300
 MIN_SOURCES = 2
 MAX_TOPICS_TRIED_PER_RUN = 3
@@ -139,7 +139,8 @@ def _draft_guide(
         return None
 
     min_words, max_words = limits
-    source_text = " ".join(s["text"] for s in sources)
+    # Names are included so the fact check accepts "the FTC says" for text that came from the FTC.
+    source_text = "\n\n".join(f"{s['name']} ({s['url']}): {s['text']}" for s in sources)
     base_prompt = _build_seo_prompt(topic, sources, min_words, max_words, today)
     prompt = base_prompt
     now_iso = now_utc_iso()

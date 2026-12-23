@@ -78,7 +78,7 @@
   ],
   "niche_seo": {
     "daily_count": 2,
-    "min_words": 700,
+    "min_words": 450,
     "max_words": 1300,
     "seed_topics": [
       {
@@ -343,6 +343,10 @@
           "air purifier for wildfire smoke"
         ],
         "sources": [
+          {
+            "name": "EPA: Indoor Air Filtration for Wildfire Smoke",
+            "url": "https://www.epa.gov/wildfires/indoor-air-filtration"
+          },
           {
             "name": "ENERGY STAR: How to Choose a Room Air Cleaner",
             "url": "https://www.energystar.gov/products/ask-the-experts/how-choose-room-air-cleaner"

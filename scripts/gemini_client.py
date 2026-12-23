@@ -33,7 +33,7 @@ LONGFORM_MODELS = _model_list("GEMINI_LONGFORM_MODEL", "gemini-3.8-flash," + ","
 MIN_JSON_OUTPUT_TOKENS = 1024
 REQUEST_TIMEOUT_SECONDS = 90
 # Once a process has lost this long to failed attempts, it stops calling Gemini; the next scheduled run tries again.
-FAILURE_BUDGET_SECONDS = 240
+FAILURE_BUDGET_SECONDS = 480
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
 # Outcome of every call in this process, so scripts can report an AI outage.

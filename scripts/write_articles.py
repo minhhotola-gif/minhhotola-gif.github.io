@@ -91,16 +91,16 @@ def _select_balanced_pending(
 def _build_article_prompt(item: dict[str, Any]) -> str:
     """Construct the structured JSON prompt for one attributed news brief."""
     return (
-        "Write a short news brief for US readers from the wire item below.\n\n"
-        f"Source outlet: {item.get('source_name', 'US Wire')}\n"
+        "Write a short news brief for US readers from the news item below.\n\n"
+        f"Source outlet: {item.get('source_name', 'the source')}\n"
         f"Original headline: {item.get('source_title') or item.get('title')}\n"
-        f"Wire summary: {item.get('rss_summary', '')}\n\n"
+        f"Outlet's summary: {item.get('rss_summary', '')}\n\n"
         "Requirements:\n"
         "- The headline and summary above are ALL the facts you have. Do not add names, numbers, quotes, dates, "
         "causes, reactions or background that are not in them.\n"
         "- 60-120 words in 2 short paragraphs, using only <p> tags. Shorter is fine; never pad.\n"
         "- Name the source outlet in the first paragraph (e.g. 'according to NPR News').\n"
-        "- Plain, neutral wording. Do not claim any reporting, testing or interviews of our own.\n"
+        "- Plain, neutral wording. Never write 'the summary notes' or 'the story says'; state the fact itself. Do not claim any reporting, testing or interviews of our own.\n"
         "- New headline in your own words, 40-100 characters. Copy names of people, companies, laws and programs "
         "exactly as written: 'Trump Accounts' is a program, never 'Trump's accounts'.\n\n"
         "Return valid JSON with exact keys:\n"
@@ -130,7 +130,7 @@ def _publish_brief(item: dict[str, Any], articles: list[dict[str, Any]]) -> bool
     try:
         result = generate_json(
             _build_article_prompt(item),
-            system_instruction="You are a careful wire-desk editor. Never state a fact that is not in the input. Output strict JSON only.",
+            system_instruction="You are a careful news editor. Never state a fact that is not in the input. Output strict JSON only.",
             temperature=0.2,
             max_output_tokens=2048,
         )

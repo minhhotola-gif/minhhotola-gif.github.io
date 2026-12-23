@@ -19,6 +19,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # A queued run must start from the newest data, not from the commit that triggered it.
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
