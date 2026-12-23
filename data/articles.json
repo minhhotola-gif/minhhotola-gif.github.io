@@ -37,7 +37,11 @@
     "image_credit_author": "Department of the Interior. National Business Center. Administrative Operations ",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Secretary_Gale_Norton_speaking_at_ceremonies_designating_the_Sixteenth_Street_Baptist_Church,_Birmingham,_Alabama,_key_civil_rights_movement_meeting_place_and_site_of_1963_bombing,_-_DPLA_-_6719be5c2f55998f71d90dc52debe992.jpg",
-    "image_license": "pdm"
+    "image_license": "pdm",
+    "rewrite_attempts": 1,
+    "last_guard_reasons": [
+      "The wire summary notes - SOURCE does not state this was a wire summary"
+    ]
   },
   {
     "id": "a6abebf1f3fbff7f",
@@ -77,7 +81,11 @@
     "image_credit_author": "Library of Congress Life",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=82899257",
-    "image_license": "cc0"
+    "image_license": "cc0",
+    "rewrite_attempts": 1,
+    "last_guard_reasons": [
+      "The wire summary notes that Rehm has publicly supported the practice for a long period of time before making this personal decision."
+    ]
   },
   {
     "id": "f2de200f13fa81b0",
@@ -117,11 +125,15 @@
     "image_credit_author": "pestoverde",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://www.flickr.com/photos/30364433@N05/34072594183",
-    "image_license": "by"
+    "image_license": "by",
+    "rewrite_attempts": 1,
+    "last_guard_reasons": [
+      "House Intelligence Committee members called Nvidia's testimony a counterintelligence catastrophe."
+    ]
   },
   {
     "id": "d17521d01f9f6a10",
-    "title": "Beer, Sunscreen, and Mosquitoes: A Festiva Study Investigates What Attracts Pests",
+    "title": "Study at Dutch Music Festival Explores What Attracts Mosquitoes",
     "source_title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
     "source_url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
     "canonical_source_url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
@@ -132,23 +144,17 @@
     "rss_summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
     "status": "published",
     "article_type": "news",
-    "summary": "Researchers at a Dutch music festival tested what attracts and repels mosquitoes using human volunteers, revealing surprising insights about beer and sunscreen.",
-    "body_html": "<p>When festival-goers head to a massive outdoor music event, protecting themselves against buzzing pests is rarely top of mind. However, a group of enterprising researchers recently turned a Dutch music festival into a living laboratory to figure out the ultimate mystery of summertime bug bites: do mosquitoes actually prefer beer drinkers, and does sunscreen really keep them at bay?</p><p>According to NPR News, the offbeat study relied heavily on human volunteers willing to put their skin on the line for science. While the setup sounded like the beginning of a classic joke, the implications of understanding mosquito attraction are serious, especially given the public health concerns surrounding vector-borne viruses. Researchers set out to isolate specific human behaviors and chemical applications to see which festival attendees became prime targets for the insects.</p><h2>What the Festival Experiment Found</h2><p>The study sought to separate urban legends from biological facts. For years, popular culture has blamed everything from diet to sweet perfumes for drawing in mosquitoes. By tracking actual bites among crowds enjoying cold beverages and wearing various lotions at the festival, science is getting closer to definitive answers.</p><p>While the full scope of the data continues to be analyzed, the experiment has already given entomologists plenty to laugh about while offering genuine food for thought for anyone spending time outdoors this season. Practical steps can still be taken to minimize your chances of becoming a mosquito's next meal.</p><h2>How to Protect Yourself Outdoors</h2><p>If you want to avoid getting bitten during your next outdoor gathering, keep these practical tips in mind:</p><ul><li>Apply an EPA-registered insect repellent containing DEET, picaridin, or oil of lemon eucalyptus for proven protection.</li><li>Wear light-colored, long-sleeved clothing to make it harder for mosquitoes to land on and bite your skin.</li><li>Empty standing water around your campsite or backyard to eliminate nearby breeding grounds before your event begins.</li></ul>",
-    "key_takeaways": [
-      "Researchers studied mosquito attraction using human volunteers at a Dutch music festival.",
-      "The offbeat experiment tested common theories regarding beer consumption and sunscreen use.",
-      "Experts recommend using EPA-registered repellents and wearing protective clothing to avoid bites."
-    ],
+    "summary": "Researchers at a Dutch music festival used human volunteers for an offbeat study to learn what attracts and repels mosquitoes.",
+    "body_html": "<p>According to NPR News, researchers at a Dutch music festival came up with an unusual plan to learn what attracts and repels mosquitoes. The study involved human volunteers.</p><p>The offbeat research dives into questions such as whether mosquitoes like beer drinkers or shun sunscreen users. NPR News notes that the story could make readers laugh out loud.</p>",
     "tags": [
-      "mosquitoes",
-      "public health",
-      "science news",
-      "outdoor safety"
+      "Mosquitoes",
+      "Research",
+      "Health"
     ],
     "editorial_style": "practical_checklist",
     "slug": "beer-sunscreen-and-mosquitoes-a-festiva-study-investigates-w-d17521",
     "url": "/articles/beer-sunscreen-and-mosquitoes-a-festiva-study-investigates-w-d17521/",
-    "body": "When festival-goers head to a massive outdoor music event, protecting themselves against buzzing pests is rarely top of mind. However, a group of enterprising researchers recently turned a Dutch music festival into a living laboratory to figure out the ultimate mystery of summertime bug bites: do mosquitoes actually prefer beer drinkers, and does sunscreen really keep them at bay? According to NPR News, the offbeat study relied heavily on human volunteers willing to put their skin on the line for science. While the setup sounded like the beginning of a classic joke, the implications of understanding mosquito attraction are serious, especially given the public health concerns surrounding vector-borne viruses. Researchers set out to isolate specific human behaviors and chemical applications to see which festival attendees became prime targets for the insects. What the Festival Experiment Found The study sought to separate urban legends from biological facts. For years, popular culture has blamed everything from diet to sweet perfumes for drawing in mosquitoes. By tracking actual bites among crowds enjoying cold beverages and wearing various lotions at the festival, science is getting closer to definitive answers. While the full scope of the data continues to be analyzed, the experiment has already given entomologists plenty to laugh about while offering genuine food for thought for anyone spending time outdoors this season. Practical steps can still be taken to minimize your chances of becoming a mosquito's next meal. How to Protect Yourself Outdoors If you want to avoid getting bitten during your next outdoor gathering, keep these practical tips in mind: Apply an EPA-registered insect repellent containing DEET, picaridin, or oil of lemon eucalyptus for proven protection. Wear light-colored, long-sleeved clothing to make it harder for mosquitoes to land on and bite your skin. Empty standing water around your campsite or backyard to eliminate nearby breeding grounds before your event begins.",
+    "body": "According to NPR News, researchers at a Dutch music festival came up with an unusual plan to learn what attracts and repels mosquitoes. The study involved human volunteers. The offbeat research dives into questions such as whether mosquitoes like beer drinkers or shun sunscreen users. NPR News notes that the story could make readers laugh out loud.",
     "written_at": "2026-12-11T05:33:47Z",
     "needs_image": false,
     "image": "assets/images/f7c2c29faaac.jpg",
@@ -156,11 +162,12 @@
     "image_credit_author": "Nicola since 1972",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://www.flickr.com/photos/15216811@N06/9452346719",
-    "image_license": "by"
+    "image_license": "by",
+    "revised_at": "2026-12-23T11:15:55Z"
   },
   {
     "id": "705c37cc29687fc2",
-    "title": "Census Bureau Data Challenges Federal Push to Restrict LGBTQ+ Metrics",
+    "title": "Census Research Undercuts Trump Bid to Limit Data",
     "source_title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
     "source_url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
     "canonical_source_url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
@@ -171,24 +178,17 @@
     "rss_summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
     "status": "published",
     "article_type": "news",
-    "summary": "Recent Census Bureau findings indicate that demographic questions on sexual orientation are no more difficult to answer than standard survey inquiries.",
-    "body_html": "<p>Federal efforts to reshape demographic data collection faced a significant empirical hurdle this week as new findings from the Census Bureau challenged arguments used by federal officials seeking to limit the collection of metrics related to sexual orientation and gender identity. According to NPR News, the newly released research undercuts an initiative spearheaded by the administration to remove or restrict these specific inquiries from major federal surveys under the premise of their sensitive nature.</p><h2>The Debate Over Federal Survey Design</h2><p>The controversy centers on whether questions concerning personal identity create undue burdens for survey respondents or yield unreliable data. Administration officials previously argued that questions regarding sexual orientation and gender identity were too sensitive for standard demographic instruments. However, the latest federal research indicates that these inquiries experience completion rates and cognitive difficulty metrics comparable to other routine socioeconomic questions, such as income or employment status.</p><p>This ongoing debate reflects a broader economic and administrative trend regarding how federal agencies measure the American population. Demographic data collected by the Census Bureau serves as a foundational baseline for federal resource allocation, civil rights enforcement, and private sector market research. Consequently, decisions regarding which data points to include or exclude carry substantial weight across various industries, from healthcare planning to corporate compliance.</p><h2>Implications for Public Policy and Industry Standards</h2><p>The inclusion of inclusive demographic markers has increasingly become a standard metric for institutional planning, allowing policymakers to identify disparities in public health, housing, and labor markets. When federal surveys incorporate these measures, state and local governments, along with private enterprises, gain access to standardized datasets necessary for equitable resource distribution.</p><p>As federal agencies navigate the complex intersection of administrative policy and statistical methodology, the role of independent federal research remains central. The latest Census Bureau findings provide empirical context to a policy discussion that extends far beyond federal questionnaire design, impacting how public and private institutions measure and respond to the needs of the modern U.S. population.</p>",
-    "key_takeaways": [
-      "New Census Bureau research shows LGBTQ+ demographic questions are no harder to answer than standard survey inquiries.",
-      "The findings counter administration arguments that such questions are too sensitive for federal data collection.",
-      "Federal demographic data is critical for resource allocation, civil rights enforcement, and institutional planning."
-    ],
+    "summary": "Newly released Census Bureau research undercuts a bid by Trump officials to ban a census question on sexual orientation.",
+    "body_html": "<p>According to NPR News, newly released research undercuts a bid by Trump officials to limit data for protecting LGBTQ+ rights. Trump officials had proposed banning a census question on sexual orientation because of its sensitive nature.</p><p>However, the newly released research shows the question may not be harder to answer than common survey questions.</p>",
     "tags": [
       "Census Bureau",
       "LGBTQ+",
-      "Federal Data",
-      "Demographics",
-      "US Economy"
+      "NPR News"
     ],
     "editorial_style": "trend_analysis",
     "slug": "census-bureau-data-challenges-federal-push-to-restrict-lgbtq-705c37",
     "url": "/articles/census-bureau-data-challenges-federal-push-to-restrict-lgbtq-705c37/",
-    "body": "Federal efforts to reshape demographic data collection faced a significant empirical hurdle this week as new findings from the Census Bureau challenged arguments used by federal officials seeking to limit the collection of metrics related to sexual orientation and gender identity. According to NPR News, the newly released research undercuts an initiative spearheaded by the administration to remove or restrict these specific inquiries from major federal surveys under the premise of their sensitive nature. The Debate Over Federal Survey Design The controversy centers on whether questions concerning personal identity create undue burdens for survey respondents or yield unreliable data. Administration officials previously argued that questions regarding sexual orientation and gender identity were too sensitive for standard demographic instruments. However, the latest federal research indicates that these inquiries experience completion rates and cognitive difficulty metrics comparable to other routine socioeconomic questions, such as income or employment status. This ongoing debate reflects a broader economic and administrative trend regarding how federal agencies measure the American population. Demographic data collected by the Census Bureau serves as a foundational baseline for federal resource allocation, civil rights enforcement, and private sector market research. Consequently, decisions regarding which data points to include or exclude carry substantial weight across various industries, from healthcare planning to corporate compliance. Implications for Public Policy and Industry Standards The inclusion of inclusive demographic markers has increasingly become a standard metric for institutional planning, allowing policymakers to identify disparities in public health, housing, and labor markets. When federal surveys incorporate these measures, state and local governments, along with private enterprises, gain access to standardized datasets necessary for equitable resource distribution. As federal agencies navigate the complex intersection of administrative policy and statistical methodology, the role of independent federal research remains central. The latest Census Bureau findings provide empirical context to a policy discussion that extends far beyond federal questionnaire design, impacting how public and private institutions measure and respond to the needs of the modern U.S. population.",
+    "body": "According to NPR News, newly released research undercuts a bid by Trump officials to limit data for protecting LGBTQ+ rights. Trump officials had proposed banning a census question on sexual orientation because of its sensitive nature. However, the newly released research shows the question may not be harder to answer than common survey questions.",
     "written_at": "2026-12-11T05:33:49Z",
     "needs_image": false,
     "image": "assets/images/b371c7e6bae1.jpg",
@@ -196,7 +196,8 @@
     "image_credit_author": "Dietmar Rabich",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Manhattan,_Skyline_--_2012_--_6648.jpg",
-    "image_license": "by-sa"
+    "image_license": "by-sa",
+    "revised_at": "2026-12-23T11:15:56Z"
   },
   {
     "id": "4d29da0a73728930",
@@ -998,7 +999,7 @@
   },
   {
     "id": "5a1184a5e23f071a",
-    "title": "VA Electronic Health Record Overhaul Price Tag Surges, Putting Oracle Under Fire",
+    "title": "Oracle's Larry Ellison Faces House Committee Over VA Contract",
     "source_title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
     "source_url": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
     "canonical_source_url": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
@@ -1010,23 +1011,19 @@
     "status": "published",
     "article_type": "news",
     "write_attempts": 1,
-    "summary": "Oracle's Larry Ellison faced a House committee regarding soaring costs for the VA electronic health records modernization contract.",
-    "body_html": "<p>American taxpayers and veterans are facing yet another steep financial hurdle as the high-stakes overhaul of the Department of Veterans Affairs' electronic health record system encounters massive budget overruns. According to reporting by NPR Health, Oracle billionaire Larry Ellison recently found himself in the hotseat before a House committee to answer tough questions about the spiraling expenses tied to his company's massive federal project.</p><h2>A Multi-Billion Dollar Price Explosion</h2><p>The controversy centers on a staggering $10 billion no-bid contract originally awarded to modernize how the VA manages health data for millions of military veterans. However, the financial reality for American households funding the federal budget has deteriorated significantly. The total projected cost to fix and fully implement the system has now ballooned by an additional $17 billion, sparking intense bipartisan frustration among lawmakers and heightened scrutiny over government tech spending.</p><h2>What This Means for Veterans and Taxpayers</h2><p>For US households, this sprawling federal IT failure represents a massive drain on public resources that could otherwise support direct veteran care and essential public services. Lawmakers are demanding accountability from corporate leadership, questioning why initial estimates fell so dramatically short of the actual capital required to deliver a functional, reliable medical records network. Veterans relying on the VA for critical healthcare services have experienced ongoing frustrations and delays, making the successful modernization of these digital systems an urgent priority.</p><ul><li>Oracle secured a $10 billion no-bid contract to overhaul VA health records.</li><li>Projected costs have expanded by an additional $17 billion, raising taxpayer concerns.</li><li>Lawmakers questioned Larry Ellison during a recent House committee hearing regarding the budget explosions.</li></ul><p>As oversight hearings continue, the pressure is mounting on tech contractors and federal agencies to deliver transparency and fiscal responsibility. Consumers and advocacy groups will be watching closely to see if federal regulators implement stricter safeguards on multi-billion-dollar technology contracts moving forward.</p>",
-    "key_takeaways": [
-      "Oracle's Larry Ellison testified before a House committee regarding soaring VA tech costs.",
-      "The initial $10 billion no-bid contract has seen projected costs jump by another $17 billion.",
-      "Lawmakers and taxpayers are demanding greater accountability for federal IT spending."
-    ],
+    "summary": "Larry Ellison of Oracle answered questions before a House Committee regarding rising costs for a VA electronic health records modernization contract.",
+    "body_html": "<p>According to NPR Health, Larry Ellison of Oracle faced a House Committee concerning his company's $10 billion no-bid contract to modernize the VA's electronic health records.</p><p>Lawmakers questioned Ellison during the hearing regarding the reasons why the price of the contract has increased by another $17 billion.</p>",
     "tags": [
-      "veterans affairs",
-      "oracle",
-      "healthcare technology",
-      "federal budget"
+      "Oracle",
+      "Larry Ellison",
+      "VA",
+      "House Committee",
+      "health records"
     ],
     "editorial_style": "consumer_impact",
     "slug": "va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184",
     "url": "/articles/va-electronic-health-record-overhaul-price-tag-surges-puttin-5a1184/",
-    "body": "American taxpayers and veterans are facing yet another steep financial hurdle as the high-stakes overhaul of the Department of Veterans Affairs' electronic health record system encounters massive budget overruns. According to reporting by NPR Health, Oracle billionaire Larry Ellison recently found himself in the hotseat before a House committee to answer tough questions about the spiraling expenses tied to his company's massive federal project. A Multi-Billion Dollar Price Explosion The controversy centers on a staggering $10 billion no-bid contract originally awarded to modernize how the VA manages health data for millions of military veterans. However, the financial reality for American households funding the federal budget has deteriorated significantly. The total projected cost to fix and fully implement the system has now ballooned by an additional $17 billion, sparking intense bipartisan frustration among lawmakers and heightened scrutiny over government tech spending. What This Means for Veterans and Taxpayers For US households, this sprawling federal IT failure represents a massive drain on public resources that could otherwise support direct veteran care and essential public services. Lawmakers are demanding accountability from corporate leadership, questioning why initial estimates fell so dramatically short of the actual capital required to deliver a functional, reliable medical records network. Veterans relying on the VA for critical healthcare services have experienced ongoing frustrations and delays, making the successful modernization of these digital systems an urgent priority. Oracle secured a $10 billion no-bid contract to overhaul VA health records. Projected costs have expanded by an additional $17 billion, raising taxpayer concerns. Lawmakers questioned Larry Ellison during a recent House committee hearing regarding the budget explosions. As oversight hearings continue, the pressure is mounting on tech contractors and federal agencies to deliver transparency and fiscal responsibility. Consumers and advocacy groups will be watching closely to see if federal regulators implement stricter safeguards on multi-billion-dollar technology contracts moving forward.",
+    "body": "According to NPR Health, Larry Ellison of Oracle faced a House Committee concerning his company's $10 billion no-bid contract to modernize the VA's electronic health records. Lawmakers questioned Ellison during the hearing regarding the reasons why the price of the contract has increased by another $17 billion.",
     "written_at": "2026-12-16T05:55:20Z",
     "needs_image": false,
     "image": "assets/images/960f321e7790.jpg",
@@ -1034,7 +1031,8 @@
     "image_credit_author": "Oracle PR",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Larry_Ellison_on_stage_(4).jpg",
-    "image_license": "by"
+    "image_license": "by",
+    "revised_at": "2026-12-23T11:16:11Z"
   },
   {
     "id": "55d096cee95be9a8",
@@ -2224,36 +2222,51 @@
     "seed_topic_id": "tech-ai-1",
     "slug": "best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9",
     "url": "/articles/best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9/",
-    "title": "Best Password Managers and Passkey Workflows for US Households in 2026",
-    "summary": "Discover the top password managers and passkey workflows for US households in 2026. Protect your family with our expert cybersecurity guide and checklist.",
-    "body_html": "<p>Securing a modern American household requires shifting beyond recycled phrases and predictable PINs. As digital threats evolve across financial portals, healthcare apps, and streaming services, managing family credentials manually is no longer viable. Choosing the best password manager requires balancing seamless usability, strong encryption standards, and dependable cross-platform synchronization for every member of your family. At the same time, integrating next-generation passkeys into your daily routines offers phishing-resistant authentication that drastically reduces account takeover risks.</p><h2>Evaluating Core Features for Family Cybersecurity</h2><p>When shopping for household cybersecurity solutions, features that work for a single user often fail in multi-person environments. A robust family plan must provide individual, private vaults for each adult and child, alongside a securely managed shared folder system for household utilities, Wi-Fi networks, and streaming subscriptions. Zero-knowledge architecture remains non-negotiable; this cryptographic standard ensures that neither the service provider nor malicious actors intercepting cloud data can read your master password or stored items.</p><p>Compatibility across operating systems is another critical factor. Most US households utilize a mixed ecosystem of Apple iPhones, Windows desktop computers, Android tablets, and smart devices. The ideal utility bridges these ecosystems without friction. Look for browser extension performance, biometric unlocking integration via Windows Hello or Apple Touch ID/Face ID, and offline access capabilities that let you retrieve critical information during internet outages.</p><h2>US Buyer Trade-Offs: Convenience Versus Control</h2><p>Choosing a credential manager involves weighing convenience against local control. Cloud-hosted vault providers offer effortless synchronization across cellular networks and home Wi-Fi routers, updating your encrypted database instantly whether you log in from a laptop in Seattle or a smartphone in Miami. However, relying on third-party cloud infrastructure demands absolute trust in the provider's security audits and zero-knowledge claims.</p><p>Conversely, self-hosted or local-sync alternatives appeal to privacy advocates who prefer managing their own data storage via encrypted files or private servers. While this eliminates cloud-subscription fees and third-party data vulnerability, it introduces operational friction. If a self-hosted server experiences downtime or a local backup file corrupts without redundancy, family members may lose access to essential accounts during emergencies. For the vast majority of US consumers, modern audited cloud providers with client-side encryption strike the right operational balance.</p><h2>Cost and Savings Math for Household Subscriptions</h2><p>Budgeting for digital safety involves looking past headline introductory rates. Most reputable password managers operate on annual subscription models, typically ranging from three to five dollars per month for individual tiers, while family plans covering up to five or six users generally cost between four and eight dollars monthly. Buying bundled family plans almost always undercuts purchasing individual subscriptions for every member of your household.</p><p>Consider the hidden financial savings as well. Prevented credential-stuffing attacks safeguard checking accounts, credit cards, and retail logins from unauthorized charges. Furthermore, eliminating redundant streaming services or forgotten recurring subscriptions that hide inside organized vaults can offset the annual software fee within the first few months of deployment. Evaluating the return on investment requires viewing the subscription as essential household insurance rather than optional software.</p><h2>Navigating the Transition to Passkey Setup Guides</h2><p>Passkeys represent the most significant shift in digital authentication in decades, replacing traditional passwords with cryptographic key pairs stored locally on your devices. Implementing a reliable passkey setup guide helps families transition away from vulnerable alphanumeric strings toward hardware-backed biometric logins. Because passkeys cannot be guessed, phished, or reused across different websites, they neutralize credential theft.</p><p>However, practical adoption requires careful planning. You must ensure that your chosen credential vault can synchronize passkeys across different operating systems. If an adult family member uses an iPhone but occasionally logs into financial dashboards from a Windows PC, the passkey must travel securely through the ecosystem without locking them out. Premium vault providers now support cross-platform passkey syncing, bridging the gap between Apple, Google, and Microsoft hardware.</p><h2>Common Setup Mistakes to Avoid</h2><p>Deploying new security tools incorrectly often creates vulnerabilities rather than resolving them. One frequent error is neglecting to store the emergency access recovery kit securely. If the primary account holder forgets their master password and has not designated a trusted emergency contact or printed physical recovery codes, the entire household vault remains permanently locked.</p><p>Another misstep is failing to audit legacy accounts immediately after migration. Simply importing old, compromised credentials into a new vault does not make them secure. Households should utilize built-in vault health dashboards to identify weak, reused, or dark-web-exposed passwords, systematically updating them with strong generated strings or native passkeys. Finally, avoid sharing master account credentials; every family member must maintain their own distinct sub-account with individual biometric access enabled.</p><h2>Actionable Buyer and Setup Checklist</h2><ul><li>Audit your household's current digital footprint and list every critical financial, medical, and utility account requiring protection.</li><li>Compare top-tier family subscription plans, verifying that the provider offers zero-knowledge encryption and independent security audits.</li><li>Purchase a family plan and establish individual, private sub-accounts for every member of the household.</li><li>Configure biometric authentication (Face ID, Touch ID, or Windows Hello) on all personal devices for rapid, secure unlocking.</li><li>Import existing credentials securely, then run the provider's vault health check to flag reused or weak passwords.</li><li>Identify top financial and tech platforms that currently support passkeys and execute your passkey setup guide for those specific accounts.</li><li>Designate a trusted emergency contact within the system and securely print or store physical emergency recovery kits in a secure household location.</li></ul>",
-    "body": "Securing a modern American household requires shifting beyond recycled phrases and predictable PINs. As digital threats evolve across financial portals, healthcare apps, and streaming services, managing family credentials manually is no longer viable. Choosing the best password manager requires balancing seamless usability, strong encryption standards, and dependable cross-platform synchronization for every member of your family. At the same time, integrating next-generation passkeys into your daily routines offers phishing-resistant authentication that drastically reduces account takeover risks. Evaluating Core Features for Family Cybersecurity When shopping for household cybersecurity solutions, features that work for a single user often fail in multi-person environments. A robust family plan must provide individual, private vaults for each adult and child, alongside a securely managed shared folder system for household utilities, Wi-Fi networks, and streaming subscriptions. Zero-knowledge architecture remains non-negotiable; this cryptographic standard ensures that neither the service provider nor malicious actors intercepting cloud data can read your master password or stored items. Compatibility across operating systems is another critical factor. Most US households utilize a mixed ecosystem of Apple iPhones, Windows desktop computers, Android tablets, and smart devices. The ideal utility bridges these ecosystems without friction. Look for browser extension performance, biometric unlocking integration via Windows Hello or Apple Touch ID/Face ID, and offline access capabilities that let you retrieve critical information during internet outages. US Buyer Trade-Offs: Convenience Versus Control Choosing a credential manager involves weighing convenience against local control. Cloud-hosted vault providers offer effortless synchronization across cellular networks and home Wi-Fi routers, updating your encrypted database instantly whether you log in from a laptop in Seattle or a smartphone in Miami. However, relying on third-party cloud infrastructure demands absolute trust in the provider's security audits and zero-knowledge claims. Conversely, self-hosted or local-sync alternatives appeal to privacy advocates who prefer managing their own data storage via encrypted files or private servers. While this eliminates cloud-subscription fees and third-party data vulnerability, it introduces operational friction. If a self-hosted server experiences downtime or a local backup file corrupts without redundancy, family members may lose access to essential accounts during emergencies. For the vast majority of US consumers, modern audited cloud providers with client-side encryption strike the right operational balance. Cost and Savings Math for Household Subscriptions Budgeting for digital safety involves looking past headline introductory rates. Most reputable password managers operate on annual subscription models, typically ranging from three to five dollars per month for individual tiers, while family plans covering up to five or six users generally cost between four and eight dollars monthly. Buying bundled family plans almost always undercuts purchasing individual subscriptions for every member of your household. Consider the hidden financial savings as well. Prevented credential-stuffing attacks safeguard checking accounts, credit cards, and retail logins from unauthorized charges. Furthermore, eliminating redundant streaming services or forgotten recurring subscriptions that hide inside organized vaults can offset the annual software fee within the first few months of deployment. Evaluating the return on investment requires viewing the subscription as essential household insurance rather than optional software. Navigating the Transition to Passkey Setup Guides Passkeys represent the most significant shift in digital authentication in decades, replacing traditional passwords with cryptographic key pairs stored locally on your devices. Implementing a reliable passkey setup guide helps families transition away from vulnerable alphanumeric strings toward hardware-backed biometric logins. Because passkeys cannot be guessed, phished, or reused across different websites, they neutralize credential theft. However, practical adoption requires careful planning. You must ensure that your chosen credential vault can synchronize passkeys across different operating systems. If an adult family member uses an iPhone but occasionally logs into financial dashboards from a Windows PC, the passkey must travel securely through the ecosystem without locking them out. Premium vault providers now support cross-platform passkey syncing, bridging the gap between Apple, Google, and Microsoft hardware. Common Setup Mistakes to Avoid Deploying new security tools incorrectly often creates vulnerabilities rather than resolving them. One frequent error is neglecting to store the emergency access recovery kit securely. If the primary account holder forgets their master password and has not designated a trusted emergency contact or printed physical recovery codes, the entire household vault remains permanently locked. Another misstep is failing to audit legacy accounts immediately after migration. Simply importing old, compromised credentials into a new vault does not make them secure. Households should utilize built-in vault health dashboards to identify weak, reused, or dark-web-exposed passwords, systematically updating them with strong generated strings or native passkeys. Finally, avoid sharing master account credentials; every family member must maintain their own distinct sub-account with individual biometric access enabled. Actionable Buyer and Setup Checklist Audit your household's current digital footprint and list every critical financial, medical, and utility account requiring protection. Compare top-tier family subscription plans, verifying that the provider offers zero-knowledge encryption and independent security audits. Purchase a family plan and establish individual, private sub-accounts for every member of the household. Configure biometric authentication (Face ID, Touch ID, or Windows Hello) on all personal devices for rapid, secure unlocking. Import existing credentials securely, then run the provider's vault health check to flag reused or weak passwords. Identify top financial and tech platforms that currently support passkeys and execute your passkey setup guide for those specific accounts. Designate a trusted emergency contact within the system and securely print or store physical emergency recovery kits in a secure household location.",
+    "title": "Passkeys vs. Password Managers: A Comprehensive Home Cybersecurity Guide",
+    "summary": "Learn how to secure your home with passkeys and password managers. Follow our guide to improve your household cybersecurity and protect your digital identity.",
+    "body_html": "<h2>Understanding Passkeys vs. Password Managers</h2><p>The most effective way to secure your digital life is to understand the difference between a password manager and a passkey. According to the FIDO Alliance, a passkey is a cryptographic credential that allows you to sign in to apps and websites using the same biometric, PIN, or pattern you use to unlock your device. In contrast, CISA explains that a password manager is a tool that generates, stores, and automatically fills in complex, unique passwords for your various accounts. While password managers help you manage traditional credentials, passkeys represent a move toward a passwordless future, significantly reducing your exposure to phishing and credential theft. The FIDO Alliance notes that 80% of breaches today are caused by passwords, making the transition to these modern methods a critical step for any household.</p><h2>The Importance of Strong Authentication</h2><p>The FIDO Alliance highlights that passwords are responsible for the vast majority of security breaches. By adopting passkeys, you replace vulnerable, typed passwords with phishing-resistant credentials. When you use a passkey, you are not sharing a secret that can be stolen; instead, you are using a cryptographic key pair. If a service does not yet support passkeys, CISA recommends using a password manager to maintain strong security. A password manager allows you to remember only one master passphrase, while the software handles the heavy lifting of creating and storing unique, 16-character passwords for every other account. This dual approach ensures that you are protected whether a site uses legacy password systems or modern FIDO2 standards.</p><h2>Setting Up Your Password Manager</h2><p>To begin your password manager setup, choose a reputable service. CISA suggests looking for highly rated options from trusted sources like Consumer Reports. Once you have selected a manager, your primary goal is to secure the master account. CISA recommends creating a long, memorable passphrase of 4 to 7 unrelated words, totaling at least 16 characters. Once this is set, use the manager to replace weak or reused passwords with random strings of mixed-case letters, numbers, and symbols. This ensures that even if one site is compromised, your other accounts remain secure. Password managers also identify weak or re-used passwords, allowing you to systematically upgrade your security across all your online services.</p><h2>Implementing Passkeys at Home</h2><p>For your passkey setup guide, start by checking the security settings of your frequently used websites and applications. Many platforms now offer the option to register a passkey in their security settings. When you enable this, your device will prompt you to confirm the action using your biometric data or device PIN. Because passkeys are built on FIDO2 standards, they are designed to be scalable and work across your devices. The FIDO Alliance emphasizes that passkeys are a common noun and should be treated as a standard, secure replacement for traditional login methods. By enabling these on every account that supports them, you effectively remove the risk of credential theft for those services.</p><h2>Securing Your Household Network</h2><p>Effective household cybersecurity extends beyond your login credentials to the hardware in your home. CISA advises that you must secure your Wi-Fi router to prevent unauthorized access. Start by changing the default administrative username and password to something long and random. Ensure your router uses WPA3 Personal or WPA2 AES encryption, as these are the only two forms considered safe against modern threats. Furthermore, disable features like Remote Management, Wi-Fi Protected Setup (WPS), and Universal Plug and Play (UPnP), which can introduce unnecessary vulnerabilities. If your router supports it, create a separate \"Guest\" network for visitors and smart home devices to isolate them from your primary network. Always check your router’s user manual to find the specific steps for your hardware, as settings vary by manufacturer.</p><h2>Maintaining Long-Term Security</h2><p>Security is not a one-time task but a continuous process. CISA emphasizes that you must keep your devices up to date, as outdated software can contain exploitable flaws. Promptly install security updates and patches to keep your systems protected. In addition to software, ensure your router is in a secure physical location where it cannot be easily accessed or reset by unauthorized individuals. By combining the use of a password manager, the adoption of passkeys, and the hardening of your home network, you create a robust defense against online criminals. Remember to periodically review your account settings and update your passphrases to ensure your security posture remains strong against evolving threats.</p><h2>Checklist</h2><ul><li>Use a password manager to generate unique, 16-character passwords for all accounts.</li><li>Enable passkeys on every account that offers them to replace traditional passwords.</li><li>Create a master passphrase for your password manager using 5 to 7 unrelated words.</li><li>Change your router’s default SSID and administrative credentials.</li><li>Ensure your router uses WPA3 or WPA2 AES encryption.</li><li>Disable WPS, UPnP, and remote management on your home router.</li><li>Keep all device firmware and software updated to protect against known vulnerabilities.</li></ul>",
+    "body": "Understanding Passkeys vs. Password Managers The most effective way to secure your digital life is to understand the difference between a password manager and a passkey. According to the FIDO Alliance, a passkey is a cryptographic credential that allows you to sign in to apps and websites using the same biometric, PIN, or pattern you use to unlock your device. In contrast, CISA explains that a password manager is a tool that generates, stores, and automatically fills in complex, unique passwords for your various accounts. While password managers help you manage traditional credentials, passkeys represent a move toward a passwordless future, significantly reducing your exposure to phishing and credential theft. The FIDO Alliance notes that 80% of breaches today are caused by passwords, making the transition to these modern methods a critical step for any household. The Importance of Strong Authentication The FIDO Alliance highlights that passwords are responsible for the vast majority of security breaches. By adopting passkeys, you replace vulnerable, typed passwords with phishing-resistant credentials. When you use a passkey, you are not sharing a secret that can be stolen; instead, you are using a cryptographic key pair. If a service does not yet support passkeys, CISA recommends using a password manager to maintain strong security. A password manager allows you to remember only one master passphrase, while the software handles the heavy lifting of creating and storing unique, 16-character passwords for every other account. This dual approach ensures that you are protected whether a site uses legacy password systems or modern FIDO2 standards. Setting Up Your Password Manager To begin your password manager setup, choose a reputable service. CISA suggests looking for highly rated options from trusted sources like Consumer Reports. Once you have selected a manager, your primary goal is to secure the master account. CISA recommends creating a long, memorable passphrase of 4 to 7 unrelated words, totaling at least 16 characters. Once this is set, use the manager to replace weak or reused passwords with random strings of mixed-case letters, numbers, and symbols. This ensures that even if one site is compromised, your other accounts remain secure. Password managers also identify weak or re-used passwords, allowing you to systematically upgrade your security across all your online services. Implementing Passkeys at Home For your passkey setup guide, start by checking the security settings of your frequently used websites and applications. Many platforms now offer the option to register a passkey in their security settings. When you enable this, your device will prompt you to confirm the action using your biometric data or device PIN. Because passkeys are built on FIDO2 standards, they are designed to be scalable and work across your devices. The FIDO Alliance emphasizes that passkeys are a common noun and should be treated as a standard, secure replacement for traditional login methods. By enabling these on every account that supports them, you effectively remove the risk of credential theft for those services. Securing Your Household Network Effective household cybersecurity extends beyond your login credentials to the hardware in your home. CISA advises that you must secure your Wi-Fi router to prevent unauthorized access. Start by changing the default administrative username and password to something long and random. Ensure your router uses WPA3 Personal or WPA2 AES encryption, as these are the only two forms considered safe against modern threats. Furthermore, disable features like Remote Management, Wi-Fi Protected Setup (WPS), and Universal Plug and Play (UPnP), which can introduce unnecessary vulnerabilities. If your router supports it, create a separate \"Guest\" network for visitors and smart home devices to isolate them from your primary network. Always check your router’s user manual to find the specific steps for your hardware, as settings vary by manufacturer. Maintaining Long-Term Security Security is not a one-time task but a continuous process. CISA emphasizes that you must keep your devices up to date, as outdated software can contain exploitable flaws. Promptly install security updates and patches to keep your systems protected. In addition to software, ensure your router is in a secure physical location where it cannot be easily accessed or reset by unauthorized individuals. By combining the use of a password manager, the adoption of passkeys, and the hardening of your home network, you create a robust defense against online criminals. Remember to periodically review your account settings and update your passphrases to ensure your security posture remains strong against evolving threats. Checklist Use a password manager to generate unique, 16-character passwords for all accounts. Enable passkeys on every account that offers them to replace traditional passwords. Create a master passphrase for your password manager using 5 to 7 unrelated words. Change your router’s default SSID and administrative credentials. Ensure your router uses WPA3 or WPA2 AES encryption. Disable WPS, UPnP, and remote management on your home router. Keep all device firmware and software updated to protect against known vulnerabilities.",
     "key_takeaways": [
-      "Family subscription plans provide separate, private vaults for up to six users while remaining more cost-effective than individual tiers.",
-      "Zero-knowledge encryption ensures that even service providers cannot access your master credentials or stored personal data.",
-      "Integrating passkeys alongside traditional password management eliminates phishing vulnerabilities and simplifies daily logins."
+      "Passkeys replace vulnerable passwords with phishing-resistant cryptographic credentials.",
+      "Password managers should be secured with a 16-character passphrase of 4-7 unrelated words.",
+      "Home Wi-Fi must be secured by disabling WPS/UPnP and using WPA3 or WPA2 AES encryption."
     ],
     "tags": [
-      "best password manager",
-      "passkey setup guide",
-      "household cybersecurity",
-      "tech-ai"
+      "cybersecurity",
+      "passkeys",
+      "password managers",
+      "home network"
     ],
     "category": "tech-ai",
-    "source_name": "BrightLife Wire Consumer Desk",
+    "source_name": "BrightLife Wire Guides",
     "source_url": "",
     "editorial_style": "practical_checklist",
     "article_type": "evergreen_seo",
     "published_at": "2026-12-12T14:11:34Z",
-    "written_at": "2026-12-12T14:11:34Z",
+    "written_at": "2026-12-23T11:26:56Z",
     "status": "published",
-    "needs_image": false,
+    "needs_image": true,
     "image": "assets/images/69a44dea4e19.jpg",
     "image_size_bytes": 119321,
     "image_credit_author": "Free Public Domain Illustrations by rawpixel",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://www.flickr.com/photos/153584064@N07/46300749352",
-    "image_license": "by"
+    "image_license": "by",
+    "sources": [
+      {
+        "name": "FIDO Alliance: Passkeys",
+        "url": "https://fidoalliance.org/passkeys/"
+      },
+      {
+        "name": "CISA: Use Strong Passwords",
+        "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords"
+      },
+      {
+        "name": "CISA: Project Upskill Module 5",
+        "url": "https://www.cisa.gov/audiences/high-risk-communities/projectupskill/module5"
+      }
+    ],
+    "guide_run_date": "2026-12-23"
   },
   {
     "id": "1b90054e5424f565",
@@ -8990,6 +9003,146 @@
     "published_at": "2026-12-22T22:05:36Z",
     "fetched_at": "2026-12-23T02:16:20Z",
     "rss_summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a0fad514dae86442",
+    "title": "Women are becoming grandmothers later. What that means for families",
+    "source_title": "Women are becoming grandmothers later. What that means for families",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T10:00:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "81c97c153d30f7b8",
+    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "source_title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T10:00:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "37d8317e221e57e7",
+    "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+    "source_title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T10:00:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "cce14c9645997e7b",
+    "title": "Trump upended education in America. What can a new Congress do about it?",
+    "source_title": "Trump upended education in America. What can a new Congress do about it?",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T10:00:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "1b7c378b8553132f",
+    "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+    "source_title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+    "source_url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T10:00:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "dcbce925460ffe2e",
+    "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+    "source_title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T10:00:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "eb2301312137b16f",
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "source_title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-23T06:11:14Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "4a05b5b9b776e3ff",
+    "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+    "source_title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+    "source_url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+    "canonical_source_url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T09:46:16Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "0c36cf1ae676e6c3",
+    "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+    "source_title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+    "source_url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+    "canonical_source_url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T09:38:00Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ba70820ef1531d1e",
+    "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+    "source_title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+    "source_name": "NPR Health",
+    "category": "health-wellness",
+    "published_at": "2026-12-23T09:41:55Z",
+    "fetched_at": "2026-12-23T11:15:25Z",
+    "rss_summary": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus.",
     "status": "pending",
     "article_type": "news"
   }
