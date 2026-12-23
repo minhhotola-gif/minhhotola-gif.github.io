@@ -26,9 +26,11 @@ from common import (  # noqa: E402
     save_json,
     strip_html_text,
 )
-from editorial_guard import unsupported_figures, validate_article  # noqa: E402
+from editorial_guard import broken_names, unsupported_figures, validate_article  # noqa: E402
+from fact_check import find_contradictions  # noqa: E402
 from gemini_client import CALL_STATS, GeminiError, generate_json, get_gemini_key_pool  # noqa: E402
 
+MAX_BRIEF_WORDS = 180
 SKIP_TITLE_PREFIXES = ("almanac", "full transcript", "transcript", "face the nation", "how to watch")
 
 
@@ -107,6 +109,78 @@ def _build_article_prompt(item: dict[str, Any]) -> str:
     )
 
 
+def _legacy_briefs(articles: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:
+    """Pick old over-long news rewrites, which added details their feed summary never had."""
+    return [
+        a
+        for a in articles
+        if a.get("status") == "published"
+        and a.get("article_type") == "news"
+        and a.get("rss_summary")
+        and count_words(a.get("body_html") or "") > MAX_BRIEF_WORDS
+        and int(a.get("rewrite_attempts") or 0) < 5
+    ][:limit]
+
+
+def _publish_brief(item: dict[str, Any], articles: list[dict[str, Any]]) -> bool:
+    """Write one checked brief into item. A published item keeps its URL; a failed one is left as it was."""
+    is_rewrite = item.get("status") == "published"
+    attempts_key = "rewrite_attempts" if is_rewrite else "write_attempts"
+    source_text = f"{item.get('source_title') or ''}. {item.get('rss_summary') or ''}"
+    try:
+        result = generate_json(
+            _build_article_prompt(item),
+            system_instruction="You are a careful wire-desk editor. Never state a fact that is not in the input. Output strict JSON only.",
+            temperature=0.2,
+            max_output_tokens=2048,
+        )
+        if not isinstance(result, dict):
+            raise GeminiError("unexpected JSON payload type")
+        candidate = {
+            **item,
+            "title": strip_html_text(str(result.get("title") or "")),
+            "summary": strip_html_text(str(result.get("summary") or ""))[:240],
+            "body_html": str(result.get("body_html") or "").strip(),
+            "tags": [strip_html_text(str(t)) for t in (result.get("tags") or []) if str(t).strip()][:6],
+        }
+        draft_text = f"{candidate['title']}. {candidate['summary']} {strip_html_text(candidate['body_html'])}"
+        _, reasons = validate_article(candidate, existing_articles=articles, min_words=30, max_words=MAX_BRIEF_WORDS)
+        invented = unsupported_figures(draft_text, source_text)
+        if invented:
+            reasons.append(f"Numbers not in the source: {', '.join(invented)}")
+        changed = broken_names(draft_text, source_text)
+        if changed:
+            reasons.append(f"Names changed from the source: {', '.join(changed)}")
+        if not reasons:
+            reasons = find_contradictions(draft_text, f"{item.get('source_name')}: {source_text}")
+    except GeminiError as exc:
+        print(f"[write_articles] Gemini error for {item.get('id')}: {exc}")
+        return False
+
+    if reasons:
+        print(f"[write_articles] Rejected {item.get('id')}: {'; '.join(reasons)}")
+        item[attempts_key] = int(item.get(attempts_key) or 0) + 1
+        item["last_guard_reasons"] = reasons
+        if not is_rewrite and item[attempts_key] >= 3:
+            item["status"] = "rejected"
+        return False
+
+    item.update(candidate)
+    item.pop("key_takeaways", None)
+    item.pop("last_guard_reasons", None)
+    item["body"] = strip_html_text(candidate["body_html"])
+    if is_rewrite:
+        item["revised_at"] = now_utc_iso()
+        return True
+    unique_seed = item.get("canonical_source_url") or item.get("source_url") or item.get("id") or candidate["title"]
+    item["slug"] = build_fixed_slug(candidate["title"], str(unique_seed))
+    item["url"] = f"/articles/{item['slug']}/"
+    item["status"] = "published"
+    item["written_at"] = now_utc_iso()
+    item["needs_image"] = True
+    return True
+
+
 def main() -> None:
     """Publish up to the daily cap of attributed news briefs."""
     keys = get_gemini_key_pool()
@@ -130,77 +204,23 @@ def main() -> None:
         and _parse_utc(a.get("written_at")) >= now - timedelta(hours=24)
     )
     limit = min(int(news_cfg.get("max_per_run", 2)), int(news_cfg.get("max_per_day", 4)) - published_today)
-    if limit <= 0:
-        print("[write_articles] Daily news brief cap reached.")
-        return
-
     cutoff = now - timedelta(hours=int(news_cfg.get("max_age_hours", 36)))
     min_summary_words = int(news_cfg.get("min_summary_words", 25))
     pending = [
         a for a in articles if a.get("status") == "pending" and _is_usable(a, cutoff, min_summary_words)
     ]
-    if not pending:
-        print("[write_articles] No usable pending items.")
+    legacy = _legacy_briefs(articles, int(news_cfg.get("rewrites_per_run", 6)))
+    if (limit <= 0 or not pending) and not legacy:
+        print("[write_articles] Nothing to write: daily cap reached or no usable items.")
         return
 
     batch = _select_balanced_pending(pending, category_order, limit)
-    written = 0
-
-    for item in batch:
-        prompt = _build_article_prompt(item)
-
-        try:
-            result = generate_json(
-                prompt,
-                system_instruction="You are a careful wire-desk editor. Never state a fact that is not in the input. Output strict JSON only.",
-                temperature=0.2,
-                max_output_tokens=2048,
-            )
-        except GeminiError as exc:
-            print(f"[write_articles] Gemini error for {item.get('id')}: {exc}")
-            continue
-
-        if not isinstance(result, dict):
-            print(f"[write_articles] Unexpected JSON payload type for {item.get('id')}.")
-            continue
-
-        candidate = {
-            **item,
-            "title": strip_html_text(str(result.get("title") or item.get("title") or "")),
-            "summary": strip_html_text(str(result.get("summary") or ""))[:240],
-            "body_html": str(result.get("body_html") or "").strip(),
-            "tags": [strip_html_text(str(t)) for t in (result.get("tags") or []) if str(t).strip()][:6],
-        }
-
-        is_valid, reasons = validate_article(candidate, existing_articles=articles, min_words=35, max_words=180)
-        source_text = f"{item.get('source_title') or ''} {item.get('rss_summary') or ''}"
-        invented = unsupported_figures(f"{candidate['title']} {candidate['body_html']}", source_text)
-        if invented:
-            is_valid = False
-            reasons.append(f"Numbers not in the source: {', '.join(invented)}")
-        if not is_valid:
-            print(f"[write_articles] Guard rejected {item.get('id')}: {'; '.join(reasons)}")
-            item["write_attempts"] = int(item.get("write_attempts") or 0) + 1
-            item["last_guard_reasons"] = reasons
-            if item["write_attempts"] >= 3:
-                item["status"] = "rejected"
-            continue
-
-        unique_seed = item.get("canonical_source_url") or item.get("source_url") or item.get("id") or candidate["title"]
-        slug = build_fixed_slug(candidate["title"], str(unique_seed))
-
-        item.update(candidate)
-        item["slug"] = slug
-        item["url"] = f"/articles/{slug}/"
-        item["body"] = strip_html_text(candidate["body_html"])
-        item["status"] = "published"
-        item["written_at"] = now_utc_iso()
-        item["needs_image"] = True
-        written += 1
+    written = sum(_publish_brief(item, articles) for item in batch)
+    rewritten = sum(_publish_brief(item, articles) for item in legacy)
 
     save_json(ARTICLES_PATH, articles)
     record_step_status("news_briefs", published=written, gemini_stats=CALL_STATS)
-    print(f"[write_articles] Processed {len(batch)} balanced pending items; published {written}.")
+    print(f"[write_articles] Published {written} of {len(batch)} new briefs; shortened {rewritten} of {len(legacy)} old ones.")
 
 
 if __name__ == "__main__":

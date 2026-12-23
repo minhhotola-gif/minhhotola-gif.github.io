@@ -512,6 +512,7 @@
     "max_per_day": 4,
     "max_per_run": 2,
     "max_age_hours": 36,
-    "min_summary_words": 25
+    "min_summary_words": 25,
+    "rewrites_per_run": 6
   }
 }

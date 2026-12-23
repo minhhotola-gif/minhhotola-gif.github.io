@@ -124,7 +124,7 @@ def render_tool_card(tool: dict[str, Any]) -> str:
 </article>"""
 
 
-def render_tool_body(tool: dict[str, Any]) -> str:
+def render_tool_body(tool: dict[str, Any], related_html: str = "") -> str:
     """Render the main content of one calculator page."""
     sources = "\n    ".join(
         f'<li><a href="{html.escape(url, quote=True)}" rel="noopener" target="_blank">{html.escape(name)}</a></li>'
@@ -139,6 +139,7 @@ def render_tool_body(tool: dict[str, Any]) -> str:
     <aside class="source-box"><h3>Sources</h3><ul>
     {sources}
     </ul></aside>
+    {related_html}
   </article>
   <aside class="article-sidebar"><div data-promo-slot="true" data-promo-layout="sidebar"></div></aside>
 </div>

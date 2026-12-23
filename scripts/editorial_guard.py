@@ -43,6 +43,9 @@ FALSE_EXPERIENCE_RE = re.compile(
 _FIGURE_RE = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?(?:%|percent\b)", re.IGNORECASE)
 _NUMBER_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
 
+_NAME_RE = re.compile(r"\b[A-Z][\w-]*(?: [A-Z][\w-]*)+")
+_NOT_NAME_STARTS = {"a", "an", "the", "and", "but", "in", "on", "at", "for", "how", "why", "what", "when", "who", "as", "is"}
+
 NEAR_DUPLICATE_THRESHOLD = 0.82
 
 
@@ -58,6 +61,24 @@ def unsupported_figures(body_html: str, source_text: str, *, money_and_percent_o
     pattern = _FIGURE_RE if money_and_percent_only else _NUMBER_RE
     missing = [m.strip() for m in pattern.findall(plain) if not _number_set(m) <= known]
     return sorted(set(missing))
+
+
+def broken_names(draft_text: str, source_text: str) -> list[str]:
+    """List multi-word source names whose words all appear in the draft, but never together.
+
+    'Trump Accounts' in the source and "Trump Children's Accounts" in the draft is a changed name.
+    """
+    draft = re.sub(r"\s+", " ", re.sub(r"[^\w\s-]", " ", draft_text.lower()))
+    draft_words = set(draft.split())
+    broken: list[str] = []
+    for match in _NAME_RE.findall(source_text):
+        words = match.split()
+        while words and words[0].lower() in _NOT_NAME_STARTS:
+            words = words[1:]
+        name = " ".join(words)
+        if 2 <= len(words) <= 4 and {w.lower() for w in words} <= draft_words and name.lower() not in draft:
+            broken.append(name)
+    return sorted(set(broken))
 
 
 def _normalize_headline(title: str) -> str:

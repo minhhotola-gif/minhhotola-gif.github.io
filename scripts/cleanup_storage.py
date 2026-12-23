@@ -74,6 +74,11 @@ def main() -> None:
                 file_path.unlink()
                 pruned_images += 1
 
+    kept_stems = {Path(name).stem for name in referenced_names}
+    for thumb in (IMAGES_DIR / "thumbs").glob("*.webp"):
+        if thumb.stem not in kept_stems:
+            thumb.unlink()
+
     # Trim and compact data/news.json to latest 50 published items
     published = _get_published_articles(kept_articles)
     news_items = _build_news_json_items(published[:MAX_NEWS_JSON_ITEMS])

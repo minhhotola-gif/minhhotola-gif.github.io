@@ -30,6 +30,7 @@ from common import (  # noqa: E402
     today_in_tz,
 )
 from editorial_guard import unsupported_figures, validate_article  # noqa: E402
+from fact_check import find_contradictions  # noqa: E402
 from gemini_client import CALL_STATS, LONGFORM_MODELS, GeminiError, generate_json, get_gemini_key_pool  # noqa: E402
 from source_reader import read_sources  # noqa: E402
 
@@ -115,6 +116,11 @@ def _guide_problems(
     invented = unsupported_figures(checked, source_text, money_and_percent_only=True)
     if invented:
         reasons.append(f"Figures not found in the sources: {', '.join(invented)}")
+    if not reasons:
+        try:
+            reasons = find_contradictions(strip_html_text(checked), source_text, models=LONGFORM_MODELS)
+        except GeminiError as exc:
+            reasons.append(f"Fact check could not run: {exc}")
     return reasons
 
 

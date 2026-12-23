@@ -81,6 +81,46 @@ class GuardTest(unittest.TestCase):
         self.assertIn("first-hand", reasons[0])
 
 
+class NameTest(unittest.TestCase):
+    SOURCE = "2 SpaceX shares arrive in millions of Trump Accounts for children. CEO Elon Musk said he'd match it."
+
+    def test_flags_split_program_name(self) -> None:
+        self.assertEqual(editorial_guard.broken_names("SpaceX Shares Added to Trump Children's Accounts", self.SOURCE), ["Trump Accounts"])
+
+    def test_accepts_exact_and_shortened_names(self) -> None:
+        self.assertEqual(editorial_guard.broken_names("Trump Accounts for children get shares, Musk said", self.SOURCE), [])
+
+
+class BriefTest(unittest.TestCase):
+    ITEM = {
+        "id": "1", "status": "published", "article_type": "news", "slug": "old", "url": "/articles/old/",
+        "source_name": "NPR News", "source_title": "Judge pauses rule", "rss_summary": "A judge paused the rule on Monday.",
+        "body_html": "<p>old</p>",
+    }
+    DRAFT = {
+        "title": "Judge puts the new rule on hold", "summary": "A judge paused the rule.",
+        "body_html": "<p>A judge paused the rule on Monday, according to NPR News, which reported the decision in a short item.</p>"
+                     "<p>The report says the rule is on hold for now, and it does not give further details about it.</p>",
+    }
+
+    def run_brief(self, errors: list[str]) -> tuple[bool, dict]:
+        item = dict(self.ITEM)
+        with mock.patch("write_articles.generate_json", return_value=self.DRAFT), mock.patch(
+            "write_articles.find_contradictions", return_value=errors
+        ):
+            return write_articles._publish_brief(item, [item]), item
+
+    def test_rewrite_keeps_url(self) -> None:
+        ok, item = self.run_brief([])
+        self.assertTrue(ok, item.get("last_guard_reasons"))
+        self.assertEqual((item["slug"], item["title"]), ("old", self.DRAFT["title"]))
+
+    def test_fact_check_failure_leaves_article_unchanged(self) -> None:
+        ok, item = self.run_brief(["wrong"])
+        self.assertFalse(ok)
+        self.assertEqual((item["status"], item["body_html"]), ("published", "<p>old</p>"))
+
+
 class SelectionTest(unittest.TestCase):
     def test_brief_needs_fresh_item_with_enough_facts(self) -> None:
         cutoff = NOW - timedelta(hours=36)

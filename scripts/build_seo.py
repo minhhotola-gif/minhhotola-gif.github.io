@@ -20,6 +20,7 @@ from typing import Any
 import xml.etree.ElementTree as ET
 
 from bs4 import BeautifulSoup
+from PIL import Image
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
@@ -193,6 +194,7 @@ def _render_layout(
   <title>{safe_title}</title>
   <meta name="description" content="{safe_desc}" />
   <meta name="robots" content="{html.escape(robots)}" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="canonical" href="{safe_canonical}" />
   <link rel="alternate" type="application/rss+xml" title="{safe_site} RSS Feed" href="{base_url}/feed.xml" />
   <meta property="og:type" content="{html.escape(og_type)}" />
@@ -272,6 +274,35 @@ def _category_name_map(config: dict[str, Any]) -> dict[str, str]:
     return {c["slug"]: c["name"] for c in (config.get("categories") or [])}
 
 
+def _thumbnail_path(img_rel: str) -> str:
+    """Return a 480px WebP copy of a local image for cards, creating it once; full image if that fails."""
+    source = REPO_ROOT / img_rel
+    thumb_rel = f"assets/images/thumbs/{Path(img_rel).stem}.webp"
+    thumb = REPO_ROOT / thumb_rel
+    if not thumb.exists():
+        try:
+            with Image.open(source) as img:
+                small = img.convert("RGB")
+                small.thumbnail((480, 270), Image.Resampling.LANCZOS)
+                thumb.parent.mkdir(parents=True, exist_ok=True)
+                small.save(thumb, format="WEBP", quality=76)
+        except OSError:
+            return img_rel
+    return thumb_rel
+
+
+def _breadcrumb_ld(base_url: str, trail: list[tuple[str, str]]) -> dict[str, Any]:
+    """Build BreadcrumbList structured data from (name, path) pairs."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name, "item": f"{base_url}{path}"}
+            for i, (name, path) in enumerate(trail, start=1)
+        ],
+    }
+
+
 def _render_article_card(art: dict[str, Any], cat_names: dict[str, str]) -> str:
     slug = html.escape(art["slug"])
     title = html.escape(art.get("title") or "Untitled")
@@ -282,8 +313,8 @@ def _render_article_card(art: dict[str, Any], cat_names: dict[str, str]) -> str:
     source = html.escape(art.get("source_name") or "Editorial Desk")
     img = (art.get("image") or "").lstrip("/")
     img_html = (
-        f'<a href="/articles/{slug}/"><img class="article-card-img" src="/{html.escape(img)}" '
-        f'alt="{title}" width="1200" height="675" loading="lazy" /></a>'
+        f'<a href="/articles/{slug}/"><img class="article-card-img" src="/{html.escape(_thumbnail_path(img))}" '
+        f'alt="{title}" width="480" height="270" loading="lazy" /></a>'
         if img
         else ""
     )
@@ -333,7 +364,7 @@ def _render_homepage(config: dict[str, Any], published: list[dict[str, Any]]) ->
         lead_img = (lead.get("image") or "").lstrip("/")
         lead_img_html = (
             f'<a href="/articles/{lead_slug}/"><img class="hero-lead-img" src="/{html.escape(lead_img)}" '
-            f'alt="{lead_title}" width="1200" height="675" /></a>'
+            f'alt="{lead_title}" width="1200" height="675" fetchpriority="high" /></a>'
             if lead_img
             else ""
         )
@@ -516,14 +547,14 @@ def _render_sources_box(art: dict[str, Any], site_name: str) -> str:
 def _render_related(art: dict[str, Any], published: list[dict[str, Any]], cat_names: dict[str, str]) -> str:
     """Link to calculators and guides, same category first."""
     category = art.get("category")
-    tools = [t for t in TOOLS if t["category"] == category]
+    tools = [t for t in TOOLS if t["category"] == category and t["slug"] != art.get("tool")]
     guides = [a for a in published if is_indexable(a) and a["slug"] != art["slug"]]
-    guides.sort(key=lambda a: a.get("category") != category)
+    guides.sort(key=lambda a: (a.get("category") != category, not a.get("sources")))
     cards = [render_tool_card(t) for t in tools] + [_render_article_card(a, cat_names) for a in guides]
     if not cards:
         return ""
     return f"""<section class="section-header"><h2>Related Guides &amp; Calculators</h2></section>
-    <div class="card-grid">{"".join(cards[:3])}</div>"""
+    <div class="card-grid">{"".join(cards[:6])}</div>"""
 
 
 def _render_article_page(config: dict[str, Any], art: dict[str, Any], published: list[dict[str, Any]]) -> str:
@@ -551,7 +582,7 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any], published:
             art.get("image_credit_url") or "",
         )
         figure_html = f"""<figure class="article-figure">
-  <img src="/{html.escape(img_rel)}" alt="{html.escape(title)}" width="1200" height="675" />
+  <img src="/{html.escape(img_rel)}" alt="{html.escape(title)}" width="1200" height="675" fetchpriority="high" />
   <figcaption class="image-credit">{credit_html}</figcaption>
 </figure>"""
 
@@ -633,7 +664,10 @@ def _render_article_page(config: dict[str, Any], art: dict[str, Any], published:
         robots="index, follow, max-image-preview:large" if is_indexable(art) else "noindex, follow",
         og_type="article",
         og_image_url=og_image_url,
-        json_ld_blocks=[news_article_ld, _org_json_ld(config)],
+        json_ld_blocks=[
+            news_article_ld,
+            _breadcrumb_ld(base_url, [("Home", "/"), (cat_name, f"/category/{cat_slug}/"), (title, f"/articles/{slug}/")]),
+        ],
     )
 
 
@@ -1000,7 +1034,11 @@ def main() -> None:
     base_url = config.get("base_url", "").rstrip("/")
     site_name = config.get("site_name", "")
     tool_pages = [("", "Free Calculators", "Free calculators for outage backup, indoor air and savings.", "general", render_tools_hub())]
-    tool_pages += [(t["slug"], t["title"], t["description"], t["category"], render_tool_body(t)) for t in TOOLS]
+    cat_names = _category_name_map(config)
+    tool_pages += [
+        (t["slug"], t["title"], t["description"], t["category"], render_tool_body(t, _render_related({"slug": "", "tool": t["slug"], "category": t["category"]}, published, cat_names)))
+        for t in TOOLS
+    ]
     for slug, title, description, category, body_html in tool_pages:
         path = f"tools/{slug}/" if slug else "tools/"
         (REPO_ROOT / path).mkdir(parents=True, exist_ok=True)
@@ -1013,7 +1051,9 @@ def main() -> None:
                 body_html=body_html,
                 body_category=category,
                 active_nav="tools",
-                json_ld_blocks=[_org_json_ld(config)],
+                json_ld_blocks=[
+                    _breadcrumb_ld(base_url, [("Home", "/"), ("Calculators", "/tools/")] + ([(title, f"/{path}")] if slug else []))
+                ],
             ),
             encoding="utf-8",
         )
@@ -1026,6 +1066,18 @@ def main() -> None:
             _render_article_page(config, art, published),
             encoding="utf-8",
         )
+
+    (REPO_ROOT / "404.html").write_text(
+        _render_layout(
+            config=config,
+            title=f"Page not found | {site_name}",
+            description="This page does not exist.",
+            canonical_url=f"{base_url}/404.html",
+            body_html=f'<h1>Page not found</h1><p>Try one of these instead.</p><div class="card-grid">{"".join(render_tool_card(t) for t in TOOLS)}</div>',
+            robots="noindex, follow",
+        ),
+        encoding="utf-8",
+    )
 
     # 5. E-E-A-T legal pages, dashboard shell, robots.txt, sitemaps, RSS, and data/news.json
     _render_legal_pages(config)

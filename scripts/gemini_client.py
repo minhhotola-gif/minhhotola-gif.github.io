@@ -116,7 +116,7 @@ def _post_generate_content(
         if system_instruction:
             body["systemInstruction"] = {"parts": [{"text": system_instruction}]}
 
-        total_attempts = max(len(keys), 2)
+        total_attempts = max(len(keys), 3)
         attempt = 0
         while attempt < total_attempts:
             try:
@@ -148,7 +148,8 @@ def _post_generate_content(
                 # 400 is also what an invalid API key returns, so give the other keys a chance.
                 attempt += 1
                 if attempt < total_attempts:
-                    time.sleep(min(1.5 * attempt, 6.0))
+                    # Overload (503) spikes last seconds to minutes, so wait longer than for other errors.
+                    time.sleep(8.0 * attempt if resp.status_code == 503 else min(1.5 * attempt, 6.0))
                 continue
             break  # e.g. 404: this model is gone, move on to the next one
 

@@ -788,3 +788,8 @@ img {
   border-bottom: 1px solid var(--border);
   text-align: left;
 }
+
+/* Reserve the signup form's space so the page does not jump when it loads */
+[data-newsletter-slot] {
+  min-height: 215px;
+}
