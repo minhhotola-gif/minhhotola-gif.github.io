@@ -1,5 +1,27 @@
 [
   {
+    "slug": "epa-sensors-likely-missed-iowa-lead-azide-plume-017a77",
+    "title": "EPA Sensors Likely Missed Iowa Lead Azide Plume",
+    "summary": "Former federal government scientists say EPA sensors likely missed an Iowa lead azide plume.",
+    "url": "/articles/epa-sensors-likely-missed-iowa-lead-azide-plume-017a77/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-23T18:56:51Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
+    "slug": "cdc-unveils-new-plan-against-measles-resurgence-ba7082",
+    "title": "CDC Unveils New Plan Against Measles Resurgence",
+    "summary": "The CDC has announced a plan to restore measles elimination status in the United States amidst a virus resurgence.",
+    "url": "/articles/cdc-unveils-new-plan-against-measles-resurgence-ba7082/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-23T09:41:55Z",
+    "source_name": "NPR Health",
+    "article_type": "news"
+  },
+  {
     "slug": "ford-faces-lawsuits-following-carbon-monoxide-recall-a8d1fb",
     "title": "Ford Faces Lawsuits Following Carbon Monoxide Recall",
     "summary": "Families of students who died from a carbon monoxide leak have filed lawsuits against Ford.",
@@ -526,27 +548,5 @@
     "published_at": "2026-12-12T14:11:34Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
-  },
-  {
-    "slug": "state-digital-infrastructure-strains-as-hackers-weaponize-ai-28c596",
-    "title": "State Digital Infrastructure Strains as Hackers Weaponize AI Against Public Services",
-    "summary": "State government systems face mounting cyberattacks targeting payroll and unemployment platforms as emerging AI exposes critical digital infrastructure vulnerabilities.",
-    "url": "/articles/state-digital-infrastructure-strains-as-hackers-weaponize-ai-28c596/",
-    "category": "tech-ai",
-    "image": "/assets/images/da35cd743ced.jpg",
-    "published_at": "2026-12-12T12:40:39Z",
-    "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "how-author-elizabeth-gilbert-uses-radical-self-love-to-silen-b80f26",
-    "title": "How Author Elizabeth Gilbert Uses Radical Self-Love to Silence Inner Doubt",
-    "summary": "Discover how Eat, Pray, Love author Elizabeth Gilbert navigates personal turmoil using radical self-love practices that anyone can try at home.",
-    "url": "/articles/how-author-elizabeth-gilbert-uses-radical-self-love-to-silen-b80f26/",
-    "category": "health-wellness",
-    "image": "/assets/images/97e37620ef1f.jpg",
-    "published_at": "2026-12-11T10:00:00Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
   }
 ]

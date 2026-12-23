@@ -5,8 +5,26 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:55:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:00:23 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EPA Sensors Likely Missed Iowa Lead Azide Plume</title>
+      <link>https://brightlifewire.live/articles/epa-sensors-likely-missed-iowa-lead-azide-plume-017a77/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/epa-sensors-likely-missed-iowa-lead-azide-plume-017a77/</guid>
+      <description>Former federal government scientists say EPA sensors likely missed an Iowa lead azide plume.</description>
+      <pubDate>Wed, 23 Dec 2026 18:56:51 +0000</pubDate>
+      <dc:creator>CBS News US</dc:creator>
+      <category>US Daily</category>
+    </item>
+    <item>
+      <title>CDC Unveils New Plan Against Measles Resurgence</title>
+      <link>https://brightlifewire.live/articles/cdc-unveils-new-plan-against-measles-resurgence-ba7082/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/cdc-unveils-new-plan-against-measles-resurgence-ba7082/</guid>
+      <description>The CDC has announced a plan to restore measles elimination status in the United States amidst a virus resurgence.</description>
+      <pubDate>Wed, 23 Dec 2026 09:41:55 +0000</pubDate>
+      <dc:creator>NPR Health</dc:creator>
+      <category>Health &amp; Wellness</category>
+    </item>
     <item>
       <title>Ford Faces Lawsuits Following Carbon Monoxide Recall</title>
       <link>https://brightlifewire.live/articles/ford-faces-lawsuits-following-carbon-monoxide-recall-a8d1fb/</link>
@@ -312,28 +330,6 @@
       <category>Money &amp; Economy</category>
       <media:content url="https://brightlifewire.live/assets/images/1f34653b1a0c.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/1f34653b1a0c.jpg" length="193736" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Actor Timothy Busfield Faces Refiled Child Sexual Abuse Charges in New Mexico</title>
-      <link>https://brightlifewire.live/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/</guid>
-      <description>Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield months after an initial dismissal.</description>
-      <pubDate>Wed, 16 Dec 2026 05:02:25 +0000</pubDate>
-      <dc:creator>CBS News US</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/e5f673d2a96b.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/e5f673d2a96b.jpg" length="188817" type="image/jpeg" />
-    </item>
-    <item>
-      <title>New York Fed Chief Williams Hints at Further Rate Hikes Driven by AI</title>
-      <link>https://brightlifewire.live/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/</guid>
-      <description>New York Fed President Williams signals potential interest rate hikes ahead, pointing to artificial intelligence and ongoing economic shifts.</description>
-      <pubDate>Tue, 15 Dec 2026 20:34:26 +0000</pubDate>
-      <dc:creator>CNBC Finance</dc:creator>
-      <category>Money &amp; Economy</category>
-      <media:content url="https://brightlifewire.live/assets/images/95966ae5903f.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/95966ae5903f.jpg" length="174535" type="image/jpeg" />
     </item>
   </channel>
 </rss>
