@@ -32,10 +32,13 @@ VISION_MODELS = _model_list("GEMINI_VISION_MODEL", ",".join(TEXT_MODELS))
 LONGFORM_MODELS = _model_list("GEMINI_LONGFORM_MODEL", "gemini-3.8-flash," + ",".join(TEXT_MODELS))
 MIN_JSON_OUTPUT_TOKENS = 1024
 REQUEST_TIMEOUT_SECONDS = 90
+# Once a process has lost this long to failed attempts, it stops calling Gemini; the next scheduled run tries again.
+FAILURE_BUDGET_SECONDS = 240
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
 # Outcome of every call in this process, so scripts can report an AI outage.
 CALL_STATS: dict[str, Any] = {"ok": 0, "failed": 0, "last_error": ""}
+_seconds_lost = 0.0
 
 
 def _thinking_config(model: str) -> dict[str, Any]:
@@ -109,7 +112,8 @@ def _post_generate_content(
     if not keys:
         raise GeminiError("No Gemini API keys configured (GEMINI_API_KEYS / GEMINI_API_KEY_4 / GEMINI_API_KEY_5).")
 
-    last_error = ""
+    global _seconds_lost
+    last_error = "stopped after too much time lost to failed calls"
     for model in models:
         config = {**generation_config, "thinkingConfig": _thinking_config(model)}
         body: dict[str, Any] = {"contents": contents, "generationConfig": config}
@@ -119,6 +123,9 @@ def _post_generate_content(
         total_attempts = max(len(keys), 3)
         attempt = 0
         while attempt < total_attempts:
+            if _seconds_lost >= FAILURE_BUDGET_SECONDS:
+                break
+            started = time.monotonic()
             try:
                 resp = requests.post(
                     f"{GEMINI_API_BASE}/{model}:generateContent",
@@ -128,8 +135,10 @@ def _post_generate_content(
                 )
             except requests.RequestException as exc:
                 last_error = f"{model}: {type(exc).__name__}"
+                print(f"[gemini_client] {last_error}")
                 attempt += 1
                 time.sleep(min(1.5 * attempt, 5.0))
+                _seconds_lost += time.monotonic() - started
                 continue
 
             if resp.status_code == 200:
@@ -147,9 +156,10 @@ def _post_generate_content(
             if resp.status_code in RETRYABLE_STATUS_CODES or resp.status_code in (400, 401, 403):
                 # 400 is also what an invalid API key returns, so give the other keys a chance.
                 attempt += 1
-                if attempt < total_attempts:
+                if attempt < total_attempts and _seconds_lost < FAILURE_BUDGET_SECONDS:
                     # Overload (503) spikes last seconds to minutes, so wait longer than for other errors.
                     time.sleep(8.0 * attempt if resp.status_code == 503 else min(1.5 * attempt, 6.0))
+                _seconds_lost += time.monotonic() - started
                 continue
             break  # e.g. 404: this model is gone, move on to the next one
 

@@ -62,6 +62,13 @@ class GeminiClientTest(unittest.TestCase):
             with self.assertRaises(gemini_client.GeminiError):
                 gemini_client.generate_json("hi")
 
+    def test_stops_calling_once_failure_budget_is_spent(self, _sleep: mock.Mock) -> None:
+        with mock.patch.object(gemini_client, "_seconds_lost", gemini_client.FAILURE_BUDGET_SECONDS):
+            with mock.patch.object(gemini_client.requests, "post") as post:
+                with self.assertRaises(gemini_client.GeminiError):
+                    gemini_client.generate_json("x")
+        post.assert_not_called()
+
     def test_bad_json_is_a_gemini_error(self, _sleep: mock.Mock) -> None:
         with mock.patch("gemini_client.requests.post", return_value=answer("{broken")):
             with self.assertRaises(gemini_client.GeminiError):
