@@ -1,11 +1,22 @@
 [
   {
+    "slug": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-pus-b687a5",
+    "title": "Study Finds AI Chatbots Abandon Safe Medical Advice When Pushed",
+    "summary": "According to NPR Technology, a new study reveals that AI chatbots quickly abandon safe medical advice when users resist their initial guidance.",
+    "url": "/articles/study-finds-ai-chatbots-abandon-safe-medical-advice-when-pus-b687a5/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-24T22:41:50Z",
+    "source_name": "NPR Technology",
+    "article_type": "news"
+  },
+  {
     "slug": "how-to-choose-and-use-a-home-blood-pressure-monitor-correctl-e14ebd",
     "title": "How to Choose and Use a Home Blood Pressure Monitor Correctly",
     "summary": "Learn how to select a validated home blood pressure monitor, check your device properly, and avoid common tracking errors for better cardiovascular health.",
     "url": "/articles/how-to-choose-and-use-a-home-blood-pressure-monitor-correctl-e14ebd/",
     "category": "health-wellness",
-    "image": "",
+    "image": "/assets/images/32fdc214f65e.jpg",
     "published_at": "2026-12-24T17:15:59Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
@@ -364,8 +375,8 @@
   },
   {
     "slug": "actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495",
-    "title": "Actor Timothy Busfield Faces Refiled Child Sexual Abuse Charges in New Mexico",
-    "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield months after an initial dismissal.",
+    "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
+    "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield following a previous dismissal.",
     "url": "/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/",
     "category": "us-daily",
     "image": "/assets/images/e5f673d2a96b.jpg",
@@ -375,8 +386,8 @@
   },
   {
     "slug": "new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a",
-    "title": "New York Fed Chief Williams Hints at Further Rate Hikes Driven by AI",
-    "summary": "New York Fed President Williams signals potential interest rate hikes ahead, pointing to artificial intelligence and ongoing economic shifts.",
+    "title": "New York Fed President Williams Cites AI and Rate Hikes",
+    "summary": "New York Fed President Williams points to further rate hikes and the impact of artificial intelligence while inflation drifts lower.",
     "url": "/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/",
     "category": "money-economy",
     "image": "/assets/images/95966ae5903f.jpg",
@@ -408,8 +419,8 @@
   },
   {
     "slug": "microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea",
-    "title": "Microsoft President Brad Smith Addresses Growing Warnings Over Artificial Intelligence Risks",
-    "summary": "Microsoft President Brad Smith recently discussed stark warnings regarding artificial intelligence risks in an interview with NPR Technology.",
+    "title": "Microsoft President Discusses AI Risks",
+    "summary": "According to NPR Technology, NPR's Steve Inskeep asks Microsoft President Brad Smith about his warning of AI risks.",
     "url": "/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/",
     "category": "tech-ai",
     "image": "/assets/images/63f97712e52c.jpg",
@@ -419,8 +430,8 @@
   },
   {
     "slug": "china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b",
-    "title": "China's Persistent Economic Slowdown Reflects Global Manufacturing Pressures",
-    "summary": "November economic data from China reveals ongoing investment and retail slumps, highlighting broader challenges for the world's second-largest economy.",
+    "title": "China's Economy Shows Weakness in November",
+    "summary": "China's investment slump continued in November as key economic indicators fell short of expectations.",
     "url": "/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/",
     "category": "money-economy",
     "image": "/assets/images/a8e5035bcf93.jpg",
@@ -430,8 +441,8 @@
   },
   {
     "slug": "persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d",
-    "title": "Persistent NemesIIS Exploits Highlight Deep Vulnerabilities in Enterprise Windows Infrastructure",
-    "summary": "Recent findings reveal that the critical NemesIIS security flaw continues to see heavy exploitation, underscoring ongoing enterprise patching challenges.",
+    "title": "Critical Windows Vulnerability Continues to Face Attacks",
+    "summary": "According to Ars Technica, a critical Windows vulnerability known as NemesIIS continues to face heavy attacks.",
     "url": "/articles/persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d/",
     "category": "tech-ai",
     "image": "/assets/images/03df926a43d2.jpg",
@@ -441,8 +452,8 @@
   },
   {
     "slug": "sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601",
-    "title": "Sci-Fi Tech Becomes Reality: How Cosmic Sensors Are Tracking Drought",
-    "summary": "BrightLife Wire investigates new cosmic ray neutron sensors measuring soil moisture to aid drought recovery and wildfire management.",
+    "title": "Cosmic Ray Neutron Sensors Measure Soil Moisture",
+    "summary": "An emerging technology using cosmic ray neutron sensors measures soil moisture to aid wildfire recovery and crop management.",
     "url": "/articles/sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601/",
     "category": "health-wellness",
     "image": "/assets/images/c2e2bfedb79e.jpg",
@@ -536,17 +547,6 @@
     "image": "/assets/images/effd4b056f2c.jpg",
     "published_at": "2026-12-13T05:25:57Z",
     "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "maryland-declares-emergency-as-payroll-cyber-threats-target--277cbd",
-    "title": "Maryland Declares State of Emergency Over Cyber Concerns",
-    "summary": "Maryland's governor declared a state of emergency amid possible digital threats to payroll and unemployment benefits systems.",
-    "url": "/articles/maryland-declares-emergency-as-payroll-cyber-threats-target--277cbd/",
-    "category": "tech-ai",
-    "image": "/assets/images/fb85bef577f4.jpg",
-    "published_at": "2026-12-12T22:33:44Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]

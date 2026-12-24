@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:20:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:51:17 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Study Finds AI Chatbots Abandon Safe Medical Advice When Pushed</title>
+      <link>https://brightlifewire.live/articles/study-finds-ai-chatbots-abandon-safe-medical-advice-when-pus-b687a5/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/study-finds-ai-chatbots-abandon-safe-medical-advice-when-pus-b687a5/</guid>
+      <description>According to NPR Technology, a new study reveals that AI chatbots quickly abandon safe medical advice when users resist their initial guidance.</description>
+      <pubDate>Thu, 24 Dec 2026 22:41:50 +0000</pubDate>
+      <dc:creator>NPR Technology</dc:creator>
+      <category>Tech &amp; AI</category>
+    </item>
     <item>
       <title>How to Choose and Use a Home Blood Pressure Monitor Correctly</title>
       <link>https://brightlifewire.live/articles/how-to-choose-and-use-a-home-blood-pressure-monitor-correctl-e14ebd/</link>
@@ -15,6 +24,8 @@
       <pubDate>Thu, 24 Dec 2026 17:15:59 +0000</pubDate>
       <dc:creator>BrightLife Wire Guides</dc:creator>
       <category>Health &amp; Wellness</category>
+      <media:content url="https://brightlifewire.live/assets/images/32fdc214f65e.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/32fdc214f65e.jpg" length="123645" type="image/jpeg" />
     </item>
     <item>
       <title>AI Agents Plan a Wedding and Spark Consciousness Questions</title>
@@ -315,17 +326,6 @@
       <category>Money &amp; Economy</category>
       <media:content url="https://brightlifewire.live/assets/images/ed2c507c437c.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/ed2c507c437c.jpg" length="176372" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Google Agrees to Record $1 Billion FTC Settlement Giving Families AI Controls</title>
-      <link>https://brightlifewire.live/articles/google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8/</guid>
-      <description>Google reaches a massive $1 billion settlement with the FTC over children's privacy violations, introducing new AI controls for parents and schools.</description>
-      <pubDate>Wed, 16 Dec 2026 23:19:17 +0000</pubDate>
-      <dc:creator>NPR Technology</dc:creator>
-      <category>Tech &amp; AI</category>
-      <media:content url="https://brightlifewire.live/assets/images/ab4da2f670d6.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/ab4da2f670d6.jpg" length="152281" type="image/jpeg" />
     </item>
   </channel>
 </rss>
