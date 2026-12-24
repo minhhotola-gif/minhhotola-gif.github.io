@@ -1,9 +1,9 @@
 {
   "news_briefs": {
-    "checked_at": "2026-12-23T18:59:45Z",
-    "published": 2,
+    "checked_at": "2026-12-24T00:17:56Z",
+    "published": 1,
     "gemini": {
-      "ok": 16,
+      "ok": 15,
       "failed": 0,
       "last_error": ""
     }

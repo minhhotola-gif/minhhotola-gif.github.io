@@ -1399,7 +1399,7 @@
   },
   {
     "id": "f0101be08c20f418",
-    "title": "Brown University Researchers Crack 'Dead Layer' Barrier to Cut AI Energy Demands",
+    "title": "New Magnetism Breakthrough May Cut AI Chip Energy Use",
     "source_title": "A breakthrough in magnetism could make AI chips use dramatically less energy",
     "source_url": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
     "canonical_source_url": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
@@ -1410,23 +1410,17 @@
     "rss_summary": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem that causes promising materials to stop working when made extremely thin. Remarkably, the new technique not only preserves the materials' electrical and magnetic properties at nearly atomic thicknesses but also gives them enhanced magnetic capabilities",
     "status": "published",
     "article_type": "news",
-    "summary": "New magnetism research from Brown University addresses the mounting energy footprint of artificial intelligence infrastructure by advancing ultra-low-power chip materials.",
-    "body_html": "<p>The rapid expansion of artificial intelligence infrastructure has placed unprecedented demands on the national power grid, forcing technology developers to seek fundamental hardware improvements. Addressing this pressing industrial bottleneck, a team of researchers at Brown University has unlocked a potential pathway toward ultra-low-power computing by solving a decades-old materials science dilemma, according to ScienceDaily Energy Tech.</p><h2>Overcoming the Ultra-Thin 'Dead Layer' Problem</h2><p>For years, engineers attempting to leverage advanced magnetic materials for microelectronics hit a persistent roadblock known as the 'dead layer' effect. When certain promising materials are scaled down to near-atomic thicknesses required for modern microprocessors, their essential electrical and magnetic properties abruptly cease to function. This barrier stalled the commercial development of magnetic computing architectures designed to bypass the high static energy consumption of traditional silicon transistors.</p><p>The Brown University research team successfully eliminated this limitation, ensuring that ultra-thin materials maintain their functional characteristics at microscopic scales. Furthermore, the newly developed technique does not merely preserve these properties; it actively enhances the magnetic capabilities of the materials at nearly atomic thicknesses, according to ScienceDaily Energy Tech.</p><h2>Implications for the Broader Tech Sector</h2><p>As corporate data centers and advanced computing facilities consume a growing share of domestic electricity, chip manufacturers are under mounting pressure to deliver radical efficiency gains. The ability to manufacture functional nanoscale magnetic components opens a viable design path for next-generation AI processors that require significantly lower operational energy.</p><p>While commercializing new semiconductor materials involves rigorous manufacturing validation before mass adoption, fundamental breakthroughs at the atomic level remain a critical prerequisite for decoupling technological progress from escalating power consumption across the American technology sector.</p>",
-    "key_takeaways": [
-      "Researchers at Brown University solved the microelectronics 'dead layer' problem in ultra-thin magnetic materials.",
-      "The new technique enhances magnetic capabilities while maintaining functionality at nearly atomic thicknesses.",
-      "The advancement targets the high energy demands associated with artificial intelligence infrastructure."
-    ],
+    "summary": "Researchers at Brown University have solved a dead layer problem in magnetism, paving the way for ultra-low-power AI computer chips.",
+    "body_html": "<p>According to ScienceDaily Energy Tech, researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing dead layer problem that causes promising materials to stop working when made extremely thin.</p><p>The new technique preserves the electrical and magnetic properties of these materials at nearly atomic thicknesses. Furthermore, it gives them enhanced magnetic capabilities, according to the same source.</p>",
     "tags": [
-      "home-energy-prep",
-      "artificial intelligence",
-      "semiconductors",
-      "energy efficiency"
+      "AI",
+      "Technology",
+      "Energy"
     ],
     "editorial_style": "trend_analysis",
     "slug": "brown-university-researchers-crack-dead-layer-barrier-to-cut-f0101b",
     "url": "/articles/brown-university-researchers-crack-dead-layer-barrier-to-cut-f0101b/",
-    "body": "The rapid expansion of artificial intelligence infrastructure has placed unprecedented demands on the national power grid, forcing technology developers to seek fundamental hardware improvements. Addressing this pressing industrial bottleneck, a team of researchers at Brown University has unlocked a potential pathway toward ultra-low-power computing by solving a decades-old materials science dilemma, according to ScienceDaily Energy Tech. Overcoming the Ultra-Thin 'Dead Layer' Problem For years, engineers attempting to leverage advanced magnetic materials for microelectronics hit a persistent roadblock known as the 'dead layer' effect. When certain promising materials are scaled down to near-atomic thicknesses required for modern microprocessors, their essential electrical and magnetic properties abruptly cease to function. This barrier stalled the commercial development of magnetic computing architectures designed to bypass the high static energy consumption of traditional silicon transistors. The Brown University research team successfully eliminated this limitation, ensuring that ultra-thin materials maintain their functional characteristics at microscopic scales. Furthermore, the newly developed technique does not merely preserve these properties; it actively enhances the magnetic capabilities of the materials at nearly atomic thicknesses, according to ScienceDaily Energy Tech. Implications for the Broader Tech Sector As corporate data centers and advanced computing facilities consume a growing share of domestic electricity, chip manufacturers are under mounting pressure to deliver radical efficiency gains. The ability to manufacture functional nanoscale magnetic components opens a viable design path for next-generation AI processors that require significantly lower operational energy. While commercializing new semiconductor materials involves rigorous manufacturing validation before mass adoption, fundamental breakthroughs at the atomic level remain a critical prerequisite for decoupling technological progress from escalating power consumption across the American technology sector.",
+    "body": "According to ScienceDaily Energy Tech, researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing dead layer problem that causes promising materials to stop working when made extremely thin. The new technique preserves the electrical and magnetic properties of these materials at nearly atomic thicknesses. Furthermore, it gives them enhanced magnetic capabilities, according to the same source.",
     "written_at": "2026-12-18T05:15:55Z",
     "needs_image": false,
     "image": "assets/images/54ff4bc24061.jpg",
@@ -1434,11 +1428,12 @@
     "image_credit_author": "JSC",
     "image_credit_source": "NASA",
     "image_credit_url": "https://images.nasa.gov/details/jsc2025e015685",
-    "image_license": "pdm"
+    "image_license": "pdm",
+    "revised_at": "2026-12-24T00:17:42Z"
   },
   {
     "id": "a0bc7c01bae020f1",
-    "title": "Fossil Fuel Emissions Project Decline for 2026 as Renewables Expand Across Sectors",
+    "title": "Global Fossil Fuel Emissions Projected to Fall in 2026",
     "source_title": "Global fossil fuel emissions set to fall in 2026, but total CO2 keeps rising",
     "source_url": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
     "canonical_source_url": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
@@ -1449,23 +1444,17 @@
     "rss_summary": "Global fossil fuel emissions are projected to fall in 2026 as renewable energy and electric vehicles gain ground, but rising emissions from deforestation threaten to push total CO2 emissions to a new record. Scientists warn that the world's remaining carbon budget for limiting warming to 1.5°C could be exhausted in less than four years, even as a lasting decline in emissions appears increasingly within reach.",
     "status": "published",
     "article_type": "news",
-    "summary": "Global fossil fuel emissions are projected to fall in 2026 due to clean energy growth, yet deforestation keeps total CO2 emissions climbing.",
-    "body_html": "<p>A broader economic and industrial transition is underway as global fossil fuel emissions are projected to decline in 2026, driven by the steady market penetration of renewable energy technologies and electric vehicles. According to reporting from ScienceDaily Energy Tech, this anticipated drop highlights a significant shift in the energy sector, marking a structural move away from carbon-intensive power generation and traditional transportation fuels.</p><h2>The Dual Challenge of Deforestation and Industrial Transition</h2><p>Despite the positive trajectory in reducing reliance on fossil fuels, overall carbon dioxide levels continue to rise. This persistence is largely attributed to escalating emissions from deforestation and land-use changes. Analysts note that while technological adoption in energy and transit is successfully curbing industrial outputs, natural carbon sinks continue to face severe pressures, offsetting hard-fought gains in the power sector.</p><h2>Remaining Carbon Budget and Timeline Projections</h2><p>Scientific assessments highlighted by ScienceDaily Energy Tech indicate that the remaining carbon budget required to limit global warming to 1.5 degrees Celsius could be exhausted in less than four years. This timeline underscores the urgency for broader environmental strategies that simultaneously address industrial decarbonization and land management, even as a permanent peak and subsequent decline in global emissions comes into view.</p>",
-    "key_takeaways": [
-      "Global fossil fuel emissions are projected to fall in 2026 driven by renewable energy and electric vehicles.",
-      "Rising emissions from deforestation continue to push total CO2 levels toward a new record.",
-      "The remaining carbon budget for the 1.5°C warming target could be exhausted in under four years."
-    ],
+    "summary": "Global fossil fuel emissions are set to fall in 2026, though total CO2 continues to rise due to deforestation.",
+    "body_html": "<p>According to ScienceDaily Energy Tech, global fossil fuel emissions are projected to fall in 2026 as electric vehicles and renewable energy gain ground. However, rising emissions from deforestation threaten to push total CO2 emissions to a new record.</p><p>Scientists warn that the remaining carbon budget to limit warming to 1.5 degrees Celsius could be exhausted in less than four years. Even so, a lasting decline in emissions appears increasingly within reach.</p>",
     "tags": [
-      "Energy Transition",
-      "Fossil Fuels",
+      "Emissions",
       "Climate Change",
-      "Renewable Energy"
+      "Energy"
     ],
     "editorial_style": "trend_analysis",
     "slug": "fossil-fuel-emissions-project-decline-for-2026-as-renewables-a0bc7c",
     "url": "/articles/fossil-fuel-emissions-project-decline-for-2026-as-renewables-a0bc7c/",
-    "body": "A broader economic and industrial transition is underway as global fossil fuel emissions are projected to decline in 2026, driven by the steady market penetration of renewable energy technologies and electric vehicles. According to reporting from ScienceDaily Energy Tech, this anticipated drop highlights a significant shift in the energy sector, marking a structural move away from carbon-intensive power generation and traditional transportation fuels. The Dual Challenge of Deforestation and Industrial Transition Despite the positive trajectory in reducing reliance on fossil fuels, overall carbon dioxide levels continue to rise. This persistence is largely attributed to escalating emissions from deforestation and land-use changes. Analysts note that while technological adoption in energy and transit is successfully curbing industrial outputs, natural carbon sinks continue to face severe pressures, offsetting hard-fought gains in the power sector. Remaining Carbon Budget and Timeline Projections Scientific assessments highlighted by ScienceDaily Energy Tech indicate that the remaining carbon budget required to limit global warming to 1.5 degrees Celsius could be exhausted in less than four years. This timeline underscores the urgency for broader environmental strategies that simultaneously address industrial decarbonization and land management, even as a permanent peak and subsequent decline in global emissions comes into view.",
+    "body": "According to ScienceDaily Energy Tech, global fossil fuel emissions are projected to fall in 2026 as electric vehicles and renewable energy gain ground. However, rising emissions from deforestation threaten to push total CO2 emissions to a new record. Scientists warn that the remaining carbon budget to limit warming to 1.5 degrees Celsius could be exhausted in less than four years. Even so, a lasting decline in emissions appears increasingly within reach.",
     "written_at": "2026-12-18T12:38:53Z",
     "needs_image": false,
     "image": "assets/images/842bf5f9b477.jpg",
@@ -1473,7 +1462,8 @@
     "image_credit_author": "moonjazz",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://www.flickr.com/photos/8398907@N02/8628436785",
-    "image_license": "pdm"
+    "image_license": "pdm",
+    "revised_at": "2026-12-24T00:17:44Z"
   },
   {
     "id": "6856859cf4e80f39",
@@ -1866,7 +1856,11 @@
     "image_credit_author": "Department for Science, Innovation & Technology",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=191852690",
-    "image_license": "by"
+    "image_license": "by",
+    "rewrite_attempts": 1,
+    "last_guard_reasons": [
+      "Body word count (28) below minimum (30)"
+    ]
   },
   {
     "id": "5a7c4c44c15dc57f",
@@ -2025,7 +2019,7 @@
   },
   {
     "id": "b80f26ea0f9e8394",
-    "title": "How Author Elizabeth Gilbert Uses Radical Self-Love to Silence Inner Doubt",
+    "title": "Elizabeth Gilbert Shares Self-Love Practices",
     "source_title": "Turn self doubt into love with a practice from Eat, Pray, Love's Elizabeth Gilbert",
     "source_url": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
     "canonical_source_url": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
@@ -2036,22 +2030,17 @@
     "rss_summary": "The author has come through some tumultuous times by practicing a radical form of self love. She shares her techniques, including writing a heartfelt letter to yourself.",
     "status": "published",
     "article_type": "news",
-    "summary": "Discover how Eat, Pray, Love author Elizabeth Gilbert navigates personal turmoil using radical self-love practices that anyone can try at home.",
-    "body_html": "<p>For many Americans juggling the daily pressures of household budgets, careers, and personal obligations, self-doubt can easily become a constant internal companion. However, dealing with this inner critic might require a shift in perspective, according to recent reporting from NPR Health. Best-selling author Elizabeth Gilbert, famous for her memoir Eat, Pray, Love, has shared insights on how to transform self-doubt into radical self-compassion, offering practical tools for anyone looking to improve their mental well-being.</p><h2>Practical Techniques for Daily Resilience</h2><p>Gilbert has navigated significant personal tumult in recent years and found her way through by consciously adopting a practice of radical self-love. According to NPR Health, these techniques are designed to help individuals reframe their relationship with themselves, moving away from harsh self-criticism and toward sustainable emotional resilience. Incorporating these habits into a daily routine does not require massive lifestyle changes, making them accessible for households trying to manage stress without adding extra financial burdens.</p><h2>Writing Your Way to Self-Compassion</h2><p>One of the core exercises Gilbert recommends involves a deceptively simple yet powerful act: writing a heartfelt letter to yourself. By putting pen to paper and addressing one's own struggles with genuine empathy and kindness, individuals can bypass the defensive mechanisms that typically keep self-doubt in place. This reflective writing exercise serves as an actionable step for anyone seeking a fresh mental health reset during challenging times.</p>",
-    "key_takeaways": [
-      "Elizabeth Gilbert shared radical self-love practices with NPR Health to help combat inner self-doubt.",
-      "Writing a heartfelt letter to yourself is presented as a practical exercise for building emotional resilience.",
-      "These mental health strategies offer accessible ways for individuals to manage daily stress without spending money."
-    ],
+    "summary": "Author Elizabeth Gilbert shares techniques for practicing radical self-love after tumultuous times, according to NPR Health.",
+    "body_html": "<p>According to NPR Health, author Elizabeth Gilbert has navigated tumultuous times by practicing a radical form of self-love. She shares her personal techniques for overcoming self-doubt.</p><p>Among the shared methods is the practice of writing a heartfelt letter to oneself.</p>",
     "tags": [
-      "mental health",
-      "self care",
-      "wellness"
+      "Health",
+      "Elizabeth Gilbert",
+      "Self Love"
     ],
     "editorial_style": "consumer_impact",
     "slug": "how-author-elizabeth-gilbert-uses-radical-self-love-to-silen-b80f26",
     "url": "/articles/how-author-elizabeth-gilbert-uses-radical-self-love-to-silen-b80f26/",
-    "body": "For many Americans juggling the daily pressures of household budgets, careers, and personal obligations, self-doubt can easily become a constant internal companion. However, dealing with this inner critic might require a shift in perspective, according to recent reporting from NPR Health. Best-selling author Elizabeth Gilbert, famous for her memoir Eat, Pray, Love, has shared insights on how to transform self-doubt into radical self-compassion, offering practical tools for anyone looking to improve their mental well-being. Practical Techniques for Daily Resilience Gilbert has navigated significant personal tumult in recent years and found her way through by consciously adopting a practice of radical self-love. According to NPR Health, these techniques are designed to help individuals reframe their relationship with themselves, moving away from harsh self-criticism and toward sustainable emotional resilience. Incorporating these habits into a daily routine does not require massive lifestyle changes, making them accessible for households trying to manage stress without adding extra financial burdens. Writing Your Way to Self-Compassion One of the core exercises Gilbert recommends involves a deceptively simple yet powerful act: writing a heartfelt letter to yourself. By putting pen to paper and addressing one's own struggles with genuine empathy and kindness, individuals can bypass the defensive mechanisms that typically keep self-doubt in place. This reflective writing exercise serves as an actionable step for anyone seeking a fresh mental health reset during challenging times.",
+    "body": "According to NPR Health, author Elizabeth Gilbert has navigated tumultuous times by practicing a radical form of self-love. She shares her personal techniques for overcoming self-doubt. Among the shared methods is the practice of writing a heartfelt letter to oneself.",
     "written_at": "2026-12-12T14:11:24Z",
     "needs_image": false,
     "image": "assets/images/97e37620ef1f.jpg",
@@ -2059,11 +2048,12 @@
     "image_credit_author": "Steve Jurvetson from Menlo Park, USA",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=5913108",
-    "image_license": "by"
+    "image_license": "by",
+    "revised_at": "2026-12-24T00:17:46Z"
   },
   {
     "id": "5e38b320674f2158",
-    "title": "CVS Plans Massive Corporate Split: What It Means for Your Family Budget and Health Insurance",
+    "title": "CVS Considers Splitting Retail Pharmacy and Insurance",
     "source_title": "What does CVS breakup say about the state of U.S. healthcare?",
     "source_url": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
     "canonical_source_url": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
@@ -2074,24 +2064,17 @@
     "rss_summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?",
     "status": "published",
     "article_type": "news",
-    "summary": "CVS is splitting its retail pharmacy and insurance divisions after a multi-billion dollar expansion, signaling a massive shift in the U.S. healthcare system.",
-    "body_html": "<p>American consumers could soon see significant shifts in how they access medical services and insurance benefits following a major corporate strategy pivot by one of the nation's largest healthcare providers. After spending billions of dollars over recent years to build a sprawling healthcare empire that combined local retail pharmacies with massive insurance operations, CVS is now moving to separate its pharmacy retail side from its health insurance business.</p><h2>Understanding the CVS Restructuring</h2><p>According to reporting from NPR Health, this planned corporate breakup raises critical questions about the current direction of the United States healthcare industry and how everyday patients navigate their care options. For years, massive conglomerates have pushed toward vertical integration—buying up doctor's offices, insurance providers, and pharmacies under a single corporate umbrella with the promise of lowering costs and streamlining care coordination for everyday Americans.</p><p>However, the reversal by CVS suggests that mega-mergers may not have delivered the seamless consumer experience or financial efficiencies that executives originally promised shareholders. As these massive corporate structures begin to untangle themselves, policy experts and consumer advocates are watching closely to determine what the ripple effects will be for millions of everyday policyholders and retail pharmacy customers.</p><h2>Impact on Consumer Wallets and Daily Choices</h2><p>For the average household, corporate reorganizations of this scale often translate to subtle yet impactful changes in daily routines. Consumers rely heavily on integrated systems to manage prescription drug copays, find in-network primary care providers, and handle health insurance claims smoothly at their local neighborhood pharmacy counters.</p><p>As the separation moves forward, patients should monitor their insurance coverage networks, prescription drug formularies, and preferred pharmacy lists closely during upcoming enrollment periods. Industry analysts note that corporate splits can sometimes disrupt existing benefit structures, leading to shifting out-of-pocket expenses or changes in where consumers can fill prescriptions without facing penalty fees.</p><p>Ultimately, the decision by CVS to dismantle its all-in-one healthcare model marks a definitive turning point. Whether this corporate pivot leads to a more consumer-friendly marketplace or simply creates new hurdles for patients remains to be seen as the restructuring unfolds in the coming months.</p>",
-    "key_takeaways": [
-      "CVS is planning to separate its retail pharmacy division from its health insurance operations.",
-      "The move signals a retreat from the massive corporate consolidation trend in U.S. healthcare.",
-      "Consumers should monitor upcoming insurance networks and prescription drug coverage for potential changes."
-    ],
+    "summary": "CVS plans to split its retail pharmacy from its health insurance side after spending billions to build a healthcare empire.",
+    "body_html": "<p>According to NPR Health, CVS now wants to split its retail pharmacy from its health insurance side after spending billions of dollars to become a healthcare empire.</p><p>This move raises questions about what it says about the state of U.S. healthcare.</p>",
     "tags": [
-      "health-wellness",
-      "healthcare costs",
-      "health insurance",
-      "CVS Health",
-      "consumer advocacy"
+      "CVS",
+      "Healthcare",
+      "Business"
     ],
     "editorial_style": "consumer_impact",
     "slug": "cvs-plans-massive-corporate-split-what-it-means-for-your-fam-5e38b3",
     "url": "/articles/cvs-plans-massive-corporate-split-what-it-means-for-your-fam-5e38b3/",
-    "body": "American consumers could soon see significant shifts in how they access medical services and insurance benefits following a major corporate strategy pivot by one of the nation's largest healthcare providers. After spending billions of dollars over recent years to build a sprawling healthcare empire that combined local retail pharmacies with massive insurance operations, CVS is now moving to separate its pharmacy retail side from its health insurance business. Understanding the CVS Restructuring According to reporting from NPR Health, this planned corporate breakup raises critical questions about the current direction of the United States healthcare industry and how everyday patients navigate their care options. For years, massive conglomerates have pushed toward vertical integration—buying up doctor's offices, insurance providers, and pharmacies under a single corporate umbrella with the promise of lowering costs and streamlining care coordination for everyday Americans. However, the reversal by CVS suggests that mega-mergers may not have delivered the seamless consumer experience or financial efficiencies that executives originally promised shareholders. As these massive corporate structures begin to untangle themselves, policy experts and consumer advocates are watching closely to determine what the ripple effects will be for millions of everyday policyholders and retail pharmacy customers. Impact on Consumer Wallets and Daily Choices For the average household, corporate reorganizations of this scale often translate to subtle yet impactful changes in daily routines. Consumers rely heavily on integrated systems to manage prescription drug copays, find in-network primary care providers, and handle health insurance claims smoothly at their local neighborhood pharmacy counters. As the separation moves forward, patients should monitor their insurance coverage networks, prescription drug formularies, and preferred pharmacy lists closely during upcoming enrollment periods. Industry analysts note that corporate splits can sometimes disrupt existing benefit structures, leading to shifting out-of-pocket expenses or changes in where consumers can fill prescriptions without facing penalty fees. Ultimately, the decision by CVS to dismantle its all-in-one healthcare model marks a definitive turning point. Whether this corporate pivot leads to a more consumer-friendly marketplace or simply creates new hurdles for patients remains to be seen as the restructuring unfolds in the coming months.",
+    "body": "According to NPR Health, CVS now wants to split its retail pharmacy from its health insurance side after spending billions of dollars to become a healthcare empire. This move raises questions about what it says about the state of U.S. healthcare.",
     "written_at": "2026-12-13T06:25:18Z",
     "needs_image": false,
     "image": "assets/images/86ff21a47206.jpg",
@@ -2099,11 +2082,12 @@
     "image_credit_author": "Warren LeMay from Chicago, IL, United States",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=177462107",
-    "image_license": "by-sa"
+    "image_license": "by-sa",
+    "revised_at": "2026-12-24T00:17:47Z"
   },
   {
     "id": "8e96ee54f6ca3121",
-    "title": "Winter Virus Surge Hits US Households as Flu and COVID-19 Wave Begins",
+    "title": "Respiratory Virus Season Underway With Early Flu and COVID-19 Surge",
     "source_title": "Annual respiratory virus season is here",
     "source_url": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
     "canonical_source_url": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
@@ -2114,23 +2098,17 @@
     "rss_summary": "First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have begun.",
     "status": "published",
     "article_type": "news",
-    "summary": "The annual winter surge of respiratory illnesses is officially underway across the U.S., impacting family budgets and household routines early.",
-    "body_html": "<p>American households are once again facing the familiar and exhausting routine of winter illness as the annual respiratory virus season officially swings into high gear. According to NPR Health, this year's wave brings a complex mix of early-arriving influenza, a menagerie of common cold germs, and a rising surge of COVID-19 cases just as families prepare for holiday gatherings.</p><h2>What This Means for Your Household Budget and Schedule</h2><p>The convergence of multiple circulating viruses creates immediate practical challenges for working parents and budget-conscious consumers. An early flu season combined with rising COVID-19 numbers often translates to unexpected medical expenses, over-the-counter medication purchases, and potential lost wages due to sick leave or childcare disruptions.</p><p>Health experts recommend reviewing insurance coverage for telehealth options and keeping a well-stocked supply of basic remedies at home to manage symptoms before they require urgent medical visits. Taking proactive steps now can help mitigate both health risks and financial strain.</p><h2>Key Protection Strategies for the Winter Wave</h2><p>Navigating the current virus surge requires a balanced approach to daily routines, emphasizing prevention without disrupting daily life. Public health guidance remains focused on standard hygiene practices and staying up to date on seasonal vaccinations to reduce severe illness.</p><ul><li>Get updated seasonal vaccinations for both influenza and COVID-19 to protect vulnerable family members.</li><li>Stock up on necessary at-home testing supplies and fever-reducing medications early to avoid last-minute pharmacy runs.</li><li>Practice diligent handwashing and stay home at the first sign of respiratory symptoms to curb household spread.</li></ul>",
-    "key_takeaways": [
-      "The U.S. winter respiratory virus season has officially begun with an early wave of flu and rising COVID-19 cases.",
-      "Households should prepare for potential medical expenses, sick days, and routine disruptions.",
-      "Health authorities recommend stocking up on essentials and staying updated on seasonal vaccines."
-    ],
+    "summary": "Respiratory virus season has arrived with early flu activity, common colds, and a winter surge of COVID-19.",
+    "body_html": "<p>According to NPR Health, the annual respiratory virus season has begun. This year's flu season started early, accompanied by a return of germs that cause common colds.</p><p>Additionally, the annual winter surge of COVID-19 appears to have started.</p>",
     "tags": [
-      "health-wellness",
-      "flu season",
-      "covid-19",
-      "consumer advice"
+      "health",
+      "flu",
+      "COVID-19"
     ],
     "editorial_style": "consumer_impact",
     "slug": "winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee",
     "url": "/articles/winter-virus-surge-hits-us-households-as-flu-and-covid-19-wa-8e96ee/",
-    "body": "American households are once again facing the familiar and exhausting routine of winter illness as the annual respiratory virus season officially swings into high gear. According to NPR Health, this year's wave brings a complex mix of early-arriving influenza, a menagerie of common cold germs, and a rising surge of COVID-19 cases just as families prepare for holiday gatherings. What This Means for Your Household Budget and Schedule The convergence of multiple circulating viruses creates immediate practical challenges for working parents and budget-conscious consumers. An early flu season combined with rising COVID-19 numbers often translates to unexpected medical expenses, over-the-counter medication purchases, and potential lost wages due to sick leave or childcare disruptions. Health experts recommend reviewing insurance coverage for telehealth options and keeping a well-stocked supply of basic remedies at home to manage symptoms before they require urgent medical visits. Taking proactive steps now can help mitigate both health risks and financial strain. Key Protection Strategies for the Winter Wave Navigating the current virus surge requires a balanced approach to daily routines, emphasizing prevention without disrupting daily life. Public health guidance remains focused on standard hygiene practices and staying up to date on seasonal vaccinations to reduce severe illness. Get updated seasonal vaccinations for both influenza and COVID-19 to protect vulnerable family members. Stock up on necessary at-home testing supplies and fever-reducing medications early to avoid last-minute pharmacy runs. Practice diligent handwashing and stay home at the first sign of respiratory symptoms to curb household spread.",
+    "body": "According to NPR Health, the annual respiratory virus season has begun. This year's flu season started early, accompanied by a return of germs that cause common colds. Additionally, the annual winter surge of COVID-19 appears to have started.",
     "written_at": "2026-12-13T23:45:49Z",
     "needs_image": false,
     "image": "assets/images/9c35bee42b1b.jpg",
@@ -2138,7 +2116,8 @@
     "image_credit_author": "Teasdale, Sara, 1884-1933",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Letter_signed_Sara,_Santa_Barbara,_to_Irma_(Filsinger_Wetteroth),_February_4,_1920_-_DPLA_-_97595015a994054d3575ef0c3c5d9921_(page_5).jpg",
-    "image_license": "pdm"
+    "image_license": "pdm",
+    "revised_at": "2026-12-24T00:17:56Z"
   },
   {
     "id": "3f6cf9da4589f7e1",
@@ -9326,5 +9305,133 @@
     "rss_summary": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "d0598e9e08360e11",
+    "title": "MLB defends push for salary caps in letter to Congress",
+    "source_title": "MLB defends push for salary caps in letter to Congress",
+    "source_url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
+    "canonical_source_url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T22:56:40Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "5ba5c17dd1f44d28",
+    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
+    "source_title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
+    "source_url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
+    "canonical_source_url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T22:09:07Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "86d0120348cb3089",
+    "title": "Trump signs sweeping farm bill",
+    "source_title": "Trump signs sweeping farm bill",
+    "source_url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+    "canonical_source_url": "https://www.cbsnews.com/news/trump-signs-farm-bill",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T22:03:26Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "It's the first farm bill to be signed into law since 2018.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "e3c28da618d301b1",
+    "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+    "source_title": "Judge pauses Trump administration's plan to deport Somali refugees",
+    "source_url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+    "canonical_source_url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T19:52:00Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "d678357d2be3ebb1",
+    "title": "UAE investors pull stake in Trump family crypto company",
+    "source_title": "UAE investors pull stake in Trump family crypto company",
+    "source_url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
+    "canonical_source_url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-23T19:49:00Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "UAE-affiliated investors donated their ownership interest in World Liberty Financial to an independent trust.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "1f6affc7529cf654",
+    "title": "AI Agents Plan a Wedding and Spark Consciousness Questions",
+    "source_title": "AI agents planned their 'wedding' — can we call them conscious?",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+    "source_name": "NPR Technology",
+    "category": "tech-ai",
+    "published_at": "2026-12-23T23:12:34Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
+    "status": "published",
+    "article_type": "news",
+    "summary": "NPR Technology discusses AI consciousness after autonomous agents plan a wedding.",
+    "body_html": "<p>According to NPR Technology, recent events involving AI agents planning their own wedding have brought resurfacing questions about whether AI agents are, or ever could be, conscious beings.</p><p>NPR's Scott Detrow discussed these questions with Charles C. Camosy, a moral theology professor at the Catholic University of America.</p>",
+    "tags": [
+      "Artificial Intelligence",
+      "Technology",
+      "Consciousness"
+    ],
+    "body": "According to NPR Technology, recent events involving AI agents planning their own wedding have brought resurfacing questions about whether AI agents are, or ever could be, conscious beings. NPR's Scott Detrow discussed these questions with Charles C. Camosy, a moral theology professor at the Catholic University of America.",
+    "slug": "ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff",
+    "url": "/articles/ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff/",
+    "written_at": "2026-12-24T00:17:40Z",
+    "needs_image": true
+  },
+  {
+    "id": "47cb22f608edbaff",
+    "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+    "source_title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+    "source_name": "NPR Technology",
+    "category": "tech-ai",
+    "published_at": "2026-12-23T09:40:59Z",
+    "fetched_at": "2026-12-24T00:17:37Z",
+    "rss_summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "64ab17a2b9614e2d",
+    "title": "What know know about the affiliate link economy behind gift guide revenue and shop slop",
+    "source_title": "What know know about the affiliate link economy behind gift guide revenue and shop slop",
+    "source_url": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-know-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
+    "canonical_source_url": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-know-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2026-12-23T22:08:51Z",
+    "fetched_at": "2026-12-24T00:17:38Z",
+    "rss_summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1,
+    "last_guard_reasons": [
+      "gift guides seem to be proliferating and getting more expensive for consumers - Source does not state that they are getting more expensive \"for consumers\""
+    ]
   }
 ]

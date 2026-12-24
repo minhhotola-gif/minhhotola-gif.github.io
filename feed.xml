@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:18:33 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Agents Plan a Wedding and Spark Consciousness Questions</title>
+      <link>https://brightlifewire.live/articles/ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff/</guid>
+      <description>NPR Technology discusses AI consciousness after autonomous agents plan a wedding.</description>
+      <pubDate>Wed, 23 Dec 2026 23:12:34 +0000</pubDate>
+      <dc:creator>NPR Technology</dc:creator>
+      <category>Tech &amp; AI</category>
+    </item>
     <item>
       <title>EPA Sensors Likely Missed Iowa Lead Azide Plume</title>
       <link>https://brightlifewire.live/articles/epa-sensors-likely-missed-iowa-lead-azide-plume-017a77/</link>
@@ -319,17 +328,6 @@
       <category>Tech &amp; AI</category>
       <media:content url="https://brightlifewire.live/assets/images/8e35183647a9.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/8e35183647a9.jpg" length="191792" type="image/jpeg" />
-    </item>
-    <item>
-      <title>High-Yield Savings vs T-Bills: Safety, Taxes and Access</title>
-      <link>https://brightlifewire.live/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/</guid>
-      <description>Compare high-yield savings accounts and Treasury bills regarding FDIC insurance, state tax exemptions, safety, and fund accessibility.</description>
-      <pubDate>Wed, 16 Dec 2026 05:55:39 +0000</pubDate>
-      <dc:creator>BrightLife Wire Guides</dc:creator>
-      <category>Money &amp; Economy</category>
-      <media:content url="https://brightlifewire.live/assets/images/1f34653b1a0c.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/1f34653b1a0c.jpg" length="193736" type="image/jpeg" />
     </item>
   </channel>
 </rss>

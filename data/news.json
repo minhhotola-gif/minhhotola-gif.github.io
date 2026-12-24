@@ -1,5 +1,16 @@
 [
   {
+    "slug": "ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff",
+    "title": "AI Agents Plan a Wedding and Spark Consciousness Questions",
+    "summary": "NPR Technology discusses AI consciousness after autonomous agents plan a wedding.",
+    "url": "/articles/ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-23T23:12:34Z",
+    "source_name": "NPR Technology",
+    "article_type": "news"
+  },
+  {
     "slug": "epa-sensors-likely-missed-iowa-lead-azide-plume-017a77",
     "title": "EPA Sensors Likely Missed Iowa Lead Azide Plume",
     "summary": "Former federal government scientists say EPA sensors likely missed an Iowa lead azide plume.",
@@ -537,16 +548,5 @@
     "published_at": "2026-12-12T16:00:01Z",
     "source_name": "CNBC Finance",
     "article_type": "news"
-  },
-  {
-    "slug": "best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9",
-    "title": "Passkeys vs. Password Managers: A Comprehensive Home Cybersecurity Guide",
-    "summary": "Learn how to secure your home with passkeys and password managers. Follow our guide to improve your household cybersecurity and protect your digital identity.",
-    "url": "/articles/best-password-managers-and-passkey-workflows-for-us-househol-3f6cf9/",
-    "category": "tech-ai",
-    "image": "/assets/images/69a44dea4e19.jpg",
-    "published_at": "2026-12-12T14:11:34Z",
-    "source_name": "BrightLife Wire Guides",
-    "article_type": "evergreen_seo"
   }
 ]
