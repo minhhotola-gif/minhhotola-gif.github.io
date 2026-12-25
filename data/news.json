@@ -1,5 +1,16 @@
 [
   {
+    "slug": "new-paper-details-ai-tax-avoidance-methods-489129",
+    "title": "New Paper Details AI Tax Avoidance Methods",
+    "summary": "According to NPR News, a new paper outlines nine ways artificial intelligence companies can leverage the U.S. tax system to their advantage.",
+    "url": "/articles/new-paper-details-ai-tax-avoidance-methods-489129/",
+    "category": "us-daily",
+    "image": "/assets/images/553278808e87.jpg",
+    "published_at": "2026-12-25T12:00:00Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
     "slug": "cds-vs-savings-accounts-terms-early-withdrawal-and-fdic-limi-484447",
     "title": "CDs vs. Savings Accounts: Terms, Early Withdrawal and FDIC Limits",
     "summary": "Compare CDs and savings accounts using rules on terms, early withdrawal penalties, and fdic coverage limits to manage your money safely.",
@@ -232,8 +243,8 @@
   },
   {
     "slug": "justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4",
-    "title": "Justice Department Vows Legal Fight Over New Bill to Release More Epstein Files",
-    "summary": "The DOJ plans to challenge legislation aimed at forcing the disclosure of additional Jeffrey Epstein documents, according to recent reports.",
+    "title": "Justice Department Plans Legal Challenge to Epstein Files Bill",
+    "summary": "Attorney General Todd Blanche announced that the Justice Department will challenge new legislation forcing the release of Epstein files in court.",
     "url": "/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/",
     "category": "us-daily",
     "image": "/assets/images/0bb169d9fb3a.jpg",
@@ -265,8 +276,8 @@
   },
   {
     "slug": "why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627",
-    "title": "Why Emerging Cybersecurity Startups Are Winning the War Against AI Hackers",
-    "summary": "Discover how boutique cybersecurity firms are leveraging innovative software solutions to protect consumer data and business networks from advanced AI-driven threats.",
+    "title": "Smaller Cybersecurity Firms May Gain Edge Against AI Attacks",
+    "summary": "Up-and-coming cybersecurity companies could gain an advantage in countering AI-driven cyberattacks.",
     "url": "/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/",
     "category": "money-economy",
     "image": "/assets/images/25507309bed7.jpg",
@@ -287,8 +298,8 @@
   },
   {
     "slug": "american-life-expectancy-rebounds-completely-to-reach-histor-4949bf",
-    "title": "American Life Expectancy Rebounds Completely to Reach Historic High",
-    "summary": "Federal data reveals U.S. life expectancy has fully recovered from pandemic-era declines, setting a new all-time record average.",
+    "title": "US Life Expectancy Reaches New All-Time High",
+    "summary": "According to NPR Health, the life expectancy of the average American has rebounded and reached an all-time high after falling during the COVID pandemic.",
     "url": "/articles/american-life-expectancy-rebounds-completely-to-reach-histor-4949bf/",
     "category": "health-wellness",
     "image": "/assets/images/e45f63602b3f.jpg",
@@ -364,8 +375,8 @@
   },
   {
     "slug": "state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db",
-    "title": "State Department Cable Flags Massive Nvidia Chip Diversion Ahead of Senate Hearing",
-    "summary": "A newly revealed diplomatic cable warns of systemic high-end semiconductor diversion to China, complicating ongoing US trade and export policy debates.",
+    "title": "State Dept. Cable Warns of Nvidia Chip Diversion",
+    "summary": "A State Dept. cable warns that at least $1.2 billion of Nvidia chips and hardware were diverted to China.",
     "url": "/articles/state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db/",
     "category": "us-daily",
     "image": "/assets/images/9dbb9a760d24.jpg",
@@ -419,13 +430,13 @@
   },
   {
     "slug": "local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940",
-    "title": "Local AI PCs vs. Cloud Subscriptions: Evaluating Hardware Upgrades That Pay Off",
-    "summary": "Compare local AI PCs and cloud AI subscriptions to see which option saves US consumers money over time. Read our expert buying guide to decide.",
+    "title": "What Is a Copilot+ PC, and Do You Need an NPU Laptop?",
+    "summary": "Understand Copilot+ PC requirements, NPU hardware standards, and exclusive Windows 11 AI features to decide if you need an AI laptop.",
     "url": "/articles/local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940/",
     "category": "tech-ai",
     "image": "/assets/images/c5ab24cc97e6.jpg",
     "published_at": "2026-12-15T11:25:43Z",
-    "source_name": "BrightLife Wire Consumer Desk",
+    "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
   },
   {
@@ -536,17 +547,6 @@
     "image": "/assets/images/c35fa6fc5d34.jpg",
     "published_at": "2026-12-13T12:15:49Z",
     "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f",
-    "title": "US Risks AI Lead Over Nvidia, Says Former Official",
-    "summary": "Former Commerce Secretary Gina Raimondo spoke with NPR Business about the Nvidia scandal and AI chip smuggling.",
-    "url": "/articles/former-commerce-official-warns-nvidia-chip-smuggling-endange-523c8f/",
-    "category": "money-economy",
-    "image": "/assets/images/f3a89878466f.jpg",
-    "published_at": "2026-12-13T12:15:47Z",
-    "source_name": "NPR Business",
     "article_type": "news"
   }
 ]

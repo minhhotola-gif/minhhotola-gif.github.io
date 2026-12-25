@@ -5,8 +5,19 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:57:23 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>New Paper Details AI Tax Avoidance Methods</title>
+      <link>https://brightlifewire.live/articles/new-paper-details-ai-tax-avoidance-methods-489129/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/new-paper-details-ai-tax-avoidance-methods-489129/</guid>
+      <description>According to NPR News, a new paper outlines nine ways artificial intelligence companies can leverage the U.S. tax system to their advantage.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>NPR News</dc:creator>
+      <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/553278808e87.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/553278808e87.jpg" length="180071" type="image/jpeg" />
+    </item>
     <item>
       <title>CDs vs. Savings Accounts: Terms, Early Withdrawal and FDIC Limits</title>
       <link>https://brightlifewire.live/articles/cds-vs-savings-accounts-terms-early-withdrawal-and-fdic-limi-484447/</link>
@@ -229,10 +240,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/9e187324500a.jpg" length="97857" type="image/jpeg" />
     </item>
     <item>
-      <title>Justice Department Vows Legal Fight Over New Bill to Release More Epstein Files</title>
+      <title>Justice Department Plans Legal Challenge to Epstein Files Bill</title>
       <link>https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</guid>
-      <description>The DOJ plans to challenge legislation aimed at forcing the disclosure of additional Jeffrey Epstein documents, according to recent reports.</description>
+      <description>Attorney General Todd Blanche announced that the Justice Department will challenge new legislation forcing the release of Epstein files in court.</description>
       <pubDate>Thu, 17 Dec 2026 18:51:16 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
@@ -262,10 +273,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/cc62cc1447e8.jpg" length="154346" type="image/jpeg" />
     </item>
     <item>
-      <title>Why Emerging Cybersecurity Startups Are Winning the War Against AI Hackers</title>
+      <title>Smaller Cybersecurity Firms May Gain Edge Against AI Attacks</title>
       <link>https://brightlifewire.live/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/</guid>
-      <description>Discover how boutique cybersecurity firms are leveraging innovative software solutions to protect consumer data and business networks from advanced AI-driven threats.</description>
+      <description>Up-and-coming cybersecurity companies could gain an advantage in countering AI-driven cyberattacks.</description>
       <pubDate>Thu, 17 Dec 2026 12:00:01 +0000</pubDate>
       <dc:creator>CNBC Finance</dc:creator>
       <category>Money &amp; Economy</category>
@@ -284,10 +295,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/2c6ee1ee0f78.jpg" length="173978" type="image/jpeg" />
     </item>
     <item>
-      <title>American Life Expectancy Rebounds Completely to Reach Historic High</title>
+      <title>US Life Expectancy Reaches New All-Time High</title>
       <link>https://brightlifewire.live/articles/american-life-expectancy-rebounds-completely-to-reach-histor-4949bf/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/american-life-expectancy-rebounds-completely-to-reach-histor-4949bf/</guid>
-      <description>Federal data reveals U.S. life expectancy has fully recovered from pandemic-era declines, setting a new all-time record average.</description>
+      <description>According to NPR Health, the life expectancy of the average American has rebounded and reached an all-time high after falling during the COVID pandemic.</description>
       <pubDate>Thu, 17 Dec 2026 09:24:27 +0000</pubDate>
       <dc:creator>NPR Health</dc:creator>
       <category>Health &amp; Wellness</category>
@@ -315,17 +326,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/674582322e82.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/674582322e82.jpg" length="198722" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Small Businesses Use Prediction Markets to Hedge Risk</title>
-      <link>https://brightlifewire.live/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/</guid>
-      <description>Small businesses are turning to prediction markets to manage operating risks, though low liquidity and other factors present challenges.</description>
-      <pubDate>Thu, 17 Dec 2026 05:07:40 +0000</pubDate>
-      <dc:creator>CNBC Finance</dc:creator>
-      <category>Money &amp; Economy</category>
-      <media:content url="https://brightlifewire.live/assets/images/58f08f0cb1bf.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/58f08f0cb1bf.jpg" length="201558" type="image/jpeg" />
     </item>
   </channel>
 </rss>
