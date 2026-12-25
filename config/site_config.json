@@ -146,6 +146,30 @@
         ]
       },
       {
+        "id": "tech-ai-3",
+        "category": "tech-ai",
+        "title": "What Is a Copilot+ PC, and Do You Need a Laptop With an NPU?",
+        "target_keywords": [
+          "what is a copilot+ pc",
+          "do i need an npu laptop",
+          "copilot+ pc requirements"
+        ],
+        "sources": [
+          {
+            "name": "Microsoft Support: Copilot+ PC Hardware Requirements",
+            "url": "https://support.microsoft.com/en-us/topic/copilot-pc-hardware-requirements-35782169-6eab-4d63-a5c5-c498c3037364"
+          },
+          {
+            "name": "Microsoft: Copilot+ PCs vs. Windows PCs",
+            "url": "https://www.microsoft.com/en-us/windows/learning-center/copilot-plus-pcs-windows-pcs-differences"
+          },
+          {
+            "name": "Microsoft: AI PC and Laptop Buying Guide",
+            "url": "https://www.microsoft.com/en-us/store/b/ai-pc-laptop-guide"
+          }
+        ]
+      },
+      {
         "id": "tech-ai-1",
         "category": "tech-ai",
         "title": "Passkeys vs. Password Managers: How to Set Up Both at Home",

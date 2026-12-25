@@ -98,7 +98,7 @@ def _build_article_prompt(item: dict[str, Any]) -> str:
         "Requirements:\n"
         "- The headline and summary above are ALL the facts you have. Do not add names, numbers, quotes, dates, "
         "causes, reactions or background that are not in them.\n"
-        "- 60-120 words in 2 short paragraphs, using only <p> tags. Shorter is fine; never pad.\n"
+        "- 60-120 words in 2 short paragraphs, using only <p> tags. Shorter is fine, even one paragraph; never pad, never say that details are missing, and never add what the news may mean or lead to.\n"
         "- Name the source outlet in the first paragraph (e.g. 'according to NPR News').\n"
         "- Plain, neutral wording. Never write 'the summary notes' or 'the story says'; state the fact itself. Do not claim any reporting, testing or interviews of our own.\n"
         "- New headline in your own words, 40-100 characters. Copy names of people, companies, laws and programs "

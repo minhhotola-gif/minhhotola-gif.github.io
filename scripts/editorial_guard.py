@@ -45,6 +45,10 @@ _NUMBER_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
 
 _NAME_RE = re.compile(r"\b[A-Z][\w-]*(?: [A-Z][\w-]*)+")
 _NOT_NAME_STARTS = {"a", "an", "the", "and", "but", "in", "on", "at", "for", "how", "why", "what", "when", "who", "as", "is"}
+_CALENDAR_WORDS = {
+    "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january", "february", "march",
+    "april", "may", "june", "july", "august", "september", "october", "november", "december",
+}
 
 NEAR_DUPLICATE_THRESHOLD = 0.82
 
@@ -75,6 +79,9 @@ def broken_names(draft_text: str, source_text: str) -> list[str]:
         words = match.split()
         while words and words[0].lower() in _NOT_NAME_STARTS:
             words = words[1:]
+        # "the Senate Thursday" is a name followed by a day, not one name.
+        while words and words[-1].lower() in _CALENDAR_WORDS:
+            words = words[:-1]
         name = " ".join(words)
         if 2 <= len(words) <= 4 and {w.lower() for w in words} <= draft_words and name.lower() not in draft:
             broken.append(name)

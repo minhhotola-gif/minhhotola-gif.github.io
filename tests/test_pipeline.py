@@ -94,6 +94,10 @@ class NameTest(unittest.TestCase):
     def test_flags_split_program_name(self) -> None:
         self.assertEqual(editorial_guard.broken_names("SpaceX Shares Added to Trump Children's Accounts", self.SOURCE), ["Trump Accounts"])
 
+    def test_ignores_day_after_a_name(self) -> None:
+        source = "Lutnick prepares to testify before the Senate Thursday."
+        self.assertEqual(editorial_guard.broken_names("On Thursday he testifies before the Senate.", source), [])
+
     def test_accepts_exact_and_shortened_names(self) -> None:
         self.assertEqual(editorial_guard.broken_names("Trump Accounts for children get shares, Musk said", self.SOURCE), [])
 

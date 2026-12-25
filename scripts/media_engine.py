@@ -621,7 +621,8 @@ def select_best_with_vision(article: dict[str, Any], candidates: list[MediaCandi
             if isinstance(i, int) and 0 <= i < len(candidates)
         ]
     except Exception:
-        return 0
+        # No unchecked picture: the article keeps needs_image and the next run tries again.
+        return -1
 
     if not approved:
         return -1

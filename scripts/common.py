@@ -78,8 +78,8 @@ def record_step_status(step: str, *, published: int, gemini_stats: dict[str, Any
 
 
 def is_indexable(article: dict[str, Any]) -> bool:
-    """Only in-depth guides go to search engines; short news briefs stay on-site only."""
-    return article.get("article_type") == "evergreen_seo"
+    """Only guides that list their sources go to search engines; news briefs and unsourced guides stay on-site only."""
+    return article.get("article_type") == "evergreen_seo" and bool(article.get("sources"))
 
 
 def normalize_url(url: str) -> str:
