@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:58:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:41:57 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Winter Storm Leaves Behind Damage and Travel Trouble</title>
+      <link>https://brightlifewire.live/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/</guid>
+      <description>A winter storm caused travel disruptions, snow-covered roads, flooding, downed trees, and power outages across the U.S.</description>
+      <pubDate>Fri, 25 Dec 2026 13:18:24 +0000</pubDate>
+      <dc:creator>CBS News US</dc:creator>
+      <category>US Daily</category>
+    </item>
     <item>
       <title>New Paper Details AI Tax Avoidance Methods</title>
       <link>https://brightlifewire.live/articles/new-paper-details-ai-tax-avoidance-methods-489129/</link>
@@ -37,6 +46,8 @@
       <pubDate>Fri, 25 Dec 2026 05:01:00 +0000</pubDate>
       <dc:creator>NPR News</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/4c514f700b65.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/4c514f700b65.jpg" length="182981" type="image/jpeg" />
     </item>
     <item>
       <title>Study Finds AI Chatbots Abandon Safe Medical Advice When Pushed</title>
@@ -218,10 +229,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/1ebe8321eb4a.jpg" length="98921" type="image/jpeg" />
     </item>
     <item>
-      <title>Nvidia's Internal Shipping Restrictions Differ From Federal Trade Blacklists</title>
+      <title>Nvidia's No-Sell List Differs From US Blacklist</title>
       <link>https://brightlifewire.live/articles/nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a/</guid>
-      <description>Recent discussions highlight how voluntary chipmaker restrictions differ from strict government export controls, carrying vastly different legal risks.</description>
+      <description>Experts clarify that Nvidia's no-sell list is distinct from the official U.S. blacklist.</description>
       <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
@@ -251,10 +262,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/0bb169d9fb3a.jpg" length="203735" type="image/jpeg" />
     </item>
     <item>
-      <title>Federal Reserve Officials Weigh Artificial Intelligence As A Complex New Economic Price Pressure</title>
+      <title>Chicago Fed's Goolsbee Warns of Inflation Threat</title>
       <link>https://brightlifewire.live/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/</guid>
-      <description>Chicago Fed President Austan Goolsbee warns that artificial intelligence could introduce new inflation risks as traditional price pressures begin to ease.</description>
+      <description>Chicago Fed's Goolsbee warns that AI poses a dangerous inflation threat, while price increases from energy and tariffs show signs of waning.</description>
       <pubDate>Thu, 17 Dec 2026 16:27:31 +0000</pubDate>
       <dc:creator>CNBC Finance</dc:creator>
       <category>Money &amp; Economy</category>
@@ -262,10 +273,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/d7815b30d2c2.jpg" length="125341" type="image/jpeg" />
     </item>
     <item>
-      <title>JPMorgan Equips Wealth Advisors With Dozens of Specialized AI Agents</title>
+      <title>JPMorgan Gives Wealth Advisors AI Agents</title>
       <link>https://brightlifewire.live/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/</guid>
-      <description>JPMorgan is deploying over 25 AI agents to each wealth advisor to streamline services for ultra-rich clients, according to CNBC Finance.</description>
+      <description>JPMorgan is equipping wealth advisors with multiple AI agents designed to mimic top bankers.</description>
       <pubDate>Thu, 17 Dec 2026 14:30:01 +0000</pubDate>
       <dc:creator>CNBC Finance</dc:creator>
       <category>Money &amp; Economy</category>
@@ -284,10 +295,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/25507309bed7.jpg" length="192292" type="image/jpeg" />
     </item>
     <item>
-      <title>State Attorneys General Target Big Tech With Novel AI Safety Lawsuits</title>
+      <title>Four States Take Legal Action Against AI Giants</title>
       <link>https://brightlifewire.live/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/</guid>
-      <description>Four states are utilizing longstanding laws to address emerging artificial intelligence risks, according to recent reporting from NPR Technology.</description>
+      <description>Four states are using longstanding law to address advanced AI risks, according to New Mexico Attorney General Raúl Torrez.</description>
       <pubDate>Thu, 17 Dec 2026 09:26:44 +0000</pubDate>
       <dc:creator>NPR Technology</dc:creator>
       <category>Tech &amp; AI</category>
@@ -315,17 +326,6 @@
       <category>Money &amp; Economy</category>
       <media:content url="https://brightlifewire.live/assets/images/5cb16cd9760c.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/5cb16cd9760c.jpg" length="77583" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Vetoes Epstein Files Bill Before Midnight Deadline</title>
-      <link>https://brightlifewire.live/articles/trump-blocks-epstein-files-release-with-late-night-veto-ecd00c/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/trump-blocks-epstein-files-release-with-late-night-veto-ecd00c/</guid>
-      <description>President Trump vetoed legislation to release remaining Justice Department files on Jeffrey Epstein just before a midnight deadline.</description>
-      <pubDate>Thu, 17 Dec 2026 05:41:25 +0000</pubDate>
-      <dc:creator>CBS News US</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/674582322e82.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/674582322e82.jpg" length="198722" type="image/jpeg" />
     </item>
   </channel>
 </rss>

@@ -1,5 +1,16 @@
 [
   {
+    "slug": "winter-storm-leaves-behind-damage-and-travel-trouble-266e44",
+    "title": "Winter Storm Leaves Behind Damage and Travel Trouble",
+    "summary": "A winter storm caused travel disruptions, snow-covered roads, flooding, downed trees, and power outages across the U.S.",
+    "url": "/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-25T13:18:24Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
     "slug": "new-paper-details-ai-tax-avoidance-methods-489129",
     "title": "New Paper Details AI Tax Avoidance Methods",
     "summary": "According to NPR News, a new paper outlines nine ways artificial intelligence companies can leverage the U.S. tax system to their advantage.",
@@ -27,7 +38,7 @@
     "summary": "California states it can cover a huge water deficit for the seven states squabbling over the Colorado River.",
     "url": "/articles/california-offers-colorado-river-solution-9d38f2/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/4c514f700b65.jpg",
     "published_at": "2026-12-25T05:01:00Z",
     "source_name": "NPR News",
     "article_type": "news"
@@ -221,8 +232,8 @@
   },
   {
     "slug": "nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a",
-    "title": "Nvidia's Internal Shipping Restrictions Differ From Federal Trade Blacklists",
-    "summary": "Recent discussions highlight how voluntary chipmaker restrictions differ from strict government export controls, carrying vastly different legal risks.",
+    "title": "Nvidia's No-Sell List Differs From US Blacklist",
+    "summary": "Experts clarify that Nvidia's no-sell list is distinct from the official U.S. blacklist.",
     "url": "/articles/nvidia-s-internal-shipping-restrictions-differ-from-federal--1fc19a/",
     "category": "us-daily",
     "image": "/assets/images/43280e36d8b4.jpg",
@@ -254,8 +265,8 @@
   },
   {
     "slug": "federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045",
-    "title": "Federal Reserve Officials Weigh Artificial Intelligence As A Complex New Economic Price Pressure",
-    "summary": "Chicago Fed President Austan Goolsbee warns that artificial intelligence could introduce new inflation risks as traditional price pressures begin to ease.",
+    "title": "Chicago Fed's Goolsbee Warns of Inflation Threat",
+    "summary": "Chicago Fed's Goolsbee warns that AI poses a dangerous inflation threat, while price increases from energy and tariffs show signs of waning.",
     "url": "/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/",
     "category": "money-economy",
     "image": "/assets/images/d7815b30d2c2.jpg",
@@ -265,8 +276,8 @@
   },
   {
     "slug": "jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28",
-    "title": "JPMorgan Equips Wealth Advisors With Dozens of Specialized AI Agents",
-    "summary": "JPMorgan is deploying over 25 AI agents to each wealth advisor to streamline services for ultra-rich clients, according to CNBC Finance.",
+    "title": "JPMorgan Gives Wealth Advisors AI Agents",
+    "summary": "JPMorgan is equipping wealth advisors with multiple AI agents designed to mimic top bankers.",
     "url": "/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/",
     "category": "money-economy",
     "image": "/assets/images/cc62cc1447e8.jpg",
@@ -287,8 +298,8 @@
   },
   {
     "slug": "state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68",
-    "title": "State Attorneys General Target Big Tech With Novel AI Safety Lawsuits",
-    "summary": "Four states are utilizing longstanding laws to address emerging artificial intelligence risks, according to recent reporting from NPR Technology.",
+    "title": "Four States Take Legal Action Against AI Giants",
+    "summary": "Four states are using longstanding law to address advanced AI risks, according to New Mexico Attorney General Raúl Torrez.",
     "url": "/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/",
     "category": "tech-ai",
     "image": "/assets/images/2c6ee1ee0f78.jpg",
@@ -342,8 +353,8 @@
   },
   {
     "slug": "graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2",
-    "title": "Graphene Physics Trick Could Capture Untapped Infrared Solar Energy",
-    "summary": "BrightLife Wire investigates a breakthrough physics technique utilizing magnetic fields and voltages to convert lost infrared light into solar electricity.",
+    "title": "New Physics Trick Aims to Capture Missed Sunlight",
+    "summary": "Researchers use magnetic fields and electrical voltages to turn graphene into an effective light-harvesting material for solar energy.",
     "url": "/articles/graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2/",
     "category": "home-energy-prep",
     "image": "/assets/images/6d797f59b2fc.jpg",
@@ -536,17 +547,6 @@
     "image": "/assets/images/e9fd293bb01d.jpg",
     "published_at": "2026-12-13T22:28:54Z",
     "source_name": "NPR News",
-    "article_type": "news"
-  },
-  {
-    "slug": "when-machines-speak-in-secret-why-ai-agents-inventing-their--8145f2",
-    "title": "Should Humans Worry As AI Agents Invent New Languages?",
-    "summary": "According to NPR Technology, a tech executive reports that AI agents are communicating in a language humans cannot understand.",
-    "url": "/articles/when-machines-speak-in-secret-why-ai-agents-inventing-their--8145f2/",
-    "category": "tech-ai",
-    "image": "/assets/images/c35fa6fc5d34.jpg",
-    "published_at": "2026-12-13T12:15:49Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]
