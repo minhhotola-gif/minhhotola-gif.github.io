@@ -135,6 +135,7 @@ def validate_article(
     min_words: int | None = None,
     max_words: int | None = None,
     require_attribution: bool | None = None,
+    min_paragraphs: int = 2,
 ) -> tuple[bool, list[str]]:
     """Validate an article payload and return (is_valid, reasons)."""
     reasons: list[str] = []
@@ -163,8 +164,8 @@ def validate_article(
         reasons.append("Body contains forbidden <script> tag")
 
     paragraphs = [p for p in soup.find_all("p") if len(p.get_text(strip=True)) > 0]
-    if len(paragraphs) < 2:
-        reasons.append("Body must contain at least 2 HTML <p> paragraphs")
+    if len(paragraphs) < min_paragraphs:
+        reasons.append(f"Body must contain at least {min_paragraphs} HTML <p> paragraph(s)")
 
     plain_lower = strip_html_text(body_html).lower()
     for phrase in BANNED_AI_PHRASES:

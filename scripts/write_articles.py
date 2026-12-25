@@ -144,7 +144,9 @@ def _publish_brief(item: dict[str, Any], articles: list[dict[str, Any]]) -> bool
             "tags": [strip_html_text(str(t)) for t in (result.get("tags") or []) if str(t).strip()][:6],
         }
         draft_text = f"{candidate['title']}. {candidate['summary']} {strip_html_text(candidate['body_html'])}"
-        _, reasons = validate_article(candidate, existing_articles=articles, min_words=30, max_words=MAX_BRIEF_WORDS)
+        _, reasons = validate_article(
+            candidate, existing_articles=articles, min_words=30, max_words=MAX_BRIEF_WORDS, min_paragraphs=1
+        )
         invented = unsupported_figures(draft_text, source_text)
         if invented:
             reasons.append(f"Numbers not in the source: {', '.join(invented)}")
