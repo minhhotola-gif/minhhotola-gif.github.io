@@ -1,5 +1,16 @@
 [
   {
+    "slug": "faith-leaders-warn-against-ai-personhood-f5fa2a",
+    "title": "Faith Leaders Warn Against AI Personhood",
+    "summary": "Religious and political leaders warn in an open letter that giving artificial intelligence legal rights would harm society.",
+    "url": "/articles/faith-leaders-warn-against-ai-personhood-f5fa2a/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-25T22:23:20Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
     "slug": "winter-storm-leaves-behind-damage-and-travel-trouble-266e44",
     "title": "Winter Storm Leaves Behind Damage and Travel Trouble",
     "summary": "A winter storm caused travel disruptions, snow-covered roads, flooding, downed trees, and power outages across the U.S.",
@@ -166,8 +177,8 @@
   },
   {
     "slug": "keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115",
-    "title": "Keeping Calm Through the Chaos: Expert Strategies for Holiday Stress Relief",
-    "summary": "Discover practical advice from mental health professionals on how to navigate holiday stress, set healthy boundaries, and protect your well-being.",
+    "title": "Managing Holiday Stress With Expert Advice",
+    "summary": "Two psychologists share advice on how to manage stress and weather the holiday season.",
     "url": "/articles/keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115/",
     "category": "health-wellness",
     "image": "/assets/images/ac94b5efb3aa.jpg",
@@ -210,8 +221,8 @@
   },
   {
     "slug": "military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f",
-    "title": "Military Healthcare Denies Breakthrough Sound-Wave Liver Tumor Treatment",
-    "summary": "TRICARE has denied coverage for histotripsy, a novel FDA-approved non-invasive procedure that uses sound waves to destroy liver tumors.",
+    "title": "Military Healthcare Program Denies New Liver Tumor Treatment",
+    "summary": "According to NPR Health, a military healthcare program denied a patient histotripsy, a newly FDA-approved liver tumor treatment.",
     "url": "/articles/military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f/",
     "category": "health-wellness",
     "image": "/assets/images/fe16a1a12b70.jpg",
@@ -536,17 +547,6 @@
     "image": "/assets/images/dbce6d70af88.jpg",
     "published_at": "2026-12-14T09:22:35Z",
     "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4",
-    "title": "Escaped Tiger Captured After Days in Indian Forest",
-    "summary": "An escaped tiger that killed two people has been captured after eight days in an Indian forest, according to NPR News.",
-    "url": "/articles/escaped-tiger-captured-after-eight-day-hunt-in-india-leaves--100ec4/",
-    "category": "us-daily",
-    "image": "/assets/images/e9fd293bb01d.jpg",
-    "published_at": "2026-12-13T22:28:54Z",
-    "source_name": "NPR News",
     "article_type": "news"
   }
 ]

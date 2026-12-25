@@ -5946,7 +5946,7 @@
   },
   {
     "id": "c0496f3738e51654",
-    "title": "Military Healthcare Denies Breakthrough Sound-Wave Liver Tumor Treatment",
+    "title": "Military Healthcare Program Denies New Liver Tumor Treatment",
     "source_title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
     "source_url": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
     "canonical_source_url": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
@@ -5957,22 +5957,17 @@
     "rss_summary": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and what happened next.",
     "status": "published",
     "article_type": "news",
-    "summary": "TRICARE has denied coverage for histotripsy, a novel FDA-approved non-invasive procedure that uses sound waves to destroy liver tumors.",
-    "body_html": "<p>A groundbreaking medical technology designed to treat liver tumors without invasive surgery is running into significant coverage roadblocks for military families, according to NPR Health. The innovative procedure, known as histotripsy, utilizes high-frequency sound waves to precisely target and liquify cancerous liver tissue without making a single incision. Despite receiving clearance from federal regulators, healthcare programs are drawing strict lines regarding patient access.</p><p>The issue came to light when a military healthcare beneficiary sought the advanced treatment after a liver tumor diagnosis, only to face a formal denial. According to NPR Health, insurance and healthcare administrators often classify emerging technologies as experimental or unproven until long-term clinical data meets specific institutional thresholds, leaving patients and their families scrambling for alternatives or paying out of pocket for care.</p><h2>Understanding the Coverage Barrier</h2><p>For patients navigating complex diagnoses, insurance denials can derail carefully laid treatment plans. Histotripsy represents a major shift in oncology by replacing traditional surgical resection or thermal ablation with focused acoustic energy. However, administrative policy timelines frequently lag behind rapid technological advancements in medical science.</p><p>Healthcare advocates recommend proactive steps for patients facing similar coverage hurdles:</p><ul><li>Request a detailed written explanation for the denial from your insurance provider to identify specific policy clauses.</li><li>Work closely with your oncology care team to gather additional peer-reviewed clinical evidence supporting the procedure.</li><li>Explore institutional appeal processes and external review options available through your healthcare program.</li></ul>",
-    "key_takeaways": [
-      "Histotripsy is a newly FDA-approved, non-invasive treatment that uses sound waves to destroy liver tumors.",
-      "Military healthcare programs have denied coverage for the procedure, classifying it under restrictive policy guidelines.",
-      "Patients facing similar denials can pursue formal appeals and gather clinical documentation with their oncology teams."
-    ],
+    "summary": "According to NPR Health, a military healthcare program denied a patient histotripsy, a newly FDA-approved liver tumor treatment.",
+    "body_html": "<p>According to NPR Health, the FDA has approved a non-invasive procedure called histotripsy that uses high-frequency sound waves to liquify liver tumors. A patient who wanted to receive this new treatment was denied by a military healthcare program.</p><p>The denial raised questions about why the program refused the procedure, leading to an examination of the reasons behind the decision and what happened to the patient next.</p>",
     "tags": [
-      "health-wellness",
-      "healthcare",
-      "cancer-treatment"
+      "Healthcare",
+      "Military",
+      "FDA"
     ],
     "editorial_style": "practical_checklist",
     "slug": "military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f",
     "url": "/articles/military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f/",
-    "body": "A groundbreaking medical technology designed to treat liver tumors without invasive surgery is running into significant coverage roadblocks for military families, according to NPR Health. The innovative procedure, known as histotripsy, utilizes high-frequency sound waves to precisely target and liquify cancerous liver tissue without making a single incision. Despite receiving clearance from federal regulators, healthcare programs are drawing strict lines regarding patient access. The issue came to light when a military healthcare beneficiary sought the advanced treatment after a liver tumor diagnosis, only to face a formal denial. According to NPR Health, insurance and healthcare administrators often classify emerging technologies as experimental or unproven until long-term clinical data meets specific institutional thresholds, leaving patients and their families scrambling for alternatives or paying out of pocket for care. Understanding the Coverage Barrier For patients navigating complex diagnoses, insurance denials can derail carefully laid treatment plans. Histotripsy represents a major shift in oncology by replacing traditional surgical resection or thermal ablation with focused acoustic energy. However, administrative policy timelines frequently lag behind rapid technological advancements in medical science. Healthcare advocates recommend proactive steps for patients facing similar coverage hurdles: Request a detailed written explanation for the denial from your insurance provider to identify specific policy clauses. Work closely with your oncology care team to gather additional peer-reviewed clinical evidence supporting the procedure. Explore institutional appeal processes and external review options available through your healthcare program.",
+    "body": "According to NPR Health, the FDA has approved a non-invasive procedure called histotripsy that uses high-frequency sound waves to liquify liver tumors. A patient who wanted to receive this new treatment was denied by a military healthcare program. The denial raised questions about why the program refused the procedure, leading to an examination of the reasons behind the decision and what happened to the patient next.",
     "written_at": "2026-12-18T05:15:49Z",
     "needs_image": false,
     "image": "assets/images/fe16a1a12b70.jpg",
@@ -5982,9 +5977,7 @@
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Ghanaian_Medical_Doctors_%E2%80%93_Ward_rounds_at_Komfo_Anokye_Teaching_Hospital,_Kumasi,_Ghana.jpg",
     "image_license": "by",
     "rewrite_attempts": 1,
-    "last_guard_reasons": [
-      "Following the denial, the patient faced a situation where the procedure was not covered."
-    ]
+    "revised_at": "2026-12-25T23:57:45Z"
   },
   {
     "id": "227793be37ab17a5",
@@ -6243,11 +6236,15 @@
     "image_credit_author": "Rex Pe",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:English_classes_for_ethnic_Zhuang_students_in_Longzhou_County_Ethnic_School,_Guangxi_2006_d.jpg",
-    "image_license": "by"
+    "image_license": "by",
+    "rewrite_attempts": 1,
+    "last_guard_reasons": [
+      "Body word count (23) below minimum (30)"
+    ]
   },
   {
     "id": "57011547cbf8acf0",
-    "title": "Keeping Calm Through the Chaos: Expert Strategies for Holiday Stress Relief",
+    "title": "Managing Holiday Stress With Expert Advice",
     "source_title": "How to manage stress over the holidays?",
     "source_url": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
     "canonical_source_url": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
@@ -6258,23 +6255,17 @@
     "rss_summary": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.",
     "status": "published",
     "article_type": "news",
-    "summary": "Discover practical advice from mental health professionals on how to navigate holiday stress, set healthy boundaries, and protect your well-being.",
-    "body_html": "<p>The winter holidays are frequently marketed as a time of pure joy, connection, and celebration. However, for many individuals, the season also brings a heavy load of anxiety, financial strain, and interpersonal tension. According to recent reporting from NPR Health, managing these complex emotional demands requires intentional effort and a proactive approach to mental well-being.</p><p>Two practicing psychologists recently shared insights on weathering the seasonal rush without burning out. The experts emphasize that societal expectations often pressure people to overextend themselves, whether through attending every social gathering, purchasing elaborate gifts, or hosting large family dinners. Recognizing these pressures is the first step toward reclaiming a sense of peace during the final weeks of the year.</p><h2>Setting Realistic Expectations</h2><p>One of the primary drivers of holiday anxiety is perfectionism. Trying to recreate a flawless cinematic experience often leads to disappointment and exhaustion. Psychologists advise scaling back commitments and focusing on the activities that genuinely bring personal fulfillment rather than trying to please everyone else.</p><h2>Practical Steps for a Peaceful Season</h2><p>To help readers protect their mental health, experts recommend adopting a structured routine of self-care and boundary-setting. Here is a practical checklist you can use to manage your stress:</p><ul><li>Establish clear financial limits for gifts and travel to avoid January debt.</li><li>Practice saying no to non-essential social obligations that drain your energy.</li><li>Prioritize consistent sleep schedules, even when evening events run late.</li><li>Take short, daily walks outside to clear your mind and get fresh air.</li><li>Communicate openly with family members about your comfort levels and needs.</li></ul><p>By implementing these straightforward adjustments, individuals can shift their focus away from holiday obligations and toward genuine rest and restoration. Protecting your mental health ensures that the season remains meaningful and manageable.</p>",
-    "key_takeaways": [
-      "Acknowledge that holiday stress is common and often driven by unrealistic perfectionism.",
-      "Set strict financial and social boundaries to prevent burnout and exhaustion.",
-      "Prioritize basic self-care routines like consistent sleep and daily fresh air."
-    ],
+    "summary": "Two psychologists share advice on how to manage stress and weather the holiday season.",
+    "body_html": "<p>According to NPR Health, the holiday season can bring both joy and stress for many people.</p><p>To help navigate this period, two psychologists offer advice for how to weather this time of the year.</p>",
     "tags": [
-      "mental health",
-      "holiday stress",
-      "wellness tips",
-      "psychology"
+      "Health",
+      "Holidays",
+      "Stress"
     ],
     "editorial_style": "practical_checklist",
     "slug": "keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115",
     "url": "/articles/keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115/",
-    "body": "The winter holidays are frequently marketed as a time of pure joy, connection, and celebration. However, for many individuals, the season also brings a heavy load of anxiety, financial strain, and interpersonal tension. According to recent reporting from NPR Health, managing these complex emotional demands requires intentional effort and a proactive approach to mental well-being. Two practicing psychologists recently shared insights on weathering the seasonal rush without burning out. The experts emphasize that societal expectations often pressure people to overextend themselves, whether through attending every social gathering, purchasing elaborate gifts, or hosting large family dinners. Recognizing these pressures is the first step toward reclaiming a sense of peace during the final weeks of the year. Setting Realistic Expectations One of the primary drivers of holiday anxiety is perfectionism. Trying to recreate a flawless cinematic experience often leads to disappointment and exhaustion. Psychologists advise scaling back commitments and focusing on the activities that genuinely bring personal fulfillment rather than trying to please everyone else. Practical Steps for a Peaceful Season To help readers protect their mental health, experts recommend adopting a structured routine of self-care and boundary-setting. Here is a practical checklist you can use to manage your stress: Establish clear financial limits for gifts and travel to avoid January debt. Practice saying no to non-essential social obligations that drain your energy. Prioritize consistent sleep schedules, even when evening events run late. Take short, daily walks outside to clear your mind and get fresh air. Communicate openly with family members about your comfort levels and needs. By implementing these straightforward adjustments, individuals can shift their focus away from holiday obligations and toward genuine rest and restoration. Protecting your mental health ensures that the season remains meaningful and manageable.",
+    "body": "According to NPR Health, the holiday season can bring both joy and stress for many people. To help navigate this period, two psychologists offer advice for how to weather this time of the year.",
     "written_at": "2026-12-18T12:38:47Z",
     "needs_image": false,
     "image": "assets/images/ac94b5efb3aa.jpg",
@@ -6282,7 +6273,8 @@
     "image_credit_author": "Unknown photographer",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Kinyoun%27s_laboratory.jpg",
-    "image_license": "pdm"
+    "image_license": "pdm",
+    "revised_at": "2026-12-25T23:57:48Z"
   },
   {
     "id": "bd9f7436b623e6aa",
@@ -10320,6 +10312,46 @@
     "published_at": "2026-12-25T14:08:00Z",
     "fetched_at": "2026-12-25T19:48:32Z",
     "rss_summary": "Thousands of flights were canceled or delayed on Christmas Eve amid a widespread winter storm system. Michael George and Tony Sadiku have more on the weather.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "f5fa2aa9b96c82e1",
+    "title": "Faith Leaders Warn Against AI Personhood",
+    "source_title": "Faith leaders warn AI personhood would harm society",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "canonical_source_url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-25T22:23:20Z",
+    "fetched_at": "2026-12-25T23:57:38Z",
+    "rss_summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+    "status": "published",
+    "article_type": "news",
+    "summary": "Religious and political leaders warn in an open letter that giving artificial intelligence legal rights would harm society.",
+    "body_html": "<p>According to NPR News, leaders across various faiths and the political spectrum have issued a warning that granting artificial intelligence legal rights would cause harm to society.</p><p>The group states in an open letter that human identity and human destiny are at stake.</p>",
+    "tags": [
+      "Artificial Intelligence",
+      "Faith Leaders",
+      "Society"
+    ],
+    "body": "According to NPR News, leaders across various faiths and the political spectrum have issued a warning that granting artificial intelligence legal rights would cause harm to society. The group states in an open letter that human identity and human destiny are at stake.",
+    "slug": "faith-leaders-warn-against-ai-personhood-f5fa2a",
+    "url": "/articles/faith-leaders-warn-against-ai-personhood-f5fa2a/",
+    "written_at": "2026-12-25T23:57:41Z",
+    "needs_image": true
+  },
+  {
+    "id": "73d32ed5bd88985a",
+    "title": "Hilary Swank gives birth to her third child at age 52",
+    "source_title": "Hilary Swank gives birth to her third child at age 52",
+    "source_url": "https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52/",
+    "canonical_source_url": "https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T22:26:00Z",
+    "fetched_at": "2026-12-25T23:57:38Z",
+    "rss_summary": "The two-time Oscar-winning actress gave birth to twins in 2023 at the age of 48.",
     "status": "pending",
     "article_type": "news"
   }
