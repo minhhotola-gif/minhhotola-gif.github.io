@@ -4718,7 +4718,7 @@
   },
   {
     "id": "6fdc5ed89ff26db9",
-    "title": "Jeanine Pirro Criticizes Major Banks Over Trump Debanking Claims",
+    "title": "Pirro Criticizes JPMorgan Chase and Capital One Over Trump Accounts",
     "source_title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "source_url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
     "canonical_source_url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
@@ -4729,24 +4729,17 @@
     "rss_summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
     "status": "published",
     "article_type": "news",
-    "summary": "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for debanking practices while noting current legal limitations.",
-    "body_html": "<p>Major financial institutions faced intense scrutiny this week over accusations that they terminated accounts for political and religious reasons. According to reporting from CNBC Finance, U.S. Attorney Jeanine Pirro publicly criticized JPMorgan Chase and Capital One for allegedly debanking Donald Trump and other high-profile customers, though she conceded that current federal statutes do not explicitly prohibit these actions.</p><h2>Understanding the Debanking Controversy</h2><p>The practice of debanking involves financial institutions closing customer accounts and cutting off access to banking services. Over recent years, critics from various political backgrounds have raised concerns that banks utilize their broad risk-management authority to target individuals or organizations based on controversial viewpoints. The latest scrutiny focuses heavily on whether major lenders are overstepping their bounds by factoring political affiliations into commercial banking decisions.</p><h2>The Legal and Regulatory Reality</h2><p>Despite the sharp criticism from federal officials, the institutional mechanics governing bank accounts currently provide lenders with significant discretion. Under existing federal and state banking frameworks, private financial institutions generally hold the legal right to terminate customer relationships, provided their decisions do not violate specific anti-discrimination laws protecting race, religion, sex, or national origin. Political affiliation is rarely protected under these traditional banking statutes, which leaves a distinct regulatory gap.</p><p>As reported by CNBC Finance, Pirro acknowledged this exact legal hurdle. While she condemned the practice of closing accounts over personal beliefs as contrary to fair financial access, she noted that no existing laws were technically broken by the institutions involved. This regulatory reality highlights a growing tension between corporate risk management policies and federal oversight, leaving lawmakers to weigh whether new legislative guardrails are needed to protect consumer access to the banking system.</p>",
-    "key_takeaways": [
-      "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for alleged debanking practices.",
-      "Current federal and state banking laws do not explicitly prohibit financial institutions from closing accounts based on political affiliations.",
-      "Legal experts note that private lenders maintain broad discretion to terminate customer relationships under existing risk-management rules."
-    ],
+    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking customers over political and religious beliefs.",
+    "body_html": "<p>According to CNBC Finance, U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.</p><p>Pirro stated that no laws were broken during these actions by the financial institutions.</p>",
     "tags": [
-      "Banking Regulations",
       "JPMorgan Chase",
       "Capital One",
-      "Jeanine Pirro",
-      "Economy"
+      "Trump"
     ],
     "editorial_style": "policy_breakdown",
     "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
     "url": "/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/",
-    "body": "Major financial institutions faced intense scrutiny this week over accusations that they terminated accounts for political and religious reasons. According to reporting from CNBC Finance, U.S. Attorney Jeanine Pirro publicly criticized JPMorgan Chase and Capital One for allegedly debanking Donald Trump and other high-profile customers, though she conceded that current federal statutes do not explicitly prohibit these actions. Understanding the Debanking Controversy The practice of debanking involves financial institutions closing customer accounts and cutting off access to banking services. Over recent years, critics from various political backgrounds have raised concerns that banks utilize their broad risk-management authority to target individuals or organizations based on controversial viewpoints. The latest scrutiny focuses heavily on whether major lenders are overstepping their bounds by factoring political affiliations into commercial banking decisions. The Legal and Regulatory Reality Despite the sharp criticism from federal officials, the institutional mechanics governing bank accounts currently provide lenders with significant discretion. Under existing federal and state banking frameworks, private financial institutions generally hold the legal right to terminate customer relationships, provided their decisions do not violate specific anti-discrimination laws protecting race, religion, sex, or national origin. Political affiliation is rarely protected under these traditional banking statutes, which leaves a distinct regulatory gap. As reported by CNBC Finance, Pirro acknowledged this exact legal hurdle. While she condemned the practice of closing accounts over personal beliefs as contrary to fair financial access, she noted that no existing laws were technically broken by the institutions involved. This regulatory reality highlights a growing tension between corporate risk management policies and federal oversight, leaving lawmakers to weigh whether new legislative guardrails are needed to protect consumer access to the banking system.",
+    "body": "According to CNBC Finance, U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs. Pirro stated that no laws were broken during these actions by the financial institutions.",
     "written_at": "2026-12-17T00:00:39Z",
     "needs_image": false,
     "image": "assets/images/ed2c507c437c.jpg",
@@ -4756,9 +4749,7 @@
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=149016403",
     "image_license": "by",
     "rewrite_attempts": 3,
-    "last_guard_reasons": [
-      "U.S. Attorney Jeanine Pirro"
-    ]
+    "revised_at": "2026-12-25T19:48:35Z"
   },
   {
     "id": "7fdb0ea7764c217a",
@@ -5713,7 +5704,7 @@
   },
   {
     "id": "5b37f783015ca381",
-    "title": "EU Hits TikTok With Massive $2 Billion Fine Over Addictive Algorithm Mechanics",
+    "title": "TikTok Fined $2 Billion by European Union for Design",
     "source_title": "EU fines TikTok $2 billion for 'addictive' design",
     "source_url": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
     "canonical_source_url": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
@@ -5724,23 +5715,17 @@
     "rss_summary": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
     "status": "published",
     "article_type": "news",
-    "summary": "The European Union penalizes TikTok with a historic fine under digital services laws, targeting the platform's addictive design and user engagement mechanisms.",
-    "body_html": "<p>Regulators in Europe have levied a historic financial penalty against TikTok, issuing a staggering $2 billion fine under the continent's landmark digital governance framework. According to NPR Technology, this enforcement action represents the single largest penalty ever issued under the European Union's robust digital services legislation, signaling an aggressive regulatory stance toward platform architecture and user engagement.</p><h2>Understanding the Digital Services Regulations</h2><p>At the heart of the regulatory action are the specific legal mechanics governing systemic risk within the European Union's digital marketplace. The bloc's legislative framework requires very large online platforms to meticulously evaluate and mitigate the societal risks associated with their algorithmic systems. Regulators determined that TikTok's core features—particularly its endless scrolling interface, autoplay defaults, and aggressive recommendation mechanics—encourage compulsive usage patterns that violate statutory duty of care obligations.</p><p>Under the institutional enforcement mechanisms of the European Union, companies found in non-compliance face penalties calculated as a percentage of their global annual turnover. This enforcement underscores a broader regulatory shift moving away from simple data privacy concerns toward active intervention in product design, behavioral psychology applications, and software engineering choices deployed by multinational tech firms.</p><h2>Broader Implications for the Tech Industry</h2><p>Legal analysts suggest this regulatory milestone will trigger extensive compliance reviews across the entire social media ecosystem. Platforms operating within the European jurisdiction must now re-evaluate how their recommendation engines balance user retention metrics against emerging statutory definitions of digital harm and compulsive design structures.</p><ul><li>The European Union issued a historic $2 billion fine against TikTok.</li><li>The penalty is the largest ever executed under the bloc's digital services legislation.</li><li>Regulators targeted specific design features like infinite scroll and recommendation algorithms.</li></ul>",
-    "key_takeaways": [
-      "The EU levied a $2 billion fine against TikTok under digital legislation.",
-      "Regulators focused on addictive design elements like infinite scrolling and algorithms.",
-      "The enforcement action sets a strict precedent for global platform compliance."
-    ],
+    "summary": "The European Union has fined TikTok $2 billion, the largest fine ever under its digital services legislation.",
+    "body_html": "<p>According to NPR Technology, the European Union has hit TikTok with a $2 billion fine for 'addictive' design. This is the biggest fine ever issued under the bloc's digital services legislation.</p>",
     "tags": [
       "TikTok",
       "European Union",
-      "Tech Regulation",
-      "Digital Services Act"
+      "Technology"
     ],
     "editorial_style": "policy_breakdown",
     "slug": "eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7",
     "url": "/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/",
-    "body": "Regulators in Europe have levied a historic financial penalty against TikTok, issuing a staggering $2 billion fine under the continent's landmark digital governance framework. According to NPR Technology, this enforcement action represents the single largest penalty ever issued under the European Union's robust digital services legislation, signaling an aggressive regulatory stance toward platform architecture and user engagement. Understanding the Digital Services Regulations At the heart of the regulatory action are the specific legal mechanics governing systemic risk within the European Union's digital marketplace. The bloc's legislative framework requires very large online platforms to meticulously evaluate and mitigate the societal risks associated with their algorithmic systems. Regulators determined that TikTok's core features—particularly its endless scrolling interface, autoplay defaults, and aggressive recommendation mechanics—encourage compulsive usage patterns that violate statutory duty of care obligations. Under the institutional enforcement mechanisms of the European Union, companies found in non-compliance face penalties calculated as a percentage of their global annual turnover. This enforcement underscores a broader regulatory shift moving away from simple data privacy concerns toward active intervention in product design, behavioral psychology applications, and software engineering choices deployed by multinational tech firms. Broader Implications for the Tech Industry Legal analysts suggest this regulatory milestone will trigger extensive compliance reviews across the entire social media ecosystem. Platforms operating within the European jurisdiction must now re-evaluate how their recommendation engines balance user retention metrics against emerging statutory definitions of digital harm and compulsive design structures. The European Union issued a historic $2 billion fine against TikTok. The penalty is the largest ever executed under the bloc's digital services legislation. Regulators targeted specific design features like infinite scroll and recommendation algorithms.",
+    "body": "According to NPR Technology, the European Union has hit TikTok with a $2 billion fine for 'addictive' design. This is the biggest fine ever issued under the bloc's digital services legislation.",
     "written_at": "2026-12-17T23:36:49Z",
     "needs_image": false,
     "image": "assets/images/1ebe8321eb4a.jpg",
@@ -5748,11 +5733,12 @@
     "image_credit_author": "Department for Science, Innovation & Technology",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=191852729",
-    "image_license": "by"
+    "image_license": "by",
+    "revised_at": "2026-12-25T19:48:41Z"
   },
   {
     "id": "b8b886d6caedda55",
-    "title": "How Platform Policy Failures Allowed a Mosque Attack Video to Go Viral on X",
+    "title": "Milwaukee Mosque Attack Video Goes Viral on X",
     "source_title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
     "source_url": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
     "canonical_source_url": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
@@ -5763,24 +5749,17 @@
     "rss_summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
     "status": "published",
     "article_type": "news",
-    "summary": "Following a gunman's livestreamed attack on a Milwaukee mosque, millions of views on X highlight growing regulatory concerns over platform content moderation.",
-    "body_html": "<p>The recent proliferation of a gunman's livestreamed attack video on the social media platform X has reignited intense debate over corporate accountability, automated content moderation, and the changing landscape of digital safety standards. According to NPR Technology, the footage of an armed assault on a Milwaukee mosque quickly accumulated millions of views, exposing significant gaps in how major tech platforms handle extreme violence and real-time streaming.</p><h2>The Breakdown of Modern Content Moderation</h2><p>Years ago, tech companies maintained rigorous, centralized trust and safety teams capable of quickly intercepting and suppressing the spread of graphic terrorist or mass-casualty manifestos and videos. Industry experts note that structural rollbacks and staff reductions at platform X have severely degraded these critical safeguards. Without robust automated detection filters and immediate human intervention, algorithms optimized for user engagement frequently amplify sensational, high-emotion media, regardless of its harmful nature.</p><h2>Regulatory Pressures and Institutional Accountability</h2><p>This incident places renewed scrutiny on the legal and regulatory frameworks governing digital platforms. Lawmakers and public safety advocates have long debated the scope of Section 230 protections and whether platforms should face steeper legal penalties for failing to remove manifestos and violent livestreams in a timely manner. While international regulators have increasingly demanded strict removal timelines and heavy fines for non-compliance, domestic oversight remains a patchwork of voluntary guidelines and contested legislative proposals.</p><p>Ultimately, the unchecked spread of the Milwaukee mosque attack video serves as a stark reminder of institutional vulnerability within modern digital networks. As regulatory bodies weigh stricter enforcement mechanisms, the burden rests heavily on platform operators to realign their algorithms and restore the necessary operational oversight to prevent future digital contagion.</p>",
-    "key_takeaways": [
-      "A gunman's livestreamed attack on a Milwaukee mosque went viral on X, accumulating millions of views.",
-      "Experts attribute the rapid spread to rolled-back safety teams and engagement-driven platform algorithms.",
-      "The incident intensifies regulatory pressure on tech platforms regarding content moderation failures."
-    ],
+    "summary": "A livestreamed mosque attack video in Milwaukee reached millions of views on X, raising concerns.",
+    "body_html": "<p>According to NPR Technology, a gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X.</p><p>This has raised concerns about the virality of such content and failures to rein it in.</p>",
     "tags": [
       "X",
-      "Content Moderation",
-      "Tech Regulation",
-      "Social Media",
-      "NPR Technology"
+      "Milwaukee",
+      "Technology"
     ],
     "editorial_style": "policy_breakdown",
     "slug": "how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886",
     "url": "/articles/how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886/",
-    "body": "The recent proliferation of a gunman's livestreamed attack video on the social media platform X has reignited intense debate over corporate accountability, automated content moderation, and the changing landscape of digital safety standards. According to NPR Technology, the footage of an armed assault on a Milwaukee mosque quickly accumulated millions of views, exposing significant gaps in how major tech platforms handle extreme violence and real-time streaming. The Breakdown of Modern Content Moderation Years ago, tech companies maintained rigorous, centralized trust and safety teams capable of quickly intercepting and suppressing the spread of graphic terrorist or mass-casualty manifestos and videos. Industry experts note that structural rollbacks and staff reductions at platform X have severely degraded these critical safeguards. Without robust automated detection filters and immediate human intervention, algorithms optimized for user engagement frequently amplify sensational, high-emotion media, regardless of its harmful nature. Regulatory Pressures and Institutional Accountability This incident places renewed scrutiny on the legal and regulatory frameworks governing digital platforms. Lawmakers and public safety advocates have long debated the scope of Section 230 protections and whether platforms should face steeper legal penalties for failing to remove manifestos and violent livestreams in a timely manner. While international regulators have increasingly demanded strict removal timelines and heavy fines for non-compliance, domestic oversight remains a patchwork of voluntary guidelines and contested legislative proposals. Ultimately, the unchecked spread of the Milwaukee mosque attack video serves as a stark reminder of institutional vulnerability within modern digital networks. As regulatory bodies weigh stricter enforcement mechanisms, the burden rests heavily on platform operators to realign their algorithms and restore the necessary operational oversight to prevent future digital contagion.",
+    "body": "According to NPR Technology, a gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. This has raised concerns about the virality of such content and failures to rein it in.",
     "written_at": "2026-12-18T05:15:41Z",
     "needs_image": false,
     "image": "assets/images/9e187324500a.jpg",
@@ -5788,7 +5767,8 @@
     "image_credit_author": "Department for Science, Innovation & Technology",
     "image_credit_source": "Openverse",
     "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=191852700",
-    "image_license": "by"
+    "image_license": "by",
+    "revised_at": "2026-12-25T19:48:43Z"
   },
   {
     "id": "bb29fb46d150a7a5",
@@ -5806,7 +5786,7 @@
   },
   {
     "id": "98a80916adf18f80",
-    "title": "Caribbean Military Strike Leaves Three Dead as U.S. Drug Boat Operations Intensify",
+    "title": "US Strike on Alleged Drug Boat in Caribbean Kills Three",
     "source_title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
     "source_url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
     "canonical_source_url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean",
@@ -5817,24 +5797,17 @@
     "rss_summary": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
     "status": "published",
     "article_type": "news",
-    "summary": "A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, pushing the total death toll past 250.",
-    "body_html": "<p>A recent U.S. military strike targeting an alleged drug boat in the Caribbean has left three people dead, according to reporting from CBS News US. The latest operation underscores the continued escalation of maritime interdictions directed at suspected narcotics traffickers in Latin American waters.</p><p>According to CBS News US, this fatal engagement pushes the overall death toll from the U.S. military's ongoing drug boat strikes past the grim milestone of 250 fatalities. The controversial campaign began when the administration initiated targeted operations against individuals labeled as narco-terrorists.</p><h2>Timeline and Escalation of Operations</h2><p>The aggressive maritime strategy officially commenced in September 2025. Since that time, the U.S. military has steadily increased the frequency and geographic scope of its kinetic strikes against vessels suspected of smuggling illicit substances through Caribbean and Latin American transit corridors.</p><h2>Open Questions and Accountability</h2><p>As the cumulative death toll crosses 250 individuals, federal lawmakers, human rights advocates, and international legal experts continue to raise pressing questions regarding the legal framework authorizing these lethal military engagements outside of traditional armed conflict zones. Observers are pressing for greater transparency regarding the rules of engagement governing these high-seas operations.</p><ul><li>Three individuals were killed in the latest Caribbean maritime strike.</li><li>Total fatalities from the military's drug boat campaign have now surpassed 250 people.</li><li>Operations have been ongoing since the administration designated targets as narco-terrorists in September 2025.</li></ul>",
-    "key_takeaways": [
-      "Three people were killed in a U.S. military strike on an alleged drug boat in the Caribbean.",
-      "The latest incident brings the total death toll of the campaign to more than 250 individuals.",
-      "Targeted strikes against suspected narco-terrorist vessels have been ongoing since September 2025."
-    ],
+    "summary": "A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, according to CBS News US.",
+    "body_html": "<p>According to CBS News US, three people were killed in the latest U.S. strike on an alleged drug boat in the Caribbean.</p><p>The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.</p>",
     "tags": [
+      "US Military",
       "Caribbean",
-      "Military",
-      "Drug Enforcement",
-      "U.S. News",
-      "National Security"
+      "Drug Boat"
     ],
     "editorial_style": "investigative_brief",
     "slug": "caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809",
     "url": "/articles/caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809/",
-    "body": "A recent U.S. military strike targeting an alleged drug boat in the Caribbean has left three people dead, according to reporting from CBS News US. The latest operation underscores the continued escalation of maritime interdictions directed at suspected narcotics traffickers in Latin American waters. According to CBS News US, this fatal engagement pushes the overall death toll from the U.S. military's ongoing drug boat strikes past the grim milestone of 250 fatalities. The controversial campaign began when the administration initiated targeted operations against individuals labeled as narco-terrorists. Timeline and Escalation of Operations The aggressive maritime strategy officially commenced in September 2025. Since that time, the U.S. military has steadily increased the frequency and geographic scope of its kinetic strikes against vessels suspected of smuggling illicit substances through Caribbean and Latin American transit corridors. Open Questions and Accountability As the cumulative death toll crosses 250 individuals, federal lawmakers, human rights advocates, and international legal experts continue to raise pressing questions regarding the legal framework authorizing these lethal military engagements outside of traditional armed conflict zones. Observers are pressing for greater transparency regarding the rules of engagement governing these high-seas operations. Three individuals were killed in the latest Caribbean maritime strike. Total fatalities from the military's drug boat campaign have now surpassed 250 people. Operations have been ongoing since the administration designated targets as narco-terrorists in September 2025.",
+    "body": "According to CBS News US, three people were killed in the latest U.S. strike on an alleged drug boat in the Caribbean. The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
     "written_at": "2026-12-18T05:16:00Z",
     "needs_image": false,
     "image": "assets/images/723b8c0e7eba.jpg",
@@ -5842,7 +5815,8 @@
     "image_credit_author": "U.S. Coast Guard USCG-AA by [null Courtesy]",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Coast_Guard_Cutter_Bear_interdicts_Cuban_aliens_in_Caribbean_Sea_(9473912).jpg",
-    "image_license": "pdm"
+    "image_license": "pdm",
+    "revised_at": "2026-12-25T19:48:46Z"
   },
   {
     "id": "6f095e61b4c7a838",
@@ -6006,7 +5980,11 @@
     "image_credit_author": "Photographer - Cary Engleberg (OER Africa)",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:Ghanaian_Medical_Doctors_%E2%80%93_Ward_rounds_at_Komfo_Anokye_Teaching_Hospital,_Kumasi,_Ghana.jpg",
-    "image_license": "by"
+    "image_license": "by",
+    "rewrite_attempts": 1,
+    "last_guard_reasons": [
+      "Following the denial, the patient faced a situation where the procedure was not covered."
+    ]
   },
   {
     "id": "227793be37ab17a5",
@@ -6056,7 +6034,7 @@
   },
   {
     "id": "f3b28a96b0ba8f40",
-    "title": "Congress Overrides Epstein Veto as Luigi Mangione Faces Sentencing",
+    "title": "Congress Overrides Veto on Epstein Bill as Mangione Faces Sentencing",
     "source_title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
     "source_url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
     "canonical_source_url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
@@ -6067,22 +6045,17 @@
     "rss_summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
     "status": "published",
     "article_type": "news",
-    "summary": "Congress overrides a presidential veto to release Epstein documents while Luigi Mangione faces a potential life sentence.",
-    "body_html": "<p>In a rare and decisive legislative maneuver, Congress has successfully voted to override a presidential veto, passing a major bill designed to compel the public release of additional government documents related to Jeffrey Epstein. According to NPR News, the bipartisan push marks a significant escalation in the ongoing pursuit of transparency surrounding the late financier's network and high-profile associates.</p><p>Simultaneously, the legal system is moving swiftly in another high-profile case. Luigi Mangione is facing the prospect of life in prison following legal proceedings tied to the killing of healthcare executive Brian Thompson. The dual developments have captured national attention, bridging intense political battles in Washington with high-stakes criminal justice proceedings.</p><h2>Key Facts and Timeline</h2><p>The legislative override against the Epstein document veto unfolds alongside critical updates in the Mangione sentencing timeline. Lawmakers faced mounting public pressure to unlock withheld federal files, culminating in this week's legislative showdown. Meanwhile, prosecutors in the Mangione case are preparing final arguments as the court weighs a potential life sentence.</p><ul><li>Congress successfully overrides the veto to force the release of Epstein files.</li><li>Luigi Mangione faces potential life imprisonment over the killing of Brian Thompson.</li><li>Reporting originally detailed by NPR News highlights these major national developments.</li></ul><h2>Open Questions</h2><p>As federal agencies prepare to process and release the newly mandated Epstein documents, watchdogs and legal experts are raising questions about redaction scopes and timelines. Additionally, observers are closely monitoring the final sentencing hearings for Mangione to see how statutory guidelines and aggravating factors will influence the court's ultimate decision.</p>",
-    "key_takeaways": [
-      "Congress successfully overrode a presidential veto to force the release of more Epstein documents.",
-      "Luigi Mangione faces a potential life sentence for the killing of healthcare executive Brian Thompson.",
-      "Reporting on these major national developments was originally detailed by NPR News."
-    ],
+    "summary": "Congress overrides a veto to pass an Epstein document bill, and Luigi Mangione faces potential life in prison.",
+    "body_html": "<p>According to NPR News, Congress has voted to override a veto and pass a bill that will compel the release of more Epstein documents.</p><p>Additionally, Luigi Mangione faces sentencing and could face life in prison for the killing of Brian Thompson.</p>",
     "tags": [
+      "Congress",
       "Epstein",
-      "Luigi Mangione",
-      "Congress"
+      "Luigi Mangione"
     ],
     "editorial_style": "investigative_brief",
     "slug": "congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a",
     "url": "/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/",
-    "body": "In a rare and decisive legislative maneuver, Congress has successfully voted to override a presidential veto, passing a major bill designed to compel the public release of additional government documents related to Jeffrey Epstein. According to NPR News, the bipartisan push marks a significant escalation in the ongoing pursuit of transparency surrounding the late financier's network and high-profile associates. Simultaneously, the legal system is moving swiftly in another high-profile case. Luigi Mangione is facing the prospect of life in prison following legal proceedings tied to the killing of healthcare executive Brian Thompson. The dual developments have captured national attention, bridging intense political battles in Washington with high-stakes criminal justice proceedings. Key Facts and Timeline The legislative override against the Epstein document veto unfolds alongside critical updates in the Mangione sentencing timeline. Lawmakers faced mounting public pressure to unlock withheld federal files, culminating in this week's legislative showdown. Meanwhile, prosecutors in the Mangione case are preparing final arguments as the court weighs a potential life sentence. Congress successfully overrides the veto to force the release of Epstein files. Luigi Mangione faces potential life imprisonment over the killing of Brian Thompson. Reporting originally detailed by NPR News highlights these major national developments. Open Questions As federal agencies prepare to process and release the newly mandated Epstein documents, watchdogs and legal experts are raising questions about redaction scopes and timelines. Additionally, observers are closely monitoring the final sentencing hearings for Mangione to see how statutory guidelines and aggravating factors will influence the court's ultimate decision.",
+    "body": "According to NPR News, Congress has voted to override a veto and pass a bill that will compel the release of more Epstein documents. Additionally, Luigi Mangione faces sentencing and could face life in prison for the killing of Brian Thompson.",
     "written_at": "2026-12-18T12:39:03Z",
     "needs_image": false,
     "image": "assets/images/511e65cca944.jpg",
@@ -6090,7 +6063,8 @@
     "image_credit_author": "Dietmar Rabich",
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Manhattan,_Skyline_--_2012_--_6678.jpg",
-    "image_license": "by-sa"
+    "image_license": "by-sa",
+    "revised_at": "2026-12-25T19:49:02Z"
   },
   {
     "id": "d382c5bafea41814",
@@ -9050,7 +9024,13 @@
     "slug": "epa-sensors-likely-missed-iowa-lead-azide-plume-017a77",
     "url": "/articles/epa-sensors-likely-missed-iowa-lead-azide-plume-017a77/",
     "written_at": "2026-12-23T18:59:07Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/05bfbc9681f2.jpg",
+    "image_size_bytes": 138326,
+    "image_credit_author": "Mary and Angus Hogg",
+    "image_credit_source": "Openverse",
+    "image_credit_url": "https://www.geograph.org.uk/photo/2764965",
+    "image_license": "by-sa"
   },
   {
     "id": "5ebd7e74cbfa1816",
@@ -10223,6 +10203,124 @@
     "slug": "winter-storm-leaves-behind-damage-and-travel-trouble-266e44",
     "url": "/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/",
     "written_at": "2026-12-25T13:40:14Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/74953d718099.jpg",
+    "image_size_bytes": 194968,
+    "image_credit_author": "LadyDragonflyCC - >;<",
+    "image_credit_source": "Openverse",
+    "image_credit_url": "https://www.flickr.com/photos/19646481@N06/11541976834",
+    "image_license": "by"
+  },
+  {
+    "id": "528e6321fbd2add0",
+    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "source_title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "canonical_source_url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-25T18:50:32Z",
+    "fetched_at": "2026-12-25T19:48:31Z",
+    "rss_summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "59a668fe52aa3d0f",
+    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "source_title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "canonical_source_url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-25T17:33:44Z",
+    "fetched_at": "2026-12-25T19:48:31Z",
+    "rss_summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "5fddcfe1a7f0b872",
+    "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+    "source_title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+    "canonical_source_url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-25T09:47:07Z",
+    "fetched_at": "2026-12-25T19:48:31Z",
+    "rss_summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "8f2f14faad979f63",
+    "title": "Chevy Chase recovering from \"a small heart issue,\" wife says",
+    "source_title": "Chevy Chase recovering from \"a small heart issue,\" wife says",
+    "source_url": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/",
+    "canonical_source_url": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T15:43:00Z",
+    "fetched_at": "2026-12-25T19:48:32Z",
+    "rss_summary": "Actor and comedian Chevy Chase is \"on the mend\" after \"a small heart issue,\" his wife said in a health update posted on his Instagram account.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "5e97cb43cffed264",
+    "title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
+    "source_title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
+    "source_url": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/",
+    "canonical_source_url": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T14:42:22Z",
+    "fetched_at": "2026-12-25T19:48:32Z",
+    "rss_summary": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "9b54e2878494d5ac",
+    "title": "Giving bikes to kids in need",
+    "source_title": "Giving bikes to kids in need",
+    "source_url": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/",
+    "canonical_source_url": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T14:26:29Z",
+    "fetched_at": "2026-12-25T19:48:32Z",
+    "rss_summary": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "682b1fbfc597df73",
+    "title": "Adorable pygmy hippo born just days before Christmas at Virginia zoo",
+    "source_title": "Adorable pygmy hippo born just days before Christmas at Virginia zoo",
+    "source_url": "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/",
+    "canonical_source_url": "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T14:22:26Z",
+    "fetched_at": "2026-12-25T19:48:32Z",
+    "rss_summary": "The Metro Richmond Zoo in Virginia welcomed a male pygmy hippo calf just days before Christmas.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "775515eb174f2995",
+    "title": "Winter storm hinders travel with snow, rain, flooding",
+    "source_title": "Winter storm hinders travel with snow, rain, flooding",
+    "source_url": "https://www.cbsnews.com/video/winter-storm-hinders-travel-with-snow-rain-flooding/",
+    "canonical_source_url": "https://www.cbsnews.com/video/winter-storm-hinders-travel-with-snow-rain-flooding",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T14:08:00Z",
+    "fetched_at": "2026-12-25T19:48:32Z",
+    "rss_summary": "Thousands of flights were canceled or delayed on Christmas Eve amid a widespread winter storm system. Michael George and Tony Sadiku have more on the weather.",
+    "status": "pending",
+    "article_type": "news"
   }
 ]

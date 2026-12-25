@@ -5,7 +5,7 @@
     "summary": "A winter storm caused travel disruptions, snow-covered roads, flooding, downed trees, and power outages across the U.S.",
     "url": "/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/74953d718099.jpg",
     "published_at": "2026-12-25T13:18:24Z",
     "source_name": "CBS News US",
     "article_type": "news"
@@ -82,7 +82,7 @@
     "summary": "Former federal government scientists say EPA sensors likely missed an Iowa lead azide plume.",
     "url": "/articles/epa-sensors-likely-missed-iowa-lead-azide-plume-017a77/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/05bfbc9681f2.jpg",
     "published_at": "2026-12-23T18:56:51Z",
     "source_name": "CBS News US",
     "article_type": "news"
@@ -155,8 +155,8 @@
   },
   {
     "slug": "congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a",
-    "title": "Congress Overrides Epstein Veto as Luigi Mangione Faces Sentencing",
-    "summary": "Congress overrides a presidential veto to release Epstein documents while Luigi Mangione faces a potential life sentence.",
+    "title": "Congress Overrides Veto on Epstein Bill as Mangione Faces Sentencing",
+    "summary": "Congress overrides a veto to pass an Epstein document bill, and Luigi Mangione faces potential life in prison.",
     "url": "/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/",
     "category": "us-daily",
     "image": "/assets/images/511e65cca944.jpg",
@@ -199,8 +199,8 @@
   },
   {
     "slug": "caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809",
-    "title": "Caribbean Military Strike Leaves Three Dead as U.S. Drug Boat Operations Intensify",
-    "summary": "A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, pushing the total death toll past 250.",
+    "title": "US Strike on Alleged Drug Boat in Caribbean Kills Three",
+    "summary": "A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, according to CBS News US.",
     "url": "/articles/caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809/",
     "category": "us-daily",
     "image": "/assets/images/723b8c0e7eba.jpg",
@@ -221,8 +221,8 @@
   },
   {
     "slug": "eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7",
-    "title": "EU Hits TikTok With Massive $2 Billion Fine Over Addictive Algorithm Mechanics",
-    "summary": "The European Union penalizes TikTok with a historic fine under digital services laws, targeting the platform's addictive design and user engagement mechanisms.",
+    "title": "TikTok Fined $2 Billion by European Union for Design",
+    "summary": "The European Union has fined TikTok $2 billion, the largest fine ever under its digital services legislation.",
     "url": "/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/",
     "category": "tech-ai",
     "image": "/assets/images/1ebe8321eb4a.jpg",
@@ -243,8 +243,8 @@
   },
   {
     "slug": "how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886",
-    "title": "How Platform Policy Failures Allowed a Mosque Attack Video to Go Viral on X",
-    "summary": "Following a gunman's livestreamed attack on a Milwaukee mosque, millions of views on X highlight growing regulatory concerns over platform content moderation.",
+    "title": "Milwaukee Mosque Attack Video Goes Viral on X",
+    "summary": "A livestreamed mosque attack video in Milwaukee reached millions of views on X, raising concerns.",
     "url": "/articles/how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886/",
     "category": "tech-ai",
     "image": "/assets/images/9e187324500a.jpg",
@@ -364,8 +364,8 @@
   },
   {
     "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
-    "title": "Jeanine Pirro Criticizes Major Banks Over Trump Debanking Claims",
-    "summary": "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for debanking practices while noting current legal limitations.",
+    "title": "Pirro Criticizes JPMorgan Chase and Capital One Over Trump Accounts",
+    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking customers over political and religious beliefs.",
     "url": "/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/",
     "category": "money-economy",
     "image": "/assets/images/ed2c507c437c.jpg",

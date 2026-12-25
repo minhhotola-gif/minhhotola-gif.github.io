@@ -5,7 +5,7 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:51:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:49:53 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Winter Storm Leaves Behind Damage and Travel Trouble</title>
@@ -15,6 +15,8 @@
       <pubDate>Fri, 25 Dec 2026 13:18:24 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/74953d718099.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/74953d718099.jpg" length="194968" type="image/jpeg" />
     </item>
     <item>
       <title>New Paper Details AI Tax Avoidance Methods</title>
@@ -86,6 +88,8 @@
       <pubDate>Wed, 23 Dec 2026 18:56:51 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/05bfbc9681f2.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/05bfbc9681f2.jpg" length="138326" type="image/jpeg" />
     </item>
     <item>
       <title>CDC Unveils New Plan Against Measles Resurgence</title>
@@ -152,10 +156,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/f4c785078b4d.jpg" length="109496" type="image/jpeg" />
     </item>
     <item>
-      <title>Congress Overrides Epstein Veto as Luigi Mangione Faces Sentencing</title>
+      <title>Congress Overrides Veto on Epstein Bill as Mangione Faces Sentencing</title>
       <link>https://brightlifewire.live/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/</guid>
-      <description>Congress overrides a presidential veto to release Epstein documents while Luigi Mangione faces a potential life sentence.</description>
+      <description>Congress overrides a veto to pass an Epstein document bill, and Luigi Mangione faces potential life in prison.</description>
       <pubDate>Fri, 18 Dec 2026 12:24:39 +0000</pubDate>
       <dc:creator>NPR News</dc:creator>
       <category>US Daily</category>
@@ -196,10 +200,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/5a2295a5c8ee.jpg" length="182363" type="image/jpeg" />
     </item>
     <item>
-      <title>Caribbean Military Strike Leaves Three Dead as U.S. Drug Boat Operations Intensify</title>
+      <title>US Strike on Alleged Drug Boat in Caribbean Kills Three</title>
       <link>https://brightlifewire.live/articles/caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/caribbean-military-strike-leaves-three-dead-as-u-s-drug-boat-98a809/</guid>
-      <description>A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, pushing the total death toll past 250.</description>
+      <description>A recent U.S. military strike on an alleged drug boat in the Caribbean has killed three people, according to CBS News US.</description>
       <pubDate>Fri, 18 Dec 2026 04:38:45 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
@@ -218,10 +222,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/fe16a1a12b70.jpg" length="99333" type="image/jpeg" />
     </item>
     <item>
-      <title>EU Hits TikTok With Massive $2 Billion Fine Over Addictive Algorithm Mechanics</title>
+      <title>TikTok Fined $2 Billion by European Union for Design</title>
       <link>https://brightlifewire.live/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/</guid>
-      <description>The European Union penalizes TikTok with a historic fine under digital services laws, targeting the platform's addictive design and user engagement mechanisms.</description>
+      <description>The European Union has fined TikTok $2 billion, the largest fine ever under its digital services legislation.</description>
       <pubDate>Thu, 17 Dec 2026 23:24:30 +0000</pubDate>
       <dc:creator>NPR Technology</dc:creator>
       <category>Tech &amp; AI</category>
@@ -240,10 +244,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/43280e36d8b4.jpg" length="181869" type="image/jpeg" />
     </item>
     <item>
-      <title>How Platform Policy Failures Allowed a Mosque Attack Video to Go Viral on X</title>
+      <title>Milwaukee Mosque Attack Video Goes Viral on X</title>
       <link>https://brightlifewire.live/articles/how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886/</guid>
-      <description>Following a gunman's livestreamed attack on a Milwaukee mosque, millions of views on X highlight growing regulatory concerns over platform content moderation.</description>
+      <description>A livestreamed mosque attack video in Milwaukee reached millions of views on X, raising concerns.</description>
       <pubDate>Thu, 17 Dec 2026 22:31:50 +0000</pubDate>
       <dc:creator>NPR Technology</dc:creator>
       <category>Tech &amp; AI</category>
