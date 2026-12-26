@@ -1,11 +1,22 @@
 [
   {
+    "slug": "protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6",
+    "title": "Protecting Your Household From Mail Theft and Identity Fraud",
+    "summary": "Learn practical steps to safeguard your household against mail theft, implement credit freezes, and deter identity fraud using official guidelines.",
+    "url": "/articles/protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-26T05:48:28Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
     "slug": "faith-leaders-warn-against-ai-personhood-f5fa2a",
     "title": "Faith Leaders Warn Against AI Personhood",
     "summary": "Leaders across faiths and the political spectrum warn in an open letter that giving artificial intelligence legal rights would harm society.",
     "url": "/articles/faith-leaders-warn-against-ai-personhood-f5fa2a/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/6173176e7cc7.jpg",
     "published_at": "2026-12-25T22:23:20Z",
     "source_name": "NPR News",
     "article_type": "news"
@@ -536,17 +547,6 @@
     "image": "/assets/images/f599fccfd5ef.jpg",
     "published_at": "2026-12-14T11:31:17Z",
     "source_name": "ScienceDaily Energy Tech",
-    "article_type": "news"
-  },
-  {
-    "slug": "state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f",
-    "title": "Cyberattacks Impact Multiple State Systems",
-    "summary": "NPR Technology reports on cyberattacks disrupting unemployment systems, payrolls, and health insurance exchanges across several states.",
-    "url": "/articles/state-cyberattacks-expose-vulnerabilities-in-critical-us-pub-39632f/",
-    "category": "tech-ai",
-    "image": "/assets/images/dbce6d70af88.jpg",
-    "published_at": "2026-12-14T09:22:35Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]

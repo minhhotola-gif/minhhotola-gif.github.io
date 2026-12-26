@@ -6237,9 +6237,9 @@
     "image_credit_source": "Wikimedia Commons",
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:English_classes_for_ethnic_Zhuang_students_in_Longzhou_County_Ethnic_School,_Guangxi_2006_d.jpg",
     "image_license": "by",
-    "rewrite_attempts": 1,
+    "rewrite_attempts": 2,
     "last_guard_reasons": [
-      "Body word count (23) below minimum (30)"
+      "Body word count (24) below minimum (30)"
     ]
   },
   {
@@ -10339,7 +10339,13 @@
     "slug": "faith-leaders-warn-against-ai-personhood-f5fa2a",
     "url": "/articles/faith-leaders-warn-against-ai-personhood-f5fa2a/",
     "written_at": "2026-12-25T23:57:41Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/6173176e7cc7.jpg",
+    "image_size_bytes": 100243,
+    "image_credit_author": "Terry Monrad",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_45884_-_Photograph_by_Terry_Monrad_taken_on_01-18-2011_in_District_of_Columbia.jpg",
+    "image_license": "pdm"
   },
   {
     "id": "73d32ed5bd88985a",
@@ -10354,5 +10360,142 @@
     "rss_summary": "The two-time Oscar-winning actress gave birth to twins in 2023 at the age of 48.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "27a076488eca57ab",
+    "title": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
+    "source_title": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
+    "source_url": "https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee/",
+    "canonical_source_url": "https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T00:51:06Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "A stolen big rig raced across multiple counties in Tennessee on Christmas Eve with nearly two dozen police vehicles in pursuit. Matt Gutman reports.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "26c0e422fab4c481",
+    "title": "Holiday spending puts focus on all-time high U.S. credit card balances",
+    "source_title": "Holiday spending puts focus on all-time high U.S. credit card balances",
+    "source_url": "https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/",
+    "canonical_source_url": "https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T00:46:14Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "Holiday shoppers spent at least 5% more this year over last year, according to Visa and Mastercard. That's with U.S. credit card balances already at an all-time high of nearly $1.3 trillion. Mark Strassmann reports.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "48a134b2fb095338",
+    "title": "Trump marks Christmas with holiday greetings and political grievances",
+    "source_title": "Trump marks Christmas with holiday greetings and political grievances",
+    "source_url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
+    "canonical_source_url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T00:40:51Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "dd88d19a47a0843b",
+    "title": "Cross-country storm clears out, but Great Lakes and West Coast see new weather woes",
+    "source_title": "Cross-country storm clears out, but Great Lakes and West Coast see new weather woes",
+    "source_url": "https://www.cbsnews.com/video/cross-country-storm-clears-out-but-great-lakes-and-west-coast-see-new-weather-woes/",
+    "canonical_source_url": "https://www.cbsnews.com/video/cross-country-storm-clears-out-but-great-lakes-and-west-coast-see-new-weather-woes",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T00:38:00Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "Much of the East Coast is drying out after a cross-country storm brought Christmas Eve flooding from the Carolinas up the Northeast Corridor. Meanwhile, a new round of dangerous weather is hitting the Great Lakes region and the West Coast. Ash-har Quraishi and Andrew Kozak have the latest.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a53d67873d8a7b7b",
+    "title": "How the world celebrated Christmas 2026",
+    "source_title": "How the world celebrated Christmas 2026",
+    "source_url": "https://www.cbsnews.com/video/how-the-world-celebrated-christmas-2026/",
+    "canonical_source_url": "https://www.cbsnews.com/video/how-the-world-celebrated-christmas-2026",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T00:34:13Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "Imtiaz Tyab reports on how the world marked this year's Christmas holiday, from the Vatican to the Middle East and beyond.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "7bd9e4ebb2f56ff1",
+    "title": "12/25: CBS Evening News",
+    "source_title": "12/25: CBS Evening News",
+    "source_url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
+    "canonical_source_url": "https://www.cbsnews.com/video/122526-cbs-evening-news",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-25T23:30:00Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "bfdd3616e4419d66",
+    "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+    "source_title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+    "canonical_source_url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2026-12-26T00:01:13Z",
+    "fetched_at": "2026-12-26T05:48:22Z",
+    "rss_summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "ff15b68c9d5f42ec",
+    "seed_topic_id": "us-daily-3",
+    "slug": "protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6",
+    "url": "/articles/protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6/",
+    "title": "Protecting Your Household From Mail Theft and Identity Fraud",
+    "summary": "Learn practical steps to safeguard your household against mail theft, implement credit freezes, and deter identity fraud using official guidelines.",
+    "body_html": "<p>Protecting your household from mail theft and identity fraud requires proactive daily habits and leveraging tools like credit freezes and fraud alerts to stop scammers from opening unauthorized accounts. Between 2019 and 2024, the U.S. Postal Inspection Service reports that Postal Inspectors arrested almost 9,300 suspects for the theft of mail and packages, highlighting how crucial it is to secure your deliveries.</p><h2>Stopping Mail Theft Before It Starts</h2><p>Securing your physical mailbox and packages is the first line of defense against criminals looking for checks, credit cards, or personal documents. The U.S. Postal Inspection Service advises that you should try not to leave letters and packages in your mailbox or at your door for any length of time. Promptly pick up your mail as soon as possible.</p><p>If you are not going to be home to receive a delivery, make alternative arrangements or use the USPS Hold Mail Service. When shipping items yourself, use the Hold for PickUp option so the recipient can collect the package directly at their local Post Office, or request Signature Confirmation for important mailings. Additionally, never send cash in the mail, and if you are expecting a valuable piece of mail like a check or a credit card that fails to arrive, contact the sender right away to inquire about it.</p><h2>Placing and Managing a Credit Freeze</h2><p>Freezing your credit report is an effective way to stop identity theft because it prevents anyone from opening a new credit account in your name. According to the FTC, a credit freeze is entirely free, does not affect your credit score, and lasts until you decide to lift it. Anyone can place a freeze at any time, and you do not have to wait for your information to be exposed in a data breach.</p><p>To place a credit freeze, you must contact all three of the major credit bureaus: Equifax, Experian, and TransUnion. If you eventually need to apply for new credit, rent an apartment, buy insurance, or apply for a job, you can temporarily lift the freeze. The FTC suggests identifying which bureau a specific lender uses, lifting the freeze at that single bureau temporarily, and then putting the freeze back in place once the credit check is complete.</p><p>For families, if your child is under 16, you can request a free credit freeze to protect a minor's identity. Because the minor freeze process differs from an adult freeze, you must visit the specific websites provided by Experian, Equifax, and TransUnion for their instructions.</p><h2>Understanding Fraud Alerts</h2><p>If you need extra protection or suspect you may be affected by identity theft, you can place a fraud alert on your credit report. Unlike a freeze, a fraud alert does not prevent businesses from viewing your credit report, but it requires lenders to verify your identity before granting new credit.</p><ul><li><b>Initial Fraud Alert:</b> Designed for anyone who is or suspects they may be affected by identity theft, this alert lasts for one year and is free. You only need to contact one of the three credit bureaus—Equifax, Experian, or TransUnion—and that bureau must notify the other two. Placing an initial alert also entitles you to a free copy of your credit report from each bureau.</li><li><b>Extended Fraud Alert:</b> Available to people who have experienced identity theft and have completed an FTC identity theft report at IdentityTheft.gov or filed a police report. This alert lasts for seven years and requires credit bureaus to remove you from marketing lists for unsolicited credit and insurance offers for five years unless you ask otherwise.</li><li><b>Active Duty Alert:</b> Tailored for active duty servicemembers, this alert lasts for one year with the option to renew for the length of deployment. It removes you from unsolicited marketing lists for two years unless you request otherwise. Additionally, active duty servicemembers and National Guard members can sign up with all three credit bureaus for free electronic credit monitoring.</li></ul><h2>Handling Moves and Reporting Crimes</h2><p>Life transitions like moving require careful coordination to ensure your sensitive mail does not fall into the wrong hands. The U.S. Postal Inspection Service states that whenever you move, you must file a change of address with the Postal Service and also notify your financial institutions directly.</p><p>If you witness a mail-related crime or find yourself victimized, you should alert Postal Inspectors immediately to help solve the problem and prevent others from being targeted.</p><h2>Checklist</h2><ul><li>Promptly pick up letters and packages from your mailbox or doorstep.</li><li>Use the USPS Hold Mail Service or Hold for PickUp options when you are away.</li><li>Inquire immediately with senders if an expected check, credit card, or valuable mail piece is missing.</li><li>File a change of address with the Postal Service and your financial institutions whenever you move.</li><li>Contact Equifax, Experian, and TransUnion to place a free credit freeze on your adult report.</li><li>Check the Experian, Equifax, and TransUnion websites for specific minor credit freeze instructions if your child is under 16.</li><li>Contact any one of the three credit bureaus to set up an initial, extended, or active duty fraud alert if eligible.</li><li>Regularly check your credit reports for unrecognized accounts or suspicious activity.</li></ul>",
+    "body": "Protecting your household from mail theft and identity fraud requires proactive daily habits and leveraging tools like credit freezes and fraud alerts to stop scammers from opening unauthorized accounts. Between 2019 and 2024, the U.S. Postal Inspection Service reports that Postal Inspectors arrested almost 9,300 suspects for the theft of mail and packages, highlighting how crucial it is to secure your deliveries. Stopping Mail Theft Before It Starts Securing your physical mailbox and packages is the first line of defense against criminals looking for checks, credit cards, or personal documents. The U.S. Postal Inspection Service advises that you should try not to leave letters and packages in your mailbox or at your door for any length of time. Promptly pick up your mail as soon as possible. If you are not going to be home to receive a delivery, make alternative arrangements or use the USPS Hold Mail Service. When shipping items yourself, use the Hold for PickUp option so the recipient can collect the package directly at their local Post Office, or request Signature Confirmation for important mailings. Additionally, never send cash in the mail, and if you are expecting a valuable piece of mail like a check or a credit card that fails to arrive, contact the sender right away to inquire about it. Placing and Managing a Credit Freeze Freezing your credit report is an effective way to stop identity theft because it prevents anyone from opening a new credit account in your name. According to the FTC, a credit freeze is entirely free, does not affect your credit score, and lasts until you decide to lift it. Anyone can place a freeze at any time, and you do not have to wait for your information to be exposed in a data breach. To place a credit freeze, you must contact all three of the major credit bureaus: Equifax, Experian, and TransUnion. If you eventually need to apply for new credit, rent an apartment, buy insurance, or apply for a job, you can temporarily lift the freeze. The FTC suggests identifying which bureau a specific lender uses, lifting the freeze at that single bureau temporarily, and then putting the freeze back in place once the credit check is complete. For families, if your child is under 16, you can request a free credit freeze to protect a minor's identity. Because the minor freeze process differs from an adult freeze, you must visit the specific websites provided by Experian, Equifax, and TransUnion for their instructions. Understanding Fraud Alerts If you need extra protection or suspect you may be affected by identity theft, you can place a fraud alert on your credit report. Unlike a freeze, a fraud alert does not prevent businesses from viewing your credit report, but it requires lenders to verify your identity before granting new credit. Initial Fraud Alert: Designed for anyone who is or suspects they may be affected by identity theft, this alert lasts for one year and is free. You only need to contact one of the three credit bureaus—Equifax, Experian, or TransUnion—and that bureau must notify the other two. Placing an initial alert also entitles you to a free copy of your credit report from each bureau. Extended Fraud Alert: Available to people who have experienced identity theft and have completed an FTC identity theft report at IdentityTheft.gov or filed a police report. This alert lasts for seven years and requires credit bureaus to remove you from marketing lists for unsolicited credit and insurance offers for five years unless you ask otherwise. Active Duty Alert: Tailored for active duty servicemembers, this alert lasts for one year with the option to renew for the length of deployment. It removes you from unsolicited marketing lists for two years unless you request otherwise. Additionally, active duty servicemembers and National Guard members can sign up with all three credit bureaus for free electronic credit monitoring. Handling Moves and Reporting Crimes Life transitions like moving require careful coordination to ensure your sensitive mail does not fall into the wrong hands. The U.S. Postal Inspection Service states that whenever you move, you must file a change of address with the Postal Service and also notify your financial institutions directly. If you witness a mail-related crime or find yourself victimized, you should alert Postal Inspectors immediately to help solve the problem and prevent others from being targeted. Checklist Promptly pick up letters and packages from your mailbox or doorstep. Use the USPS Hold Mail Service or Hold for PickUp options when you are away. Inquire immediately with senders if an expected check, credit card, or valuable mail piece is missing. File a change of address with the Postal Service and your financial institutions whenever you move. Contact Equifax, Experian, and TransUnion to place a free credit freeze on your adult report. Check the Experian, Equifax, and TransUnion websites for specific minor credit freeze instructions if your child is under 16. Contact any one of the three credit bureaus to set up an initial, extended, or active duty fraud alert if eligible. Regularly check your credit reports for unrecognized accounts or suspicious activity.",
+    "key_takeaways": [
+      "Promptly retrieve mail and packages to reduce the risk of physical theft.",
+      "Contact Equifax, Experian, and TransUnion to place a free, indefinite credit freeze.",
+      "Use fraud alerts or request minor credit freezes to secure vulnerable accounts."
+    ],
+    "tags": [
+      "identity theft",
+      "credit freeze checklist",
+      "mail theft protection"
+    ],
+    "category": "us-daily",
+    "source_name": "BrightLife Wire Guides",
+    "source_url": "",
+    "sources": [
+      {
+        "name": "U.S. Postal Inspection Service: Mail and Package Theft",
+        "url": "https://www.uspis.gov/tips-prevention/mail-theft"
+      },
+      {
+        "name": "FTC: Credit Freezes and Fraud Alerts",
+        "url": "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts"
+      }
+    ],
+    "article_type": "evergreen_seo",
+    "published_at": "2026-12-26T05:48:28Z",
+    "written_at": "2026-12-26T05:48:28Z",
+    "guide_run_date": "2026-12-26",
+    "status": "published",
+    "needs_image": true
   }
 ]
