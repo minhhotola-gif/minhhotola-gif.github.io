@@ -5,7 +5,7 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:50:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:39:34 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mideast Updates: Gaza, Yemen, and Lebanon</title>
@@ -42,6 +42,8 @@
       <pubDate>Sat, 26 Dec 2026 00:46:14 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/5bb14a158efd.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/5bb14a158efd.jpg" length="204628" type="image/jpeg" />
     </item>
     <item>
       <title>Louisiana Road Crashes Surge 3,000% Near Meta Site</title>
@@ -137,6 +139,8 @@
       <pubDate>Wed, 23 Dec 2026 23:12:34 +0000</pubDate>
       <dc:creator>NPR Technology</dc:creator>
       <category>Tech &amp; AI</category>
+      <media:content url="https://brightlifewire.live/assets/images/b59c04a22115.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/b59c04a22115.jpg" length="189266" type="image/jpeg" />
     </item>
     <item>
       <title>EPA Sensors Likely Missed Iowa Lead Azide Plume</title>

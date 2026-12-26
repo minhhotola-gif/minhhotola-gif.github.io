@@ -9242,7 +9242,13 @@
     "slug": "ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff",
     "url": "/articles/ai-agents-plan-a-wedding-and-spark-consciousness-questions-1f6aff/",
     "written_at": "2026-12-24T00:17:40Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/b59c04a22115.jpg",
+    "image_size_bytes": 189266,
+    "image_credit_author": "Jefferson Lab",
+    "image_credit_source": "Openverse",
+    "image_credit_url": "https://www.flickr.com/photos/53950384@N02/53959528750",
+    "image_license": "pdm"
   },
   {
     "id": "47cb22f608edbaff",
@@ -10397,7 +10403,13 @@
     "slug": "holiday-spending-rises-amid-record-u-s-credit-card-debt-26c0e4",
     "url": "/articles/holiday-spending-rises-amid-record-u-s-credit-card-debt-26c0e4/",
     "written_at": "2026-12-26T12:57:36Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/5bb14a158efd.jpg",
+    "image_size_bytes": 204628,
+    "image_credit_author": "dolbinator1000",
+    "image_credit_source": "Openverse",
+    "image_credit_url": "https://www.flickr.com/photos/126654539@N08/16907970421",
+    "image_license": "by"
   },
   {
     "id": "48a134b2fb095338",
@@ -10749,6 +10761,34 @@
     "published_at": "2026-12-26T14:00:00Z",
     "fetched_at": "2026-12-26T18:50:28Z",
     "rss_summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "aab7b7a967471c56",
+    "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+    "source_title": "Nor'easter could disrupt travel as millions head home after Christmas",
+    "source_url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "canonical_source_url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-26T23:30:51Z",
+    "fetched_at": "2026-12-26T23:39:02Z",
+    "rss_summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "fa6e93ad78796735",
+    "title": "Potential nor'easter could cause another holiday travel headache",
+    "source_title": "Potential nor'easter could cause another holiday travel headache",
+    "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+    "canonical_source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T19:32:34Z",
+    "fetched_at": "2026-12-26T23:39:02Z",
+    "rss_summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
     "status": "pending",
     "article_type": "news"
   }
