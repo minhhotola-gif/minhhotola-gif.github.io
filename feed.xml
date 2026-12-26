@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:04:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:50:58 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mideast Updates: Gaza, Yemen, and Lebanon</title>
+      <link>https://brightlifewire.live/articles/mideast-updates-gaza-yemen-and-lebanon-195039/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/mideast-updates-gaza-yemen-and-lebanon-195039/</guid>
+      <description>NPR News reports Israeli fire kills at least four in Gaza, strikes kill six in Yemen, and Hezbollah resumes protests in Beirut.</description>
+      <pubDate>Sat, 26 Dec 2026 17:13:16 +0000</pubDate>
+      <dc:creator>NPR News</dc:creator>
+      <category>US Daily</category>
+    </item>
     <item>
       <title>What Size Power Station Do You Need for a Home Blackout?</title>
       <link>https://brightlifewire.live/articles/what-size-power-station-do-you-need-for-a-home-blackout-be8190/</link>
@@ -229,10 +238,10 @@
       <enclosure url="https://brightlifewire.live/assets/images/ac94b5efb3aa.jpg" length="158383" type="image/jpeg" />
     </item>
     <item>
-      <title>Classrooms Swap Screens for Textbooks as Districts Roll Back EdTech</title>
+      <title>US Schools Rethink Tech Use and Limit Screen Time</title>
       <link>https://brightlifewire.live/articles/classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693/</link>
       <guid isPermaLink="true">https://brightlifewire.live/articles/classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693/</guid>
-      <description>School districts nationwide are reversing heavy digital adoption, scaling back device usage and screen time in favor of traditional hands-on learning methods.</description>
+      <description>School districts across the nation are rethinking technology use and swapping screens for hands-on learning.</description>
       <pubDate>Fri, 18 Dec 2026 09:08:18 +0000</pubDate>
       <dc:creator>NPR Technology</dc:creator>
       <category>Tech &amp; AI</category>
@@ -315,17 +324,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/0bb169d9fb3a.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/0bb169d9fb3a.jpg" length="203735" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Chicago Fed's Goolsbee Warns of Inflation Threat</title>
-      <link>https://brightlifewire.live/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/federal-reserve-officials-weigh-artificial-intelligence-as-a-e83045/</guid>
-      <description>Chicago Fed's Goolsbee warns that AI poses a dangerous inflation threat, while price increases from energy and tariffs show signs of waning.</description>
-      <pubDate>Thu, 17 Dec 2026 16:27:31 +0000</pubDate>
-      <dc:creator>CNBC Finance</dc:creator>
-      <category>Money &amp; Economy</category>
-      <media:content url="https://brightlifewire.live/assets/images/d7815b30d2c2.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/d7815b30d2c2.jpg" length="125341" type="image/jpeg" />
     </item>
   </channel>
 </rss>

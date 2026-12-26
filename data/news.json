@@ -1,5 +1,16 @@
 [
   {
+    "slug": "mideast-updates-gaza-yemen-and-lebanon-195039",
+    "title": "Mideast Updates: Gaza, Yemen, and Lebanon",
+    "summary": "NPR News reports Israeli fire kills at least four in Gaza, strikes kill six in Yemen, and Hezbollah resumes protests in Beirut.",
+    "url": "/articles/mideast-updates-gaza-yemen-and-lebanon-195039/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-26T17:13:16Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
     "slug": "what-size-power-station-do-you-need-for-a-home-blackout-be8190",
     "title": "What Size Power Station Do You Need for a Home Blackout?",
     "summary": "Determine the backup power you need for outages by calculating running times for essentials like refrigerators and medical devices based on federal safety guidelines.",
@@ -232,8 +243,8 @@
   },
   {
     "slug": "classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693",
-    "title": "Classrooms Swap Screens for Textbooks as Districts Roll Back EdTech",
-    "summary": "School districts nationwide are reversing heavy digital adoption, scaling back device usage and screen time in favor of traditional hands-on learning methods.",
+    "title": "US Schools Rethink Tech Use and Limit Screen Time",
+    "summary": "School districts across the nation are rethinking technology use and swapping screens for hands-on learning.",
     "url": "/articles/classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693/",
     "category": "tech-ai",
     "image": "/assets/images/634f0dcb5575.jpg",
@@ -536,17 +547,6 @@
     "image": "/assets/images/a8e5035bcf93.jpg",
     "published_at": "2026-12-15T03:30:00Z",
     "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d",
-    "title": "Critical Windows Vulnerability Continues to Face Attacks",
-    "summary": "According to Ars Technica, a critical Windows vulnerability known as NemesIIS continues to face heavy attacks.",
-    "url": "/articles/persistent-nemesiis-exploits-highlight-deep-vulnerabilities--d41e3d/",
-    "category": "tech-ai",
-    "image": "/assets/images/03df926a43d2.jpg",
-    "published_at": "2026-12-14T21:38:06Z",
-    "source_name": "Ars Technica",
     "article_type": "news"
   }
 ]

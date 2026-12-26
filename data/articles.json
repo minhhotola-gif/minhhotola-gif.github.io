@@ -6201,7 +6201,7 @@
   },
   {
     "id": "a8b6931ad26b088d",
-    "title": "Classrooms Swap Screens for Textbooks as Districts Roll Back EdTech",
+    "title": "US Schools Rethink Tech Use and Limit Screen Time",
     "source_title": "Schools are rethinking use of technology in schools, limiting screen time",
     "source_url": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
     "canonical_source_url": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
@@ -6212,23 +6212,17 @@
     "rss_summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
     "status": "published",
     "article_type": "news",
-    "summary": "School districts nationwide are reversing heavy digital adoption, scaling back device usage and screen time in favor of traditional hands-on learning methods.",
-    "body_html": "<p>Educational institutions across the United States are fundamentally shifting their approach to digital devices, rolling back years of heavy technology integration in favor of traditional, tactile learning methods. According to NPR Technology, school districts are increasingly implementing stricter limits on daily screen time as educators and administrators reevaluate the actual academic value of pervasive classroom technology.</p><h2>The Policy Shift Behind the EdTech Retreat</h2><p>For over a decade, education policy heavily favored a one-to-one device model, equipping nearly every student with a tablet or laptop. However, recent institutional assessments point to growing concerns over student focus, digital fatigue, and the cognitive impacts of continuous screen exposure. School boards are now rewriting acceptable use policies, replacing mandatory digital modules with printed textbooks, physical notebooks, and direct instructor-led discourse.</p><p>This institutional pivot involves complex regulatory and logistical hurdles for public school systems. Districts must renegotiate long-term software licensing contracts, reallocate budgets toward physical instructional materials, and retrain instructional staff to manage low-tech or zero-device classroom environments.</p><h2>Balancing Digital Literacy with Hands-On Instruction</h2><p>While the pendulum is swinging away from ubiquitous screen time, educational authorities emphasize that technology has not been entirely banished from modern schooling. Instead, policy frameworks are shifting toward purposeful integration rather than constant immersion. Students still utilize computers for specialized computing tasks and digital literacy training, but casual and prolonged screen usage during core instruction is being actively phased out.</p><p>Parents and community stakeholders have largely supported these localized policy interventions, citing noticeable improvements in student engagement and social interaction during the school day. As more districts publish updated curriculum guidelines, this recalibration of educational technology is shaping up to be one of the most significant shifts in American public schooling infrastructure in recent years.</p>",
-    "key_takeaways": [
-      "School districts nationwide are scaling back daily student screen time.",
-      "Institutions are reallocating budgets to restore printed textbooks and physical learning tools.",
-      "New policies emphasize purposeful digital integration rather than constant device immersion."
-    ],
+    "summary": "School districts across the nation are rethinking technology use and swapping screens for hands-on learning.",
+    "body_html": "<p>According to NPR Technology, school districts across the nation are starting to rethink technology in schools.</p><p>As part of this shift, these districts are limiting screen time and swapping screens for hands-on learning.</p>",
     "tags": [
-      "Education Policy",
-      "EdTech",
-      "School Technology",
-      "Screen Time"
+      "Education",
+      "Technology",
+      "Schools"
     ],
     "editorial_style": "policy_breakdown",
     "slug": "classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693",
     "url": "/articles/classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693/",
-    "body": "Educational institutions across the United States are fundamentally shifting their approach to digital devices, rolling back years of heavy technology integration in favor of traditional, tactile learning methods. According to NPR Technology, school districts are increasingly implementing stricter limits on daily screen time as educators and administrators reevaluate the actual academic value of pervasive classroom technology. The Policy Shift Behind the EdTech Retreat For over a decade, education policy heavily favored a one-to-one device model, equipping nearly every student with a tablet or laptop. However, recent institutional assessments point to growing concerns over student focus, digital fatigue, and the cognitive impacts of continuous screen exposure. School boards are now rewriting acceptable use policies, replacing mandatory digital modules with printed textbooks, physical notebooks, and direct instructor-led discourse. This institutional pivot involves complex regulatory and logistical hurdles for public school systems. Districts must renegotiate long-term software licensing contracts, reallocate budgets toward physical instructional materials, and retrain instructional staff to manage low-tech or zero-device classroom environments. Balancing Digital Literacy with Hands-On Instruction While the pendulum is swinging away from ubiquitous screen time, educational authorities emphasize that technology has not been entirely banished from modern schooling. Instead, policy frameworks are shifting toward purposeful integration rather than constant immersion. Students still utilize computers for specialized computing tasks and digital literacy training, but casual and prolonged screen usage during core instruction is being actively phased out. Parents and community stakeholders have largely supported these localized policy interventions, citing noticeable improvements in student engagement and social interaction during the school day. As more districts publish updated curriculum guidelines, this recalibration of educational technology is shaping up to be one of the most significant shifts in American public schooling infrastructure in recent years.",
+    "body": "According to NPR Technology, school districts across the nation are starting to rethink technology in schools. As part of this shift, these districts are limiting screen time and swapping screens for hands-on learning.",
     "written_at": "2026-12-18T12:38:40Z",
     "needs_image": false,
     "image": "assets/images/634f0dcb5575.jpg",
@@ -6238,9 +6232,7 @@
     "image_credit_url": "https://commons.wikimedia.org/wiki/File:English_classes_for_ethnic_Zhuang_students_in_Longzhou_County_Ethnic_School,_Guangxi_2006_d.jpg",
     "image_license": "by",
     "rewrite_attempts": 3,
-    "last_guard_reasons": [
-      "Body word count (28) below minimum (30)"
-    ]
+    "revised_at": "2026-12-26T18:50:31Z"
   },
   {
     "id": "57011547cbf8acf0",
@@ -10634,5 +10626,130 @@
     "guide_run_date": "2026-12-26",
     "status": "published",
     "needs_image": true
+  },
+  {
+    "id": "195039d58c2c27f9",
+    "title": "Mideast Updates: Gaza, Yemen, and Lebanon",
+    "source_title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "source_url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "canonical_source_url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-26T17:13:16Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+    "status": "published",
+    "article_type": "news",
+    "summary": "NPR News reports Israeli fire kills at least four in Gaza, strikes kill six in Yemen, and Hezbollah resumes protests in Beirut.",
+    "body_html": "<p>According to NPR News, health officials report that Israeli fire has killed at least four people in Gaza. Additionally, strikes in Yemen have resulted in the deaths of at least six people.</p><p>Meanwhile, in Lebanon, Hezbollah has resumed protests in Beirut.</p>",
+    "tags": [
+      "Middle East",
+      "Gaza",
+      "Yemen",
+      "Lebanon"
+    ],
+    "body": "According to NPR News, health officials report that Israeli fire has killed at least four people in Gaza. Additionally, strikes in Yemen have resulted in the deaths of at least six people. Meanwhile, in Lebanon, Hezbollah has resumed protests in Beirut.",
+    "slug": "mideast-updates-gaza-yemen-and-lebanon-195039",
+    "url": "/articles/mideast-updates-gaza-yemen-and-lebanon-195039/",
+    "written_at": "2026-12-26T18:50:30Z",
+    "needs_image": true
+  },
+  {
+    "id": "847b9fa40f06325c",
+    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+    "source_title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+    "source_url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+    "canonical_source_url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-26T15:10:21Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "f352404ccbc806a4",
+    "title": "Perspective: Another year, another chat with the man in the big red suit",
+    "source_title": "Perspective: Another year, another chat with the man in the big red suit",
+    "source_url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+    "canonical_source_url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-26T13:00:00Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "6489457c091e25e1",
+    "title": "Farmers seek new generation to pass on agriculture businesses",
+    "source_title": "Farmers seek new generation to pass on agriculture businesses",
+    "source_url": "https://www.cbsnews.com/video/farmers-seek-new-generation-to-pass-on-agriculture-businesses/",
+    "canonical_source_url": "https://www.cbsnews.com/video/farmers-seek-new-generation-to-pass-on-agriculture-businesses",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T16:35:29Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "Land-link programs help experienced farmers and landowners find young farmers who want to take over or learn the agriculture business. Ian Lee reports.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "6168db8fc54a979f",
+    "title": "Hospital food has an unsavory reputation. Chefs at this children's hospital want to change that.",
+    "source_title": "Hospital food has an unsavory reputation. Chefs at this children's hospital want to change that.",
+    "source_url": "https://www.cbsnews.com/video/hospital-food-has-an-unsavory-reputation-chefs-at-this-childrens-hospital-want-to-change-that/",
+    "canonical_source_url": "https://www.cbsnews.com/video/hospital-food-has-an-unsavory-reputation-chefs-at-this-childrens-hospital-want-to-change-that",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T16:21:17Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "The kitchen team at Intermountain Health Primary Children's Hospital in Utah is working to serve young patients nutritious and delicious options in hopes of improving some of their hardest days.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "62e4eab8b8270857",
+    "title": "The biggest headlines from 2026",
+    "source_title": "The biggest headlines from 2026",
+    "source_url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
+    "canonical_source_url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T16:07:13Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "Bradley Blackburn reflects on the biggest news stories that defined 2026.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "d7c954304bc06ce6",
+    "title": "Travel disruptions continue amid wet, stormy weather",
+    "source_title": "Travel disruptions continue amid wet, stormy weather",
+    "source_url": "https://www.cbsnews.com/video/travel-disruptions-continue-amid-wet-stormy-weather/",
+    "canonical_source_url": "https://www.cbsnews.com/video/travel-disruptions-continue-amid-wet-stormy-weather",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T15:33:42Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "Weather woes continue for many travelers as some parts of the U.S. deal with storms, snow and flooding. Ash-har Quraishi reports, plus Tony Sadiku has the forecast.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "1dbf0a931e4b5c4e",
+    "title": "12/26: CBS Saturday Morning",
+    "source_title": "12/26: CBS Saturday Morning",
+    "source_url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+    "canonical_source_url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T14:00:00Z",
+    "fetched_at": "2026-12-26T18:50:28Z",
+    "rss_summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
+    "status": "pending",
+    "article_type": "news"
   }
 ]
