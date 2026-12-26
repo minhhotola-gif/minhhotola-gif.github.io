@@ -1,15 +1,15 @@
 {
   "news_briefs": {
-    "checked_at": "2026-12-26T05:48:24Z",
-    "published": 0,
+    "checked_at": "2026-12-26T12:57:37Z",
+    "published": 2,
     "gemini": {
-      "ok": 1,
+      "ok": 5,
       "failed": 0,
       "last_error": ""
     }
   },
   "guides": {
-    "checked_at": "2026-12-26T05:54:45Z",
+    "checked_at": "2026-12-26T13:03:22Z",
     "published": 1,
     "gemini": {
       "ok": 2,

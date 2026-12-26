@@ -1,5 +1,16 @@
 [
   {
+    "slug": "what-size-power-station-do-you-need-for-a-home-blackout-be8190",
+    "title": "What Size Power Station Do You Need for a Home Blackout?",
+    "summary": "Determine the backup power you need for outages by calculating running times for essentials like refrigerators and medical devices based on federal safety guidelines.",
+    "url": "/articles/what-size-power-station-do-you-need-for-a-home-blackout-be8190/",
+    "category": "home-energy-prep",
+    "image": "",
+    "published_at": "2026-12-26T12:57:38Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
     "slug": "protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6",
     "title": "Protecting Your Household From Mail Theft and Identity Fraud",
     "summary": "Learn practical steps to safeguard your household against mail theft, implement credit freezes, and deter identity fraud using official guidelines.",
@@ -9,6 +20,28 @@
     "published_at": "2026-12-26T05:48:28Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
+  },
+  {
+    "slug": "holiday-spending-rises-amid-record-u-s-credit-card-debt-26c0e4",
+    "title": "Holiday Spending Rises Amid Record U.S. Credit Card Debt",
+    "summary": "Holiday shoppers increased spending by at least 5% as U.S. credit card balances reached nearly $1.3 trillion.",
+    "url": "/articles/holiday-spending-rises-amid-record-u-s-credit-card-debt-26c0e4/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-26T00:46:14Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
+    "slug": "louisiana-road-crashes-surge-3-000-near-meta-site-bfdd36",
+    "title": "Louisiana Road Crashes Surge 3,000% Near Meta Site",
+    "summary": "Crashes on roads surrounding a Meta data center in north Louisiana have surged by 3,000% since construction began.",
+    "url": "/articles/louisiana-road-crashes-surge-3-000-near-meta-site-bfdd36/",
+    "category": "money-economy",
+    "image": "/assets/images/dd2285edbbd0.jpg",
+    "published_at": "2026-12-26T00:01:13Z",
+    "source_name": "NPR Business",
+    "article_type": "news"
   },
   {
     "slug": "faith-leaders-warn-against-ai-personhood-f5fa2a",
@@ -115,7 +148,7 @@
     "summary": "The CDC has announced a plan to restore measles elimination status in the United States amidst a virus resurgence.",
     "url": "/articles/cdc-unveils-new-plan-against-measles-resurgence-ba7082/",
     "category": "health-wellness",
-    "image": "",
+    "image": "/assets/images/0d19e051f5ba.jpg",
     "published_at": "2026-12-23T09:41:55Z",
     "source_name": "NPR Health",
     "article_type": "news"
@@ -514,39 +547,6 @@
     "image": "/assets/images/03df926a43d2.jpg",
     "published_at": "2026-12-14T21:38:06Z",
     "source_name": "Ars Technica",
-    "article_type": "news"
-  },
-  {
-    "slug": "sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601",
-    "title": "Cosmic Ray Neutron Sensors Measure Soil Moisture",
-    "summary": "An emerging technology using cosmic ray neutron sensors measures soil moisture to aid wildfire recovery and crop management.",
-    "url": "/articles/sci-fi-tech-becomes-reality-how-cosmic-sensors-are-tracking--84a601/",
-    "category": "health-wellness",
-    "image": "/assets/images/c2e2bfedb79e.jpg",
-    "published_at": "2026-12-14T14:33:06Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd",
-    "title": "Family of Skier Killed in Avalanche Says Guides Ignored Warnings",
-    "summary": "The family of a skier killed in the nation's deadliest avalanche in nearly half a century claims guides ignored warnings.",
-    "url": "/articles/ski-guide-negligence-claimed-in-historic-california-avalanch-513fcd/",
-    "category": "us-daily",
-    "image": "/assets/images/09dab8baf466.jpg",
-    "published_at": "2026-12-14T13:54:14Z",
-    "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "new-material-could-cut-your-home-computer-s-energy-use-and-l-689602",
-    "title": "Tiny Niobium Phosphide Wires Outperform Copper in Chips",
-    "summary": "Stanford researchers find that niobium phosphide conducts electricity better as it shrinks, outperforming copper.",
-    "url": "/articles/new-material-could-cut-your-home-computer-s-energy-use-and-l-689602/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/f599fccfd5ef.jpg",
-    "published_at": "2026-12-14T11:31:17Z",
-    "source_name": "ScienceDaily Energy Tech",
     "article_type": "news"
   }
 ]
