@@ -1,5 +1,27 @@
 [
   {
+    "slug": "cbs-news-us-honors-notable-figures-lost-in-2026-08d68a",
+    "title": "CBS News US Honors Notable Figures Lost in 2026",
+    "summary": "CBS News US looks back at newsworthy men and women who passed away in 2026.",
+    "url": "/articles/cbs-news-us-honors-notable-figures-lost-in-2026-08d68a/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-27T15:46:15Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
+    "slug": "face-the-nation-reviews-2026-and-looks-to-2027-bb64c5",
+    "title": "Face The Nation Reviews 2026 and Looks to 2027",
+    "summary": "CBS News US discusses major 2026 news stories, 2027 predictions, and AI security threats.",
+    "url": "/articles/face-the-nation-reviews-2026-and-looks-to-2027-bb64c5/",
+    "category": "us-daily",
+    "image": "/assets/images/90a623534198.jpg",
+    "published_at": "2026-12-27T15:30:00Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
     "slug": "build-a-72-hour-emergency-kit-water-food-light-and-radio-bea81c",
     "title": "Build a 72-Hour Emergency Kit: Water, Food, Light, and Radio",
     "summary": "Learn how to build a 72-hour emergency kit based on federal guidelines. Covers required water per person, non-perishable food, and NOAA weather radios.",
@@ -526,27 +548,5 @@
     "published_at": "2026-12-16T05:55:39Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
-  },
-  {
-    "slug": "actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495",
-    "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
-    "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield following a previous dismissal.",
-    "url": "/articles/actor-timothy-busfield-faces-refiled-child-sexual-abuse-char-f62495/",
-    "category": "us-daily",
-    "image": "/assets/images/e5f673d2a96b.jpg",
-    "published_at": "2026-12-16T05:02:25Z",
-    "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a",
-    "title": "New York Fed President Williams Cites AI and Rate Hikes",
-    "summary": "New York Fed President Williams points to further rate hikes and the impact of artificial intelligence while inflation drifts lower.",
-    "url": "/articles/new-york-fed-chief-williams-hints-at-further-rate-hikes-driv-def00a/",
-    "category": "money-economy",
-    "image": "/assets/images/95966ae5903f.jpg",
-    "published_at": "2026-12-15T20:34:26Z",
-    "source_name": "CNBC Finance",
-    "article_type": "news"
   }
 ]
