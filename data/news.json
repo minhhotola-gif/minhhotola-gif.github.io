@@ -1,11 +1,44 @@
 [
   {
+    "slug": "build-a-72-hour-emergency-kit-water-food-light-and-radio-bea81c",
+    "title": "Build a 72-Hour Emergency Kit: Water, Food, Light, and Radio",
+    "summary": "Learn how to build a 72-hour emergency kit based on federal guidelines. Covers required water per person, non-perishable food, and NOAA weather radios.",
+    "url": "/articles/build-a-72-hour-emergency-kit-water-food-light-and-radio-bea81c/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/a813b193d2c7.jpg",
+    "published_at": "2026-12-27T13:09:09Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
+    "slug": "dementia-psychiatric-crisis-and-healthcare-unpreparedness-157cc4",
+    "title": "Dementia Psychiatric Crisis and Healthcare Unpreparedness",
+    "summary": "According to NPR News, dementia can cause psychiatric symptoms that endanger patients, and healthcare systems are unprepared.",
+    "url": "/articles/dementia-psychiatric-crisis-and-healthcare-unpreparedness-157cc4/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-27T12:00:00Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
+    "slug": "sign-up-for-a-five-day-guide-to-building-strength-bb3617",
+    "title": "Sign Up For A Five-Day Guide To Building Strength",
+    "summary": "NPR News offers a five-day guide covering the essentials of gaining muscle and strength.",
+    "url": "/articles/sign-up-for-a-five-day-guide-to-building-strength-bb3617/",
+    "category": "us-daily",
+    "image": "/assets/images/0d1bd054bf93.jpg",
+    "published_at": "2026-12-27T10:01:00Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
     "slug": "portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4",
     "title": "Portable Generator Safety Guide: Preventing Carbon Monoxide Poisoning",
     "summary": "Learn essential portable generator safety practices, proper outdoor placement rules, and how to avoid deadly carbon monoxide poisoning during outages.",
     "url": "/articles/portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4/",
     "category": "home-energy-prep",
-    "image": "",
+    "image": "/assets/images/51f0f39d1ca9.jpg",
     "published_at": "2026-12-27T05:39:20Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
@@ -514,39 +547,6 @@
     "image": "/assets/images/95966ae5903f.jpg",
     "published_at": "2026-12-15T20:34:26Z",
     "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940",
-    "title": "What Is a Copilot+ PC, and Do You Need an NPU Laptop?",
-    "summary": "Understand Copilot+ PC requirements, NPU hardware standards, and exclusive Windows 11 AI features to decide if you need an AI laptop.",
-    "url": "/articles/local-ai-pcs-vs-cloud-subscriptions-evaluating-hardware-upgr-791940/",
-    "category": "tech-ai",
-    "image": "/assets/images/c5ab24cc97e6.jpg",
-    "published_at": "2026-12-15T11:25:43Z",
-    "source_name": "BrightLife Wire Guides",
-    "article_type": "evergreen_seo"
-  },
-  {
-    "slug": "restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9",
-    "title": "Banned Nvidia Chips Power Chinese Defense Projects",
-    "summary": "According to CBS News US, banned Nvidia chips are now powering several national defense projects in China.",
-    "url": "/articles/restricted-nvidia-ai-processors-fuel-chinese-defense-project-7526c9/",
-    "category": "us-daily",
-    "image": "/assets/images/661bb34ccf5f.jpg",
-    "published_at": "2026-12-15T11:14:05Z",
-    "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea",
-    "title": "Microsoft President Discusses AI Risks",
-    "summary": "According to NPR Technology, NPR's Steve Inskeep asks Microsoft President Brad Smith about his warning of AI risks.",
-    "url": "/articles/microsoft-president-brad-smith-addresses-growing-warnings-ov-7d3aea/",
-    "category": "tech-ai",
-    "image": "/assets/images/63f97712e52c.jpg",
-    "published_at": "2026-12-15T09:15:01Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]
