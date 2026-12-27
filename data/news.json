@@ -1,11 +1,22 @@
 [
   {
+    "slug": "portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4",
+    "title": "Portable Generator Safety Guide: Preventing Carbon Monoxide Poisoning",
+    "summary": "Learn essential portable generator safety practices, proper outdoor placement rules, and how to avoid deadly carbon monoxide poisoning during outages.",
+    "url": "/articles/portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4/",
+    "category": "home-energy-prep",
+    "image": "",
+    "published_at": "2026-12-27T05:39:20Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
     "slug": "mideast-updates-gaza-yemen-and-lebanon-195039",
     "title": "Mideast Updates: Gaza, Yemen, and Lebanon",
     "summary": "NPR News reports Israeli fire kills at least four in Gaza, strikes kill six in Yemen, and Hezbollah resumes protests in Beirut.",
     "url": "/articles/mideast-updates-gaza-yemen-and-lebanon-195039/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/2760cb08d2b4.jpg",
     "published_at": "2026-12-26T17:13:16Z",
     "source_name": "NPR News",
     "article_type": "news"
@@ -16,7 +27,7 @@
     "summary": "How to size a power station for a blackout, with a worked example: about 2,250 Wh runs a fridge, router, lights and charging for a day.",
     "url": "/articles/what-size-power-station-do-you-need-for-a-home-blackout-be8190/",
     "category": "home-energy-prep",
-    "image": "",
+    "image": "/assets/images/603e1c256180.jpg",
     "published_at": "2026-12-26T12:57:38Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
@@ -536,17 +547,6 @@
     "image": "/assets/images/63f97712e52c.jpg",
     "published_at": "2026-12-15T09:15:01Z",
     "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b",
-    "title": "China's Economy Shows Weakness in November",
-    "summary": "China's investment slump continued in November as key economic indicators fell short of expectations.",
-    "url": "/articles/china-s-persistent-economic-slowdown-reflects-global-manufac-44d24b/",
-    "category": "money-economy",
-    "image": "/assets/images/a8e5035bcf93.jpg",
-    "published_at": "2026-12-15T03:30:00Z",
-    "source_name": "CNBC Finance",
     "article_type": "news"
   }
 ]

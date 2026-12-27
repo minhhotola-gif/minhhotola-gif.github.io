@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:47:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:46:21 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Portable Generator Safety Guide: Preventing Carbon Monoxide Poisoning</title>
+      <link>https://brightlifewire.live/articles/portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4/</guid>
+      <description>Learn essential portable generator safety practices, proper outdoor placement rules, and how to avoid deadly carbon monoxide poisoning during outages.</description>
+      <pubDate>Sun, 27 Dec 2026 05:39:20 +0000</pubDate>
+      <dc:creator>BrightLife Wire Guides</dc:creator>
+      <category>Home Energy &amp; Prep</category>
+    </item>
     <item>
       <title>Mideast Updates: Gaza, Yemen, and Lebanon</title>
       <link>https://brightlifewire.live/articles/mideast-updates-gaza-yemen-and-lebanon-195039/</link>
@@ -15,6 +24,8 @@
       <pubDate>Sat, 26 Dec 2026 17:13:16 +0000</pubDate>
       <dc:creator>NPR News</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/2760cb08d2b4.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/2760cb08d2b4.jpg" length="155403" type="image/jpeg" />
     </item>
     <item>
       <title>What Size Power Station Do You Need for a Home Blackout?</title>
@@ -24,6 +35,8 @@
       <pubDate>Sat, 26 Dec 2026 12:57:38 +0000</pubDate>
       <dc:creator>BrightLife Wire Guides</dc:creator>
       <category>Home Energy &amp; Prep</category>
+      <media:content url="https://brightlifewire.live/assets/images/603e1c256180.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/603e1c256180.jpg" length="155696" type="image/jpeg" />
     </item>
     <item>
       <title>Protecting Your Household From Mail Theft and Identity Fraud</title>
@@ -317,17 +330,6 @@
       <category>Tech &amp; AI</category>
       <media:content url="https://brightlifewire.live/assets/images/9e187324500a.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/9e187324500a.jpg" length="97857" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Justice Department Plans Legal Challenge to Epstein Files Bill</title>
-      <link>https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/</guid>
-      <description>Attorney General Todd Blanche announced that the Justice Department will challenge new legislation forcing the release of Epstein files in court.</description>
-      <pubDate>Thu, 17 Dec 2026 18:51:16 +0000</pubDate>
-      <dc:creator>CBS News US</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/0bb169d9fb3a.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/0bb169d9fb3a.jpg" length="203735" type="image/jpeg" />
     </item>
   </channel>
 </rss>

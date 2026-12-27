@@ -10642,7 +10642,13 @@
     "written_at": "2026-12-26T12:57:38Z",
     "guide_run_date": "2026-12-26",
     "status": "published",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/603e1c256180.jpg",
+    "image_size_bytes": 155696,
+    "image_credit_author": "P1898",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:BLUETTI_2026-08-12.jpg",
+    "image_license": "by"
   },
   {
     "id": "195039d58c2c27f9",
@@ -10669,7 +10675,13 @@
     "slug": "mideast-updates-gaza-yemen-and-lebanon-195039",
     "url": "/articles/mideast-updates-gaza-yemen-and-lebanon-195039/",
     "written_at": "2026-12-26T18:50:30Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/2760cb08d2b4.jpg",
+    "image_size_bytes": 155403,
+    "image_credit_author": "Tasnim News Agency",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:6_December_2026_Lebanese_Protests.jpg",
+    "image_license": "by"
   },
   {
     "id": "847b9fa40f06325c",
@@ -10796,5 +10808,123 @@
     "rss_summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "9d172b49c1aac7ab",
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "source_title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "source_url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "canonical_source_url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-27T04:25:20Z",
+    "fetched_at": "2026-12-27T05:39:06Z",
+    "rss_summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1,
+    "last_guard_reasons": [
+      "Prime Minister Gadi Eisenkot's government - Gadi Eisenkot is not the Prime Minister in the source"
+    ]
+  },
+  {
+    "id": "46abe5bae504daa3",
+    "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+    "source_title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+    "source_url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+    "canonical_source_url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-27T03:58:14Z",
+    "fetched_at": "2026-12-27T05:39:06Z",
+    "rss_summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a5bd56f0429921c2",
+    "title": "U.S. lawmakers warn Trump against military action in Cuba",
+    "source_title": "U.S. lawmakers warn Trump against military action in Cuba",
+    "source_url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+    "canonical_source_url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-27T03:04:37Z",
+    "fetched_at": "2026-12-27T05:39:06Z",
+    "rss_summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "f4506212f3748925",
+    "title": "Pending closure of New York City's Plaza Hotel raises questions",
+    "source_title": "Pending closure of New York City's Plaza Hotel raises questions",
+    "source_url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
+    "canonical_source_url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-27T02:50:00Z",
+    "fetched_at": "2026-12-27T05:39:06Z",
+    "rss_summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "29ffc152739694e4",
+    "title": "12/26: CBS Weekend News",
+    "source_title": "12/26: CBS Weekend News",
+    "source_url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+    "canonical_source_url": "https://www.cbsnews.com/video/122626-cbs-weekend-news",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-26T23:30:00Z",
+    "fetched_at": "2026-12-27T05:39:06Z",
+    "rss_summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "baddf4304a3157be",
+    "seed_topic_id": "home-energy-prep-5",
+    "slug": "portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4",
+    "url": "/articles/portable-generator-safety-guide-preventing-carbon-monoxide-p-baddf4/",
+    "title": "Portable Generator Safety Guide: Preventing Carbon Monoxide Poisoning",
+    "summary": "Learn essential portable generator safety practices, proper outdoor placement rules, and how to avoid deadly carbon monoxide poisoning during outages.",
+    "body_html": "<p>Using a portable generator can help restore electricity during a power outage, but these machines produce carbon monoxide (CO), a colorless, odorless gas that can kill without warning. To protect your household, you must always operate a generator strictly outdoors and keep it at a safe distance from your living space, windows, doors, and attached garages. Because breathing in high levels of CO can cause sudden illness, unconsciousness, or death before symptoms are even noticed, following rigorous safety measures is critical whenever alternative power sources are deployed.</p><h2>Proper Placement and Distance Requirements</h2><p>Positioning your generator correctly is the single most important step in preventing toxic fumes from entering your home. According to guidance provided by the Centers for Disease Control and Prevention and Ready.gov, you must always operate a generator outdoors and at least 20 feet away from any windows, doors, and vents. Ready.gov notes that generators and fuel should always be kept outdoors and at least 20 feet away from windows, doors, and attached garages. Never run a generator, pressure washer, or any gasoline-powered engine inside an enclosed or partially enclosed structure—such as your home, garage, basement, crawlspace, or camper—even if doors and windows are open, unless the equipment is professionally installed and vented.</p><h2>Managing Extension Cords and Power Connections</h2><p>To maintain the necessary clearance between your home and the running machine, use an extension cord that is more than 20 feet long, as advised by the Centers for Disease Control and Prevention, to keep the generator at a safe distance. Ready.gov specifies that you should always connect your generator to appliances using heavy-duty extension cords. Additionally, you must keep the generator dry and protected from rain or flooding. Touching a wet generator or devices connected to it can cause a severe electrical shock.</p><h2>Refueling and Maintenance Safety</h2><p>Handling fuel safely prevents accidental fires and severe injuries. Ready.gov instructs that you must always let the generator cool down entirely before refueling. If fuel is spilled onto hot engine parts, it can easily ignite. Furthermore, always follow the manufacturer's instructions carefully for the operation and upkeep of your specific machine.</p><h2>Carbon Monoxide Detectors and Emergency Response</h2><p>Because carbon monoxide is completely invisible and odorless, specialized detectors are your primary line of defense. The Centers for Disease Control and Prevention and Ready.gov recommend installing battery-powered or battery-backup carbon monoxide detectors in central locations on every level of your home, particularly near every sleeping area. The Centers for Disease Control and Prevention suggests checking your CO detector batteries when you change the time on your clocks each spring and fall. If anyone in your home shows signs of carbon monoxide poisoning—such as headache, dizziness, weakness, nausea, vomiting, chest pain, or confusion—call 911 or your local Poison Control Center at 1-800-222-1222 right away, as noted by the Centers for Disease Control and Prevention.</p><h2>Checklist</h2><ul><li>Operate your generator exclusively outdoors, never inside a home, basement, garage, or enclosed structure.</li><li>Maintain a distance of more than 20 feet between the generator and all windows, doors, vents, and attached garages.</li><li>Use a heavy-duty extension cord that is longer than 20 feet.</li><li>Install battery-operated or battery-backup carbon monoxide detectors on every level of your home, near sleeping areas.</li><li>Keep the generator dry and protected from rain or flooding.</li><li>Allow the engine to cool completely before attempting to refuel.</li></ul>",
+    "body": "Using a portable generator can help restore electricity during a power outage, but these machines produce carbon monoxide (CO), a colorless, odorless gas that can kill without warning. To protect your household, you must always operate a generator strictly outdoors and keep it at a safe distance from your living space, windows, doors, and attached garages. Because breathing in high levels of CO can cause sudden illness, unconsciousness, or death before symptoms are even noticed, following rigorous safety measures is critical whenever alternative power sources are deployed. Proper Placement and Distance Requirements Positioning your generator correctly is the single most important step in preventing toxic fumes from entering your home. According to guidance provided by the Centers for Disease Control and Prevention and Ready.gov, you must always operate a generator outdoors and at least 20 feet away from any windows, doors, and vents. Ready.gov notes that generators and fuel should always be kept outdoors and at least 20 feet away from windows, doors, and attached garages. Never run a generator, pressure washer, or any gasoline-powered engine inside an enclosed or partially enclosed structure—such as your home, garage, basement, crawlspace, or camper—even if doors and windows are open, unless the equipment is professionally installed and vented. Managing Extension Cords and Power Connections To maintain the necessary clearance between your home and the running machine, use an extension cord that is more than 20 feet long, as advised by the Centers for Disease Control and Prevention, to keep the generator at a safe distance. Ready.gov specifies that you should always connect your generator to appliances using heavy-duty extension cords. Additionally, you must keep the generator dry and protected from rain or flooding. Touching a wet generator or devices connected to it can cause a severe electrical shock. Refueling and Maintenance Safety Handling fuel safely prevents accidental fires and severe injuries. Ready.gov instructs that you must always let the generator cool down entirely before refueling. If fuel is spilled onto hot engine parts, it can easily ignite. Furthermore, always follow the manufacturer's instructions carefully for the operation and upkeep of your specific machine. Carbon Monoxide Detectors and Emergency Response Because carbon monoxide is completely invisible and odorless, specialized detectors are your primary line of defense. The Centers for Disease Control and Prevention and Ready.gov recommend installing battery-powered or battery-backup carbon monoxide detectors in central locations on every level of your home, particularly near every sleeping area. The Centers for Disease Control and Prevention suggests checking your CO detector batteries when you change the time on your clocks each spring and fall. If anyone in your home shows signs of carbon monoxide poisoning—such as headache, dizziness, weakness, nausea, vomiting, chest pain, or confusion—call 911 or your local Poison Control Center at 1-800-222-1222 right away, as noted by the Centers for Disease Control and Prevention. Checklist Operate your generator exclusively outdoors, never inside a home, basement, garage, or enclosed structure. Maintain a distance of more than 20 feet between the generator and all windows, doors, vents, and attached garages. Use a heavy-duty extension cord that is longer than 20 feet. Install battery-operated or battery-backup carbon monoxide detectors on every level of your home, near sleeping areas. Keep the generator dry and protected from rain or flooding. Allow the engine to cool completely before attempting to refuel.",
+    "key_takeaways": [
+      "Always run portable generators outdoors and more than 20 feet away from windows, doors, vents, and attached garages.",
+      "Never operate a gasoline-powered engine inside a home, garage, or basement, even if doors and windows are open.",
+      "Install battery-operated or battery-backup carbon monoxide detectors on every level of your home and near sleeping areas."
+    ],
+    "tags": [
+      "generator safety",
+      "carbon monoxide poisoning",
+      "power outage safety",
+      "emergency preparedness"
+    ],
+    "category": "home-energy-prep",
+    "source_name": "BrightLife Wire Guides",
+    "source_url": "",
+    "sources": [
+      {
+        "name": "CDC: Carbon Monoxide Poisoning Basics",
+        "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+      },
+      {
+        "name": "CDC: Protect Yourself During a Power Outage",
+        "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+      },
+      {
+        "name": "Ready.gov: Power Outages",
+        "url": "https://www.ready.gov/power-outages"
+      }
+    ],
+    "article_type": "evergreen_seo",
+    "published_at": "2026-12-27T05:39:20Z",
+    "written_at": "2026-12-27T05:39:20Z",
+    "guide_run_date": "2026-12-27",
+    "status": "published",
+    "needs_image": true
   }
 ]
