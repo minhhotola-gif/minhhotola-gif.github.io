@@ -9799,5 +9799,47 @@
     "rss_summary": "The suspect allegedly stabbed and killed a woman and three children and then tried to kill himself, police said. Two other children were wounded.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "66abf089fa6ed3b4",
+    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "source_title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "source_url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "canonical_source_url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-27T21:12:10Z",
+    "fetched_at": "2026-12-27T23:48:23Z",
+    "rss_summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "0139c8b9b1b8fff2",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "source_title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "source_url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "canonical_source_url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2026-12-27T19:07:38Z",
+    "fetched_at": "2026-12-27T23:48:23Z",
+    "rss_summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "6e4d7e0c7037a50a",
+    "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+    "source_title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+    "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+    "canonical_source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-27T22:43:01Z",
+    "fetched_at": "2026-12-27T23:48:23Z",
+    "rss_summary": "The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.",
+    "status": "pending",
+    "article_type": "news"
   }
 ]
