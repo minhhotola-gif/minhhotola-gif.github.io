@@ -40,7 +40,7 @@ FALSE_EXPERIENCE_RE = re.compile(
     r"in our (?:tests?|testing|lab|experience)|our (?:reporters?|experts?|testers?))\b",
     re.IGNORECASE,
 )
-_FIGURE_RE = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?(?:%|percent\b)", re.IGNORECASE)
+_FIGURE_RE = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?(?:%|percent\b)|\d{1,3}(?:,\d{3})+", re.IGNORECASE)
 _NUMBER_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
 
 _NAME_RE = re.compile(r"\b[A-Z][\w-]*(?: [A-Z][\w-]*)+")

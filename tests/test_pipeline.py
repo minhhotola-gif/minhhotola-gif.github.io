@@ -81,6 +81,10 @@ class GuardTest(unittest.TestCase):
         found = editorial_guard.unsupported_figures(body, "insured to $250,000", money_and_percent_only=True)
         self.assertEqual(found, ["20 percent"])
 
+    def test_flags_large_counts_in_guides(self) -> None:
+        missing = editorial_guard.unsupported_figures("About 9,300 arrests", "almost 9,000 suspects", money_and_percent_only=True)
+        self.assertEqual(missing, ["9,300"])
+
     def test_rejects_claimed_experience(self) -> None:
         article = {"title": "A long enough title", "body_html": "<p>As a consumer journalist I look.</p><p>More.</p>"}
         ok, reasons = editorial_guard.validate_article(article, min_words=1, require_attribution=False)
