@@ -1,0 +1,31 @@
+name: Show guide source text
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic_id:
+        description: "Topic id from config/site_config.json"
+        required: true
+      pattern:
+        description: "Regular expression; only matching sentences are printed"
+        required: false
+        default: "[0-9]"
+
+permissions:
+  contents: read
+
+jobs:
+  show-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - name: Print matching sentences
+        env:
+          TOPIC_ID: ${{ inputs.topic_id }}
+          PATTERN: ${{ inputs.pattern }}
+        run: python scripts/show_source.py
