@@ -9,12 +9,12 @@
     }
   },
   "guides": {
-    "checked_at": "2026-12-27T13:12:12Z",
-    "published": 1,
+    "checked_at": "2026-12-28T06:28:51Z",
+    "published": 0,
     "gemini": {
-      "ok": 2,
-      "failed": 0,
-      "last_error": ""
+      "ok": 5,
+      "failed": 3,
+      "last_error": "stopped after too much time lost to failed calls"
     }
   }
 }
