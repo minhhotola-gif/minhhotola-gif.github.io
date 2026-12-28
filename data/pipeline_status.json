@@ -1,6 +1,6 @@
 {
   "news_briefs": {
-    "checked_at": "2026-12-27T18:51:26Z",
+    "checked_at": "2026-12-28T18:59:08Z",
     "published": 2,
     "gemini": {
       "ok": 4,
@@ -9,12 +9,12 @@
     }
   },
   "guides": {
-    "checked_at": "2026-12-28T06:28:51Z",
-    "published": 0,
+    "checked_at": "2026-12-28T19:02:25Z",
+    "published": 1,
     "gemini": {
-      "ok": 5,
-      "failed": 3,
-      "last_error": "stopped after too much time lost to failed calls"
+      "ok": 2,
+      "failed": 0,
+      "last_error": ""
     }
   }
 }

@@ -1,5 +1,38 @@
 [
   {
+    "slug": "real-id-and-tsa-precheck-what-you-need-before-you-fly-0859c9",
+    "title": "REAL ID and TSA PreCheck: What You Need Before You Fly",
+    "summary": "Learn everything US travelers need regarding REAL ID requirements, domestic flight identification, and navigating TSA PreCheck before boarding.",
+    "url": "/articles/real-id-and-tsa-precheck-what-you-need-before-you-fly-0859c9/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-28T18:59:09Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
+    "slug": "cnbc-finance-outlines-turbulent-2026-financial-markets-e815a6",
+    "title": "CNBC Finance Outlines Turbulent 2026 Financial Markets",
+    "summary": "CNBC Finance details how AI trades, oil disruptions, and monetary policy shaped a turbulent 2026 financial year.",
+    "url": "/articles/cnbc-finance-outlines-turbulent-2026-financial-markets-e815a6/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-28T17:31:11Z",
+    "source_name": "CNBC Finance",
+    "article_type": "news"
+  },
+  {
+    "slug": "singapore-charges-megaspeed-over-nvidia-ai-chips-f2395d",
+    "title": "Singapore Charges Megaspeed Over Nvidia AI Chips",
+    "summary": "Megaspeed International faces charges in Singapore for alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+    "url": "/articles/singapore-charges-megaspeed-over-nvidia-ai-chips-f2395d/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2026-12-28T06:31:56Z",
+    "source_name": "NPR Technology",
+    "article_type": "news"
+  },
+  {
     "slug": "cbs-news-us-honors-notable-figures-lost-in-2026-08d68a",
     "title": "CBS News US Honors Notable Figures Lost in 2026",
     "summary": "CBS News US looks back at newsworthy men and women who passed away in 2026.",
@@ -515,38 +548,5 @@
     "published_at": "2026-12-16T23:19:17Z",
     "source_name": "NPR Technology",
     "article_type": "news"
-  },
-  {
-    "slug": "state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db",
-    "title": "State Dept. Cable Warns of Nvidia Chip Diversion",
-    "summary": "A State Dept. cable warns that at least $1.2 billion of Nvidia chips and hardware were diverted to China.",
-    "url": "/articles/state-department-cable-flags-massive-nvidia-chip-diversion-a-fba2db/",
-    "category": "us-daily",
-    "image": "/assets/images/9dbb9a760d24.jpg",
-    "published_at": "2026-12-16T23:18:44Z",
-    "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e",
-    "title": "NPR Technology Launches New Podcast Machine Gods",
-    "summary": "Hosts Kevin Roose and Casey Newton unpack not-so-serious tech stories in the new NPR podcast Machine Gods.",
-    "url": "/articles/unpacking-the-quirky-side-of-silicon-valley-with-kevin-roose-445c9e/",
-    "category": "tech-ai",
-    "image": "/assets/images/8e35183647a9.jpg",
-    "published_at": "2026-12-16T22:54:00Z",
-    "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f",
-    "title": "High-Yield Savings vs T-Bills: Safety, Taxes and Access",
-    "summary": "Compare high-yield savings accounts and Treasury bills regarding FDIC insurance, state tax exemptions, safety, and fund accessibility.",
-    "url": "/articles/high-yield-savings-accounts-vs-treasury-bills-where-us-saver-d2e52f/",
-    "category": "money-economy",
-    "image": "/assets/images/1f34653b1a0c.jpg",
-    "published_at": "2026-12-16T05:55:39Z",
-    "source_name": "BrightLife Wire Guides",
-    "article_type": "evergreen_seo"
   }
 ]
