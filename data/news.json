@@ -1,5 +1,27 @@
 [
   {
+    "slug": "winter-car-emergency-kit-and-driving-safety-guide-f68c3c",
+    "title": "Winter Car Emergency Kit and Driving Safety Guide",
+    "summary": "Build an emergency car kit and prepare your vehicle for winter hazards using official safety guidelines and driving checklists from Ready.gov.",
+    "url": "/articles/winter-car-emergency-kit-and-driving-safety-guide-f68c3c/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-29T21:11:35Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
+    "slug": "astronauts-complete-spacewalk-to-repair-iss-cooling-system-c7fad5",
+    "title": "Astronauts Complete Spacewalk to Repair ISS Cooling System",
+    "summary": "Astronauts Joshua Kutryk and Anil Menon successfully completed a spacewalk to replace a faulty pump on the International Space Station.",
+    "url": "/articles/astronauts-complete-spacewalk-to-repair-iss-cooling-system-c7fad5/",
+    "category": "us-daily",
+    "image": "/assets/images/abd245e95343.jpg",
+    "published_at": "2026-12-29T20:40:14Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
     "slug": "how-much-sleep-adults-need-and-what-actually-helps-52726b",
     "title": "How Much Sleep Adults Need and What Actually Helps",
     "summary": "Learn how much sleep adults need by age according to federal health agencies, discover healthy sleep habits, and find a better sleep checklist.",
@@ -11,12 +33,23 @@
     "article_type": "evergreen_seo"
   },
   {
+    "slug": "study-examines-impact-of-ice-raids-on-healthcare-providers-7359ad",
+    "title": "Study Examines Impact of ICE Raids on Healthcare Providers",
+    "summary": "A new study reveals that ICE raids disrupt immigrant healthcare and cause distress for doctors who cannot keep patients safe.",
+    "url": "/articles/study-examines-impact-of-ice-raids-on-healthcare-providers-7359ad/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-29T09:44:39Z",
+    "source_name": "NPR Health",
+    "article_type": "news"
+  },
+  {
     "slug": "choosing-the-right-air-purifier-size-cadr-and-room-coverage--63b4fb",
     "title": "Choosing the Right Air Purifier Size: CADR and Room Coverage Guide",
     "summary": "Learn how to select the correct air purifier size using clean air delivery rate ratings and room dimensions for cleaner indoor air.",
     "url": "/articles/choosing-the-right-air-purifier-size-cadr-and-room-coverage--63b4fb/",
     "category": "health-wellness",
-    "image": "",
+    "image": "/assets/images/883849322364.jpg",
     "published_at": "2026-12-29T02:56:44Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
@@ -514,39 +547,6 @@
     "image": "/assets/images/2c6ee1ee0f78.jpg",
     "published_at": "2026-12-17T09:26:44Z",
     "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "american-life-expectancy-rebounds-completely-to-reach-histor-4949bf",
-    "title": "US Life Expectancy Reaches New All-Time High",
-    "summary": "According to NPR Health, the life expectancy of the average American has rebounded and reached an all-time high after falling during the COVID pandemic.",
-    "url": "/articles/american-life-expectancy-rebounds-completely-to-reach-histor-4949bf/",
-    "category": "health-wellness",
-    "image": "/assets/images/e45f63602b3f.jpg",
-    "published_at": "2026-12-17T09:24:27Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47",
-    "title": "How to Build a Household Budget Without Paying for an App",
-    "summary": "Learn how to build a reliable household budget, manage a zero based budget, and track your family cash flow plan without buying any apps.",
-    "url": "/articles/zero-based-budgeting-apps-vs-automated-bill-trackers-what-us-62da47/",
-    "category": "money-economy",
-    "image": "/assets/images/5cb16cd9760c.jpg",
-    "published_at": "2026-12-17T05:47:02Z",
-    "source_name": "BrightLife Wire Guides",
-    "article_type": "evergreen_seo"
-  },
-  {
-    "slug": "trump-blocks-epstein-files-release-with-late-night-veto-ecd00c",
-    "title": "Trump Vetoes Epstein Files Bill Before Midnight Deadline",
-    "summary": "President Trump vetoed legislation to release remaining Justice Department files on Jeffrey Epstein just before a midnight deadline.",
-    "url": "/articles/trump-blocks-epstein-files-release-with-late-night-veto-ecd00c/",
-    "category": "us-daily",
-    "image": "/assets/images/674582322e82.jpg",
-    "published_at": "2026-12-17T05:41:25Z",
-    "source_name": "CBS News US",
     "article_type": "news"
   }
 ]
