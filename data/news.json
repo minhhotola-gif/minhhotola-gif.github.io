@@ -1,5 +1,38 @@
 [
   {
+    "slug": "choosing-the-right-air-purifier-size-cadr-and-room-coverage--63b4fb",
+    "title": "Choosing the Right Air Purifier Size: CADR and Room Coverage Guide",
+    "summary": "Learn how to select the correct air purifier size using clean air delivery rate ratings and room dimensions for cleaner indoor air.",
+    "url": "/articles/choosing-the-right-air-purifier-size-cadr-and-room-coverage--63b4fb/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-29T02:56:44Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
+    "slug": "times-square-wishing-wall-brings-2027-dreams-to-confetti-208b78",
+    "title": "Times Square Wishing Wall Brings 2027 Dreams to Confetti",
+    "summary": "The Wishing Wall allows people anywhere to add hopes and dreams for 2027 to Times Square New Year's Eve confetti.",
+    "url": "/articles/times-square-wishing-wall-brings-2027-dreams-to-confetti-208b78/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-29T00:35:43Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
+    "slug": "new-blood-test-detects-alzheimer-s-disease-changes-5c9722",
+    "title": "New Blood Test Detects Alzheimer's Disease Changes",
+    "summary": "A new blood test can detect brain changes associated with Alzheimer's disease.",
+    "url": "/articles/new-blood-test-detects-alzheimer-s-disease-changes-5c9722/",
+    "category": "health-wellness",
+    "image": "/assets/images/a5461f301a85.jpg",
+    "published_at": "2026-12-28T22:04:32Z",
+    "source_name": "NPR Health",
+    "article_type": "news"
+  },
+  {
     "slug": "real-id-and-tsa-precheck-what-you-need-before-you-fly-0859c9",
     "title": "REAL ID and TSA PreCheck: What You Need Before You Fly",
     "summary": "Learn everything US travelers need regarding REAL ID requirements, domestic flight identification, and navigating TSA PreCheck before boarding.",
@@ -27,7 +60,7 @@
     "summary": "Megaspeed International faces charges in Singapore for alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
     "url": "/articles/singapore-charges-megaspeed-over-nvidia-ai-chips-f2395d/",
     "category": "tech-ai",
-    "image": "",
+    "image": "/assets/images/c25c8ecf55d1.jpg",
     "published_at": "2026-12-28T06:31:56Z",
     "source_name": "NPR Technology",
     "article_type": "news"
@@ -514,39 +547,6 @@
     "image": "/assets/images/58f08f0cb1bf.jpg",
     "published_at": "2026-12-17T05:07:40Z",
     "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2",
-    "title": "New Physics Trick Aims to Capture Missed Sunlight",
-    "summary": "Researchers use magnetic fields and electrical voltages to turn graphene into an effective light-harvesting material for solar energy.",
-    "url": "/articles/graphene-physics-trick-could-capture-untapped-infrared-solar-edeee2/",
-    "category": "home-energy-prep",
-    "image": "/assets/images/6d797f59b2fc.jpg",
-    "published_at": "2026-12-17T04:21:43Z",
-    "source_name": "ScienceDaily Energy Tech",
-    "article_type": "news"
-  },
-  {
-    "slug": "jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e",
-    "title": "Pirro Criticizes JPMorgan Chase and Capital One Over Trump Accounts",
-    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking customers over political and religious beliefs.",
-    "url": "/articles/jeanine-pirro-criticizes-major-banks-over-trump-debanking-cl-6fdc5e/",
-    "category": "money-economy",
-    "image": "/assets/images/ed2c507c437c.jpg",
-    "published_at": "2026-12-16T23:48:39Z",
-    "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8",
-    "title": "Google Settles FTC Charges for $1 Billion Over Privacy",
-    "summary": "Google reaches a record $1 billion FTC settlement over children's privacy law violations, allowing parents and schools to turn off AI in Search.",
-    "url": "/articles/google-agrees-to-record-1-billion-ftc-settlement-giving-fami-ecbba8/",
-    "category": "tech-ai",
-    "image": "/assets/images/ab4da2f670d6.jpg",
-    "published_at": "2026-12-16T23:19:17Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]
