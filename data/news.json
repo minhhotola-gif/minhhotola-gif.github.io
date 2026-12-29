@@ -1,5 +1,16 @@
 [
   {
+    "slug": "how-much-sleep-adults-need-and-what-actually-helps-52726b",
+    "title": "How Much Sleep Adults Need and What Actually Helps",
+    "summary": "Learn how much sleep adults need by age according to federal health agencies, discover healthy sleep habits, and find a better sleep checklist.",
+    "url": "/articles/how-much-sleep-adults-need-and-what-actually-helps-52726b/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-29T12:27:45Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
     "slug": "choosing-the-right-air-purifier-size-cadr-and-room-coverage--63b4fb",
     "title": "Choosing the Right Air Purifier Size: CADR and Room Coverage Guide",
     "summary": "Learn how to select the correct air purifier size using clean air delivery rate ratings and room dimensions for cleaner indoor air.",
@@ -16,7 +27,7 @@
     "summary": "The Wishing Wall allows people anywhere to add hopes and dreams for 2027 to Times Square New Year's Eve confetti.",
     "url": "/articles/times-square-wishing-wall-brings-2027-dreams-to-confetti-208b78/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/a9d29513edc2.jpg",
     "published_at": "2026-12-29T00:35:43Z",
     "source_name": "CBS News US",
     "article_type": "news"
@@ -38,7 +49,7 @@
     "summary": "Learn everything US travelers need regarding REAL ID requirements, domestic flight identification, and navigating TSA PreCheck before boarding.",
     "url": "/articles/real-id-and-tsa-precheck-what-you-need-before-you-fly-0859c9/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/1af294177071.jpg",
     "published_at": "2026-12-28T18:59:09Z",
     "source_name": "BrightLife Wire Guides",
     "article_type": "evergreen_seo"
@@ -536,17 +547,6 @@
     "image": "/assets/images/674582322e82.jpg",
     "published_at": "2026-12-17T05:41:25Z",
     "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126",
-    "title": "Small Businesses Use Prediction Markets to Hedge Risk",
-    "summary": "Small businesses are turning to prediction markets to manage operating risks, though low liquidity and other factors present challenges.",
-    "url": "/articles/main-street-takes-a-gamble-how-small-businesses-use-predicti-0dd126/",
-    "category": "money-economy",
-    "image": "/assets/images/58f08f0cb1bf.jpg",
-    "published_at": "2026-12-17T05:07:40Z",
-    "source_name": "CNBC Finance",
     "article_type": "news"
   }
 ]
