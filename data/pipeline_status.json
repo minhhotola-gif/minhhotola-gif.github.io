@@ -9,10 +9,10 @@
     }
   },
   "guides": {
-    "checked_at": "2026-12-30T11:55:40Z",
+    "checked_at": "2026-12-30T19:33:51Z",
     "published": 1,
     "gemini": {
-      "ok": 2,
+      "ok": 6,
       "failed": 0,
       "last_error": ""
     }

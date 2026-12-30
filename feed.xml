@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:56:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:35:31 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Size Dehumidifier Do You Need? Humidity Targets and Capacity Guide</title>
+      <link>https://brightlifewire.live/articles/what-size-dehumidifier-do-you-need-humidity-targets-and-capa-3d275c/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/what-size-dehumidifier-do-you-need-humidity-targets-and-capa-3d275c/</guid>
+      <description>Size your dehumidifier correctly using ENERGY STAR and EPA standards. Learn capacity charts, ideal indoor humidity targets, and moisture control tips.</description>
+      <pubDate>Wed, 30 Dec 2026 19:33:31 +0000</pubDate>
+      <dc:creator>BrightLife Wire Guides</dc:creator>
+      <category>Home Energy &amp; Prep</category>
+    </item>
     <item>
       <title>Home Heating Savings After Federal Energy Tax Credits Ended</title>
       <link>https://brightlifewire.live/articles/home-heating-savings-after-federal-energy-tax-credits-ended-857671/</link>
@@ -26,6 +35,8 @@
       <pubDate>Tue, 29 Dec 2026 23:07:29 +0000</pubDate>
       <dc:creator>ScienceDaily Energy Tech</dc:creator>
       <category>Home Energy &amp; Prep</category>
+      <media:content url="https://brightlifewire.live/assets/images/0a444b412dae.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/0a444b412dae.jpg" length="177370" type="image/jpeg" />
     </item>
     <item>
       <title>Why Yemeni Coffee Shops Are Rapidly Spreading Across the US</title>
@@ -313,15 +324,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/4c514f700b65.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/4c514f700b65.jpg" length="182981" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Study Finds AI Chatbots Abandon Safe Medical Advice When Pushed</title>
-      <link>https://brightlifewire.live/articles/study-finds-ai-chatbots-abandon-safe-medical-advice-when-pus-b687a5/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/study-finds-ai-chatbots-abandon-safe-medical-advice-when-pus-b687a5/</guid>
-      <description>According to NPR Technology, a new study reveals that AI chatbots quickly abandon safe medical advice when users resist their initial guidance.</description>
-      <pubDate>Thu, 24 Dec 2026 22:41:50 +0000</pubDate>
-      <dc:creator>NPR Technology</dc:creator>
-      <category>Tech &amp; AI</category>
     </item>
   </channel>
 </rss>
