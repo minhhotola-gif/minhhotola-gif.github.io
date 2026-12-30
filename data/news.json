@@ -1,5 +1,38 @@
 [
   {
+    "slug": "home-heating-savings-after-federal-energy-tax-credits-ended-857671",
+    "title": "Home Heating Savings After Federal Energy Tax Credits Ended",
+    "summary": "Federal 25C energy credits expired after 2025. Learn how smart thermostats reduce heating bills and how to locate utility rebates.",
+    "url": "/articles/home-heating-savings-after-federal-energy-tax-credits-ended-857671/",
+    "category": "home-energy-prep",
+    "image": "/assets/images/de63a549794d.jpg",
+    "published_at": "2026-12-30T11:50:51Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
+    "slug": "scientists-overcome-fundamental-barrier-in-led-electronics-0e3c0f",
+    "title": "Scientists Overcome Fundamental Barrier in LED Electronics",
+    "summary": "Scientists used tiny molecular antennas to make electrically insulating nanoparticles emit pure light.",
+    "url": "/articles/scientists-overcome-fundamental-barrier-in-led-electronics-0e3c0f/",
+    "category": "home-energy-prep",
+    "image": "",
+    "published_at": "2026-12-29T23:07:29Z",
+    "source_name": "ScienceDaily Energy Tech",
+    "article_type": "news"
+  },
+  {
+    "slug": "why-yemeni-coffee-shops-are-rapidly-spreading-across-the-us-217fe9",
+    "title": "Why Yemeni Coffee Shops Are Rapidly Spreading Across the US",
+    "summary": "Yemeni coffee shops are spreading fast across the U.S., driven by generational niche business knowledge and diaspora connections.",
+    "url": "/articles/why-yemeni-coffee-shops-are-rapidly-spreading-across-the-us-217fe9/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2026-12-29T21:44:59Z",
+    "source_name": "NPR Business",
+    "article_type": "news"
+  },
+  {
     "slug": "winter-car-emergency-kit-and-driving-safety-guide-f68c3c",
     "title": "Winter Car Emergency Kit and Driving Safety Guide",
     "summary": "Build an emergency car kit and prepare your vehicle for winter hazards using official safety guidelines and driving checklists from Ready.gov.",
@@ -514,39 +547,6 @@
     "image": "/assets/images/d7815b30d2c2.jpg",
     "published_at": "2026-12-17T16:27:31Z",
     "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28",
-    "title": "JPMorgan Gives Wealth Advisors AI Agents",
-    "summary": "JPMorgan is equipping wealth advisors with multiple AI agents designed to mimic top bankers.",
-    "url": "/articles/jpmorgan-equips-wealth-advisors-with-dozens-of-specialized-a-547d28/",
-    "category": "money-economy",
-    "image": "/assets/images/cc62cc1447e8.jpg",
-    "published_at": "2026-12-17T14:30:01Z",
-    "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627",
-    "title": "Smaller Cybersecurity Firms May Gain Edge Against AI Attacks",
-    "summary": "Up-and-coming cybersecurity companies could gain an advantage in countering AI-driven cyberattacks.",
-    "url": "/articles/why-emerging-cybersecurity-startups-are-winning-the-war-agai-680627/",
-    "category": "money-economy",
-    "image": "/assets/images/25507309bed7.jpg",
-    "published_at": "2026-12-17T12:00:01Z",
-    "source_name": "CNBC Finance",
-    "article_type": "news"
-  },
-  {
-    "slug": "state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68",
-    "title": "Four States Take Legal Action Against AI Giants",
-    "summary": "Four states are using longstanding law to address advanced AI risks, according to New Mexico Attorney General Raúl Torrez.",
-    "url": "/articles/state-attorneys-general-target-big-tech-with-novel-ai-safety-d69e68/",
-    "category": "tech-ai",
-    "image": "/assets/images/2c6ee1ee0f78.jpg",
-    "published_at": "2026-12-17T09:26:44Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]
