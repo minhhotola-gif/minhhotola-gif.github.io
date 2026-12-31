@@ -1,5 +1,27 @@
 [
   {
+    "slug": "new-mexico-report-examines-state-authorities-and-jeffrey-eps-c40bf3",
+    "title": "New Mexico Report Examines State Authorities and Jeffrey Epstein",
+    "summary": "A New Mexico report states authorities failed to investigate Jeffrey Epstein, according to CBS News US.",
+    "url": "/articles/new-mexico-report-examines-state-authorities-and-jeffrey-eps-c40bf3/",
+    "category": "us-daily",
+    "image": "/assets/images/56e29fd77cab.jpg",
+    "published_at": "2026-12-31T00:44:46Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
+    "slug": "united-airlines-flight-delayed-by-portable-charger-fire-0e24cc",
+    "title": "United Airlines Flight Delayed by Portable Charger Fire",
+    "summary": "A portable charger caused a fire on a United Airlines flight on Tuesday night, halting the plane before takeoff.",
+    "url": "/articles/united-airlines-flight-delayed-by-portable-charger-fire-0e24cc/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-31T00:40:27Z",
+    "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
     "slug": "what-size-dehumidifier-do-you-need-humidity-targets-and-capa-3d275c",
     "title": "What Size Dehumidifier Do You Need? Humidity Targets and Capacity Guide",
     "summary": "Size your dehumidifier correctly using ENERGY STAR and EPA standards. Learn capacity charts, ideal indoor humidity targets, and moisture control tips.",
@@ -524,28 +546,6 @@
     "category": "us-daily",
     "image": "/assets/images/43280e36d8b4.jpg",
     "published_at": "2026-12-17T23:00:00Z",
-    "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886",
-    "title": "Milwaukee Mosque Attack Video Goes Viral on X",
-    "summary": "A livestreamed mosque attack video in Milwaukee reached millions of views on X, raising concerns.",
-    "url": "/articles/how-platform-policy-failures-allowed-a-mosque-attack-video-t-b8b886/",
-    "category": "tech-ai",
-    "image": "/assets/images/9e187324500a.jpg",
-    "published_at": "2026-12-17T22:31:50Z",
-    "source_name": "NPR Technology",
-    "article_type": "news"
-  },
-  {
-    "slug": "justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4",
-    "title": "Justice Department Plans Legal Challenge to Epstein Files Bill",
-    "summary": "Attorney General Todd Blanche announced that the Justice Department will challenge new legislation forcing the release of Epstein files in court.",
-    "url": "/articles/justice-department-vows-legal-fight-over-new-bill-to-release-11ceb4/",
-    "category": "us-daily",
-    "image": "/assets/images/0bb169d9fb3a.jpg",
-    "published_at": "2026-12-17T18:51:16Z",
     "source_name": "CBS News US",
     "article_type": "news"
   }
