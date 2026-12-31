@@ -1,5 +1,16 @@
 [
   {
+    "slug": "greece-works-to-revive-traditional-wooden-boat-building-e12d27",
+    "title": "Greece Works to Revive Traditional Wooden Boat-Building",
+    "summary": "Efforts are growing in Greece to revive the declining thousands-year-old craft of traditional wooden boat-building.",
+    "url": "/articles/greece-works-to-revive-traditional-wooden-boat-building-e12d27/",
+    "category": "us-daily",
+    "image": "",
+    "published_at": "2026-12-31T17:24:51Z",
+    "source_name": "NPR News",
+    "article_type": "news"
+  },
+  {
     "slug": "how-long-food-lasts-in-the-fridge-and-freezer-during-a-power-6d7828",
     "title": "How Long Food Lasts in the Fridge and Freezer During a Power Outage",
     "summary": "Learn how long refrigerated and frozen food stays safe during a power outage according to official safety guidelines, and when to throw items out.",
@@ -30,6 +41,17 @@
     "image": "/assets/images/d83e562adc34.jpg",
     "published_at": "2026-12-31T00:40:27Z",
     "source_name": "CBS News US",
+    "article_type": "news"
+  },
+  {
+    "slug": "counties-consider-kratom-bans-amid-few-rules-9b0ef1",
+    "title": "Counties Consider Kratom Bans Amid Few Rules",
+    "summary": "Several New York counties are banning the addictive drug kratom as federal and state governments maintain only partial restrictions.",
+    "url": "/articles/counties-consider-kratom-bans-amid-few-rules-9b0ef1/",
+    "category": "health-wellness",
+    "image": "",
+    "published_at": "2026-12-30T22:16:49Z",
+    "source_name": "NPR Health",
     "article_type": "news"
   },
   {
@@ -225,7 +247,7 @@
     "summary": "According to NPR News, dementia can cause psychiatric symptoms that endanger patients, and healthcare systems are unprepared.",
     "url": "/articles/dementia-psychiatric-crisis-and-healthcare-unpreparedness-157cc4/",
     "category": "us-daily",
-    "image": "",
+    "image": "/assets/images/0786ff68eb2e.jpg",
     "published_at": "2026-12-27T12:00:00Z",
     "source_name": "NPR News",
     "article_type": "news"
@@ -525,28 +547,6 @@
     "image": "/assets/images/723b8c0e7eba.jpg",
     "published_at": "2026-12-18T04:38:45Z",
     "source_name": "CBS News US",
-    "article_type": "news"
-  },
-  {
-    "slug": "military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f",
-    "title": "Military Healthcare Program Denies New Liver Tumor Treatment",
-    "summary": "According to NPR Health, a military healthcare program denied a patient histotripsy, a newly FDA-approved liver tumor treatment.",
-    "url": "/articles/military-healthcare-denies-breakthrough-sound-wave-liver-tum-c0496f/",
-    "category": "health-wellness",
-    "image": "/assets/images/fe16a1a12b70.jpg",
-    "published_at": "2026-12-17T23:28:53Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7",
-    "title": "TikTok Fined $2 Billion by European Union for Design",
-    "summary": "The European Union has fined TikTok $2 billion, the largest fine ever under its digital services legislation.",
-    "url": "/articles/eu-hits-tiktok-with-massive-2-billion-fine-over-addictive-al-5b37f7/",
-    "category": "tech-ai",
-    "image": "/assets/images/1ebe8321eb4a.jpg",
-    "published_at": "2026-12-17T23:24:30Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]

@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:28:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:53:39 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Greece Works to Revive Traditional Wooden Boat-Building</title>
+      <link>https://brightlifewire.live/articles/greece-works-to-revive-traditional-wooden-boat-building-e12d27/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/greece-works-to-revive-traditional-wooden-boat-building-e12d27/</guid>
+      <description>Efforts are growing in Greece to revive the declining thousands-year-old craft of traditional wooden boat-building.</description>
+      <pubDate>Thu, 31 Dec 2026 17:24:51 +0000</pubDate>
+      <dc:creator>NPR News</dc:creator>
+      <category>US Daily</category>
+    </item>
     <item>
       <title>How Long Food Lasts in the Fridge and Freezer During a Power Outage</title>
       <link>https://brightlifewire.live/articles/how-long-food-lasts-in-the-fridge-and-freezer-during-a-power-6d7828/</link>
@@ -39,6 +48,15 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/d83e562adc34.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/d83e562adc34.jpg" length="141221" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Counties Consider Kratom Bans Amid Few Rules</title>
+      <link>https://brightlifewire.live/articles/counties-consider-kratom-bans-amid-few-rules-9b0ef1/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/counties-consider-kratom-bans-amid-few-rules-9b0ef1/</guid>
+      <description>Several New York counties are banning the addictive drug kratom as federal and state governments maintain only partial restrictions.</description>
+      <pubDate>Wed, 30 Dec 2026 22:16:49 +0000</pubDate>
+      <dc:creator>NPR Health</dc:creator>
+      <category>Health &amp; Wellness</category>
     </item>
     <item>
       <title>What Size Dehumidifier Do You Need? Humidity Targets and Capacity Guide</title>
@@ -229,6 +247,8 @@
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>NPR News</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/0786ff68eb2e.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/0786ff68eb2e.jpg" length="190343" type="image/jpeg" />
     </item>
     <item>
       <title>Sign Up For A Five-Day Guide To Building Strength</title>
@@ -304,28 +324,6 @@
       <category>Money &amp; Economy</category>
       <media:content url="https://brightlifewire.live/assets/images/dd2285edbbd0.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/dd2285edbbd0.jpg" length="189390" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Faith Leaders Warn Against AI Personhood</title>
-      <link>https://brightlifewire.live/articles/faith-leaders-warn-against-ai-personhood-f5fa2a/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/faith-leaders-warn-against-ai-personhood-f5fa2a/</guid>
-      <description>Leaders across faiths and the political spectrum warn in an open letter that giving artificial intelligence legal rights would harm society.</description>
-      <pubDate>Fri, 25 Dec 2026 22:23:20 +0000</pubDate>
-      <dc:creator>NPR News</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/6173176e7cc7.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/6173176e7cc7.jpg" length="100243" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Winter Storm Leaves Behind Damage and Travel Trouble</title>
-      <link>https://brightlifewire.live/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/winter-storm-leaves-behind-damage-and-travel-trouble-266e44/</guid>
-      <description>A winter storm caused travel disruptions, snow-covered roads, flooding, downed trees, and power outages across the U.S.</description>
-      <pubDate>Fri, 25 Dec 2026 13:18:24 +0000</pubDate>
-      <dc:creator>CBS News US</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/74953d718099.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/74953d718099.jpg" length="194968" type="image/jpeg" />
     </item>
   </channel>
 </rss>
