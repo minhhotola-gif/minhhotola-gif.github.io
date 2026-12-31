@@ -10268,7 +10268,13 @@
     "slug": "cnbc-finance-outlines-turbulent-2026-financial-markets-e815a6",
     "url": "/articles/cnbc-finance-outlines-turbulent-2026-financial-markets-e815a6/",
     "written_at": "2026-12-28T18:59:08Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/c4e3cfbeb290.jpg",
+    "image_size_bytes": 88272,
+    "image_credit_author": "Majandus6",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:Nasdaq_Balti_borsi_turvaartus_2006-2026.png",
+    "image_license": "by-sa"
   },
   {
     "id": "0859c9ae230f1d15",
@@ -11900,7 +11906,13 @@
     "slug": "united-airlines-flight-delayed-by-portable-charger-fire-0e24cc",
     "url": "/articles/united-airlines-flight-delayed-by-portable-charger-fire-0e24cc/",
     "written_at": "2026-12-31T01:01:54Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/d83e562adc34.jpg",
+    "image_size_bytes": 141221,
+    "image_credit_author": "Nanashinodensyaku",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:Airplanes_of_United_Airlines_in_tarmac_at_Narita_Airport_apron_at_night..JPG",
+    "image_license": "by-sa"
   },
   {
     "id": "b7c38aed0753f313",
@@ -12041,5 +12053,70 @@
     "rss_summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "4977ccd46e3fa864",
+    "title": "Historic rain, treacherous snow hammers the West",
+    "source_title": "Historic rain, treacherous snow hammers the West",
+    "source_url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/",
+    "canonical_source_url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2026-12-31T01:46:58Z",
+    "fetched_at": "2026-12-31T09:22:14Z",
+    "rss_summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record. Carter Evans reports and Rob Marciano has the forecast.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "6d782800da244851",
+    "seed_topic_id": "home-energy-prep-4",
+    "slug": "how-long-food-lasts-in-the-fridge-and-freezer-during-a-power-6d7828",
+    "url": "/articles/how-long-food-lasts-in-the-fridge-and-freezer-during-a-power-6d7828/",
+    "title": "How Long Food Lasts in the Fridge and Freezer During a Power Outage",
+    "summary": "Learn how long refrigerated and frozen food stays safe during a power outage according to official safety guidelines, and when to throw items out.",
+    "body_html": "<p>When the power goes out unexpectedly, your refrigerator will keep food safe for up to 4 hours as long as you keep the doors closed, according to guidelines from the CDC and Ready.gov. Knowing exactly how long items last without electricity and when to discard spoiled goods protects your household from foodborne illness during emergencies.</p><h2>How Long Food Lasts Without Power</h2><p>Keeping appliance doors closed is the most effective way to preserve cold temperatures inside your units. According to the CDC, food will stay safe for up to 4 hours in a refrigerator, 48 hours in a full freezer, and 24 hours in a half-full freezer if the doors remain completely shut.</p><p>Ready.gov notes that a full freezer will maintain its temperature for about 48 hours, while a refrigerator keeps food cold for about 4 hours without power. Maintaining appliance thermometers inside your refrigerator and freezer allows you to accurately monitor internal temperatures during an emergency.</p><h2>Refrigerated Food After Four Hours</h2><p>If the power outage extends past the initial window, you must evaluate the contents of your refrigerator carefully. The CDC states that you should throw out all perishable foods in your refrigerator—including meat, chicken and other poultry, fish, cut fruits and vegetables, eggs, milk, and leftovers—after 4 hours without power or without an added cold source like ice.</p><p>Ready.gov advises that any food exposed to temperatures of 40 degrees or higher for two hours or more, or food that displays an unusual odor, color, or texture, must be discarded immediately. Never taste food to determine if it is safe to eat; when in doubt, throw it out.</p><h2>Freezer Power Outage Rules</h2><p>When dealing with a freezer power outage, your strategy depends on whether the unit is fully packed and whether ice crystals remain. A full freezer keeps food safe for 48 hours, whereas a half-full freezer lasts for 24 hours without power, provided the doors stay closed.</p><p>The CDC explains that you can safely refreeze or cook thawed frozen food if the food still contains ice crystals or feels as cold as if refrigerated. However, you must throw out all perishable foods in your freezer if they have completely thawed and risen above 40 degrees.</p><h2>Using Coolers and Ice</h2><p>If you anticipate an extended blackout, you can take extra precautions to preserve your perishables. The CDC recommends having a cooler and frozen gel packs ready. If the power has been out for 4 hours and a cooler with ice is available, transfer your refrigerated perishable foods into the cooler, adding ice or frozen gel packs to keep them at 40°F or below. Buying dry ice or block ice in advance also helps keep food cold in the refrigerator if you expect a lengthy outage.</p><h2>Checklist</h2><ul><li>Keep refrigerator and freezer doors closed as much as possible during an outage.</li><li>Monitor appliance thermometers to ensure the refrigerator stays at 40°F or below and the freezer stays at 0°F or below.</li><li>Transfer refrigerated perishables to a cooler with ice or frozen gel packs if the power is out for 4 hours.</li><li>Discard perishable refrigerated foods after 4 hours without power or if exposed to temperatures of 40 degrees or higher.</li><li>Check frozen foods for ice crystals or cold temperatures before deciding to refreeze or cook them.</li><li>Never taste food to check safety; remember that when in doubt, throw it out.</li></ul>",
+    "body": "When the power goes out unexpectedly, your refrigerator will keep food safe for up to 4 hours as long as you keep the doors closed, according to guidelines from the CDC and Ready.gov. Knowing exactly how long items last without electricity and when to discard spoiled goods protects your household from foodborne illness during emergencies. How Long Food Lasts Without Power Keeping appliance doors closed is the most effective way to preserve cold temperatures inside your units. According to the CDC, food will stay safe for up to 4 hours in a refrigerator, 48 hours in a full freezer, and 24 hours in a half-full freezer if the doors remain completely shut. Ready.gov notes that a full freezer will maintain its temperature for about 48 hours, while a refrigerator keeps food cold for about 4 hours without power. Maintaining appliance thermometers inside your refrigerator and freezer allows you to accurately monitor internal temperatures during an emergency. Refrigerated Food After Four Hours If the power outage extends past the initial window, you must evaluate the contents of your refrigerator carefully. The CDC states that you should throw out all perishable foods in your refrigerator—including meat, chicken and other poultry, fish, cut fruits and vegetables, eggs, milk, and leftovers—after 4 hours without power or without an added cold source like ice. Ready.gov advises that any food exposed to temperatures of 40 degrees or higher for two hours or more, or food that displays an unusual odor, color, or texture, must be discarded immediately. Never taste food to determine if it is safe to eat; when in doubt, throw it out. Freezer Power Outage Rules When dealing with a freezer power outage, your strategy depends on whether the unit is fully packed and whether ice crystals remain. A full freezer keeps food safe for 48 hours, whereas a half-full freezer lasts for 24 hours without power, provided the doors stay closed. The CDC explains that you can safely refreeze or cook thawed frozen food if the food still contains ice crystals or feels as cold as if refrigerated. However, you must throw out all perishable foods in your freezer if they have completely thawed and risen above 40 degrees. Using Coolers and Ice If you anticipate an extended blackout, you can take extra precautions to preserve your perishables. The CDC recommends having a cooler and frozen gel packs ready. If the power has been out for 4 hours and a cooler with ice is available, transfer your refrigerated perishable foods into the cooler, adding ice or frozen gel packs to keep them at 40°F or below. Buying dry ice or block ice in advance also helps keep food cold in the refrigerator if you expect a lengthy outage. Checklist Keep refrigerator and freezer doors closed as much as possible during an outage. Monitor appliance thermometers to ensure the refrigerator stays at 40°F or below and the freezer stays at 0°F or below. Transfer refrigerated perishables to a cooler with ice or frozen gel packs if the power is out for 4 hours. Discard perishable refrigerated foods after 4 hours without power or if exposed to temperatures of 40 degrees or higher. Check frozen foods for ice crystals or cold temperatures before deciding to refreeze or cook them. Never taste food to check safety; remember that when in doubt, throw it out.",
+    "key_takeaways": [
+      "Refrigerated food stays safe for up to 4 hours without power if doors remain closed.",
+      "A full freezer keeps food safe for 48 hours, while a half-full freezer lasts 24 hours.",
+      "Always throw out perishable items if in doubt or if temperatures exceed 40 degrees."
+    ],
+    "tags": [
+      "food safety",
+      "power outage",
+      "refrigerator safety",
+      "freezer storage",
+      "emergency preparedness"
+    ],
+    "category": "home-energy-prep",
+    "source_name": "BrightLife Wire Guides",
+    "source_url": "",
+    "sources": [
+      {
+        "name": "CDC: Keep Food Safe After a Disaster or Emergency",
+        "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+      },
+      {
+        "name": "CDC: Protect Yourself During a Power Outage",
+        "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+      },
+      {
+        "name": "Ready.gov: Power Outages",
+        "url": "https://www.ready.gov/power-outages"
+      }
+    ],
+    "article_type": "evergreen_seo",
+    "published_at": "2026-12-31T09:22:15Z",
+    "written_at": "2026-12-31T09:22:15Z",
+    "guide_run_date": "2026-12-31",
+    "status": "published",
+    "needs_image": false,
+    "image": "assets/images/555e901dd210.jpg",
+    "image_size_bytes": 130169,
+    "image_credit_author": "Wikimedia Contributor",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_105856_Refrigerated_cabinet_in_a_shop_at_Roma,_ca._1935.jpg",
+    "image_license": "pdm"
   }
 ]

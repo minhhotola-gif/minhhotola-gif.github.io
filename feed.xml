@@ -5,8 +5,19 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:04:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:28:04 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Long Food Lasts in the Fridge and Freezer During a Power Outage</title>
+      <link>https://brightlifewire.live/articles/how-long-food-lasts-in-the-fridge-and-freezer-during-a-power-6d7828/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/how-long-food-lasts-in-the-fridge-and-freezer-during-a-power-6d7828/</guid>
+      <description>Learn how long refrigerated and frozen food stays safe during a power outage according to official safety guidelines, and when to throw items out.</description>
+      <pubDate>Thu, 31 Dec 2026 09:22:15 +0000</pubDate>
+      <dc:creator>BrightLife Wire Guides</dc:creator>
+      <category>Home Energy &amp; Prep</category>
+      <media:content url="https://brightlifewire.live/assets/images/555e901dd210.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/555e901dd210.jpg" length="130169" type="image/jpeg" />
+    </item>
     <item>
       <title>New Mexico Report Examines State Authorities and Jeffrey Epstein</title>
       <link>https://brightlifewire.live/articles/new-mexico-report-examines-state-authorities-and-jeffrey-eps-c40bf3/</link>
@@ -26,6 +37,8 @@
       <pubDate>Thu, 31 Dec 2026 00:40:27 +0000</pubDate>
       <dc:creator>CBS News US</dc:creator>
       <category>US Daily</category>
+      <media:content url="https://brightlifewire.live/assets/images/d83e562adc34.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/d83e562adc34.jpg" length="141221" type="image/jpeg" />
     </item>
     <item>
       <title>What Size Dehumidifier Do You Need? Humidity Targets and Capacity Guide</title>
@@ -161,6 +174,8 @@
       <pubDate>Mon, 28 Dec 2026 17:31:11 +0000</pubDate>
       <dc:creator>CNBC Finance</dc:creator>
       <category>Money &amp; Economy</category>
+      <media:content url="https://brightlifewire.live/assets/images/c4e3cfbeb290.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/c4e3cfbeb290.jpg" length="88272" type="image/jpeg" />
     </item>
     <item>
       <title>Singapore Charges Megaspeed Over Nvidia AI Chips</title>
@@ -311,17 +326,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/74953d718099.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/74953d718099.jpg" length="194968" type="image/jpeg" />
-    </item>
-    <item>
-      <title>New Paper Details AI Tax Avoidance Methods</title>
-      <link>https://brightlifewire.live/articles/new-paper-details-ai-tax-avoidance-methods-489129/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/new-paper-details-ai-tax-avoidance-methods-489129/</guid>
-      <description>According to NPR News, a new paper outlines nine ways artificial intelligence companies can leverage the U.S. tax system to their advantage.</description>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-      <dc:creator>NPR News</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/553278808e87.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/553278808e87.jpg" length="180071" type="image/jpeg" />
     </item>
   </channel>
 </rss>
