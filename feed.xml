@@ -5,8 +5,26 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:39:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:34:17 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Machine Gods Host Biggest Tech Story of 2026</title>
+      <link>https://brightlifewire.live/articles/machine-gods-host-biggest-tech-story-of-2026-d096e2/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/machine-gods-host-biggest-tech-story-of-2026-d096e2/</guid>
+      <description>NPR Technology discusses the biggest tech story of 2026, focusing on the saga of Nvidia CEO Jensen Huang.</description>
+      <pubDate>Fri, 01 Jan 2027 21:33:47 +0000</pubDate>
+      <dc:creator>NPR Technology</dc:creator>
+      <category>Tech &amp; AI</category>
+    </item>
+    <item>
+      <title>How Artificial Intelligence Adoption is Impacting Jobs</title>
+      <link>https://brightlifewire.live/articles/how-artificial-intelligence-adoption-is-impacting-jobs-51f857/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/how-artificial-intelligence-adoption-is-impacting-jobs-51f857/</guid>
+      <description>AI adoption has not caused many job losses yet, but it has slowed hiring for younger workers and created widespread anxiety about the future.</description>
+      <pubDate>Fri, 01 Jan 2027 09:12:44 +0000</pubDate>
+      <dc:creator>NPR Business</dc:creator>
+      <category>Money &amp; Economy</category>
+    </item>
     <item>
       <title>California High Court Rejects Governor Death Row Request</title>
       <link>https://brightlifewire.live/articles/california-high-court-rejects-governor-death-row-request-8a405a/</link>
@@ -121,6 +139,8 @@
       <pubDate>Tue, 29 Dec 2026 21:44:59 +0000</pubDate>
       <dc:creator>NPR Business</dc:creator>
       <category>Money &amp; Economy</category>
+      <media:content url="https://brightlifewire.live/assets/images/45b8debeab1e.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/45b8debeab1e.jpg" length="130113" type="image/jpeg" />
     </item>
     <item>
       <title>Winter Car Emergency Kit and Driving Safety Guide</title>
@@ -306,28 +326,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/2760cb08d2b4.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/2760cb08d2b4.jpg" length="155403" type="image/jpeg" />
-    </item>
-    <item>
-      <title>What Size Power Station Do You Need for a Home Blackout?</title>
-      <link>https://brightlifewire.live/articles/what-size-power-station-do-you-need-for-a-home-blackout-be8190/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/what-size-power-station-do-you-need-for-a-home-blackout-be8190/</guid>
-      <description>How to size a power station for a blackout, with a worked example: about 2,250 Wh runs a fridge, router, lights and charging for a day.</description>
-      <pubDate>Sat, 26 Dec 2026 12:57:38 +0000</pubDate>
-      <dc:creator>BrightLife Wire Guides</dc:creator>
-      <category>Home Energy &amp; Prep</category>
-      <media:content url="https://brightlifewire.live/assets/images/603e1c256180.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/603e1c256180.jpg" length="155696" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Protecting Your Household From Mail Theft and Identity Fraud</title>
-      <link>https://brightlifewire.live/articles/protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/protecting-your-household-from-mail-theft-and-identity-fraud-ff15b6/</guid>
-      <description>Learn practical steps to safeguard your household against mail theft, implement credit freezes, and deter identity fraud using official guidelines.</description>
-      <pubDate>Sat, 26 Dec 2026 05:48:28 +0000</pubDate>
-      <dc:creator>BrightLife Wire Guides</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/10f1d1a528eb.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/10f1d1a528eb.jpg" length="80194" type="image/jpeg" />
     </item>
   </channel>
 </rss>

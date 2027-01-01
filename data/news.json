@@ -1,5 +1,27 @@
 [
   {
+    "slug": "machine-gods-host-biggest-tech-story-of-2026-d096e2",
+    "title": "Machine Gods Host Biggest Tech Story of 2026",
+    "summary": "NPR Technology discusses the biggest tech story of 2026, focusing on the saga of Nvidia CEO Jensen Huang.",
+    "url": "/articles/machine-gods-host-biggest-tech-story-of-2026-d096e2/",
+    "category": "tech-ai",
+    "image": "",
+    "published_at": "2027-01-01T21:33:47Z",
+    "source_name": "NPR Technology",
+    "article_type": "news"
+  },
+  {
+    "slug": "how-artificial-intelligence-adoption-is-impacting-jobs-51f857",
+    "title": "How Artificial Intelligence Adoption is Impacting Jobs",
+    "summary": "AI adoption has not caused many job losses yet, but it has slowed hiring for younger workers and created widespread anxiety about the future.",
+    "url": "/articles/how-artificial-intelligence-adoption-is-impacting-jobs-51f857/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2027-01-01T09:12:44Z",
+    "source_name": "NPR Business",
+    "article_type": "news"
+  },
+  {
     "slug": "california-high-court-rejects-governor-death-row-request-8a405a",
     "title": "California High Court Rejects Governor Death Row Request",
     "summary": "California's high court rejected the governor's request to commute hundreds of death row sentences.",
@@ -115,7 +137,7 @@
     "summary": "Yemeni coffee shops are spreading fast across the U.S., driven by generational niche business knowledge and diaspora connections.",
     "url": "/articles/why-yemeni-coffee-shops-are-rapidly-spreading-across-the-us-217fe9/",
     "category": "money-economy",
-    "image": "",
+    "image": "/assets/images/45b8debeab1e.jpg",
     "published_at": "2026-12-29T21:44:59Z",
     "source_name": "NPR Business",
     "article_type": "news"
@@ -525,28 +547,6 @@
     "image": "/assets/images/511e65cca944.jpg",
     "published_at": "2026-12-18T12:24:39Z",
     "source_name": "NPR News",
-    "article_type": "news"
-  },
-  {
-    "slug": "keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115",
-    "title": "Managing Holiday Stress With Expert Advice",
-    "summary": "Two psychologists share advice on how to manage stress and weather the holiday season.",
-    "url": "/articles/keeping-calm-through-the-chaos-expert-strategies-for-holiday-570115/",
-    "category": "health-wellness",
-    "image": "/assets/images/ac94b5efb3aa.jpg",
-    "published_at": "2026-12-18T09:10:37Z",
-    "source_name": "NPR Health",
-    "article_type": "news"
-  },
-  {
-    "slug": "classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693",
-    "title": "US Schools Rethink Tech Use and Limit Screen Time",
-    "summary": "School districts across the nation are rethinking technology use and swapping screens for hands-on learning.",
-    "url": "/articles/classrooms-swap-screens-for-textbooks-as-districts-roll-back-a8b693/",
-    "category": "tech-ai",
-    "image": "/assets/images/634f0dcb5575.jpg",
-    "published_at": "2026-12-18T09:08:18Z",
-    "source_name": "NPR Technology",
     "article_type": "news"
   }
 ]
