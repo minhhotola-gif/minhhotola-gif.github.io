@@ -5,8 +5,26 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:46:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:48:01 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>California High Court Rejects Governor Death Row Request</title>
+      <link>https://brightlifewire.live/articles/california-high-court-rejects-governor-death-row-request-8a405a/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/california-high-court-rejects-governor-death-row-request-8a405a/</guid>
+      <description>California's high court rejected the governor's request to commute hundreds of death row sentences.</description>
+      <pubDate>Fri, 01 Jan 2027 05:22:10 +0000</pubDate>
+      <dc:creator>NPR News</dc:creator>
+      <category>US Daily</category>
+    </item>
+    <item>
+      <title>Looking Ahead to 2027 After a Turbulent Year</title>
+      <link>https://brightlifewire.live/articles/looking-ahead-to-2027-after-a-turbulent-year-7ecc4a/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/looking-ahead-to-2027-after-a-turbulent-year-7ecc4a/</guid>
+      <description>NPR News looks at what the world can expect in 2027 following U.S. military operations in Venezuela and Cuba.</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>NPR News</dc:creator>
+      <category>US Daily</category>
+    </item>
     <item>
       <title>Greece Works to Revive Traditional Wooden Boat-Building</title>
       <link>https://brightlifewire.live/articles/greece-works-to-revive-traditional-wooden-boat-building-e12d27/</link>
@@ -306,28 +324,6 @@
       <category>US Daily</category>
       <media:content url="https://brightlifewire.live/assets/images/10f1d1a528eb.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/10f1d1a528eb.jpg" length="80194" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Holiday Spending Rises Amid Record U.S. Credit Card Debt</title>
-      <link>https://brightlifewire.live/articles/holiday-spending-rises-amid-record-u-s-credit-card-debt-26c0e4/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/holiday-spending-rises-amid-record-u-s-credit-card-debt-26c0e4/</guid>
-      <description>Holiday shoppers increased spending by at least 5% as U.S. credit card balances reached nearly $1.3 trillion.</description>
-      <pubDate>Sat, 26 Dec 2026 00:46:14 +0000</pubDate>
-      <dc:creator>CBS News US</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/5bb14a158efd.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/5bb14a158efd.jpg" length="204628" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Crashes on a Louisiana Road Up 3,000% Since Meta Construction Began</title>
-      <link>https://brightlifewire.live/articles/louisiana-road-crashes-surge-3-000-near-meta-site-bfdd36/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/louisiana-road-crashes-surge-3-000-near-meta-site-bfdd36/</guid>
-      <description>Crashes on a Louisiana road have grown by 3,000% since construction of a Meta data center began.</description>
-      <pubDate>Sat, 26 Dec 2026 00:01:13 +0000</pubDate>
-      <dc:creator>NPR Business</dc:creator>
-      <category>Money &amp; Economy</category>
-      <media:content url="https://brightlifewire.live/assets/images/dd2285edbbd0.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/dd2285edbbd0.jpg" length="189390" type="image/jpeg" />
     </item>
   </channel>
 </rss>
