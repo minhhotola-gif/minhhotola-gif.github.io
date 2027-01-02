@@ -30,8 +30,10 @@ def main() -> None:
     if topic_id == "all":
         # Readability check: how much text the bot gets from each source of every topic.
         for topic in topics:
-            readable = {s["url"]: len(s["text"]) for s in read_sources(topic.get("sources") or [])}
+            readable = read_sources(topic.get("sources") or [])
             print(f"{'OK ' if len(readable) >= 2 else 'LOW'} {topic['id']} {len(readable)}/{len(topic.get('sources') or [])}")
+            for source in readable:
+                print(f"    {len(source['text'])} chars, {source['url']}: {source['text'][:90]}")
         return
     topic = next((t for t in topics if t.get("id") == topic_id), None)
     if not topic:

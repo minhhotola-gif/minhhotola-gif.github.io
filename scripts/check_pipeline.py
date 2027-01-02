@@ -15,10 +15,11 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from common import ARTICLES_PATH, PIPELINE_STATUS_PATH, load_json  # noqa: E402
+from common import ARTICLES_PATH, PIPELINE_STATUS_PATH, load_json, load_site_config  # noqa: E402
 
 RECENT = timedelta(hours=1)
 MAX_SILENCE = timedelta(days=3)
+LOW_TOPICS = 5
 
 
 def _parse_utc(value: Any) -> datetime:
@@ -38,9 +39,20 @@ def find_problems(status: dict[str, Any], articles: list[dict[str, Any]], now: d
     return problems
 
 
+def topics_left(seed_topics: list[dict[str, Any]], articles: list[dict[str, Any]]) -> int:
+    """Count guide topics that have no published guide yet."""
+    done = {a.get("seed_topic_id") for a in articles if a.get("status") == "published"}
+    return sum(1 for t in seed_topics if t.get("sources") and t.get("id") not in done)
+
+
 def main() -> None:
     """Print problems as GitHub error annotations and fail the job if there are any."""
-    problems = find_problems(load_json(PIPELINE_STATUS_PATH, {}), load_json(ARTICLES_PATH, []), datetime.now(timezone.utc))
+    articles = load_json(ARTICLES_PATH, [])
+    left = topics_left((load_site_config().get("niche_seo") or {}).get("seed_topics") or [], articles)
+    print(f"[check_pipeline] {left} guide topics left")
+    if left <= LOW_TOPICS:
+        print(f"::warning::Only {left} guide topics left. Add topics to config/site_config.json.")
+    problems = find_problems(load_json(PIPELINE_STATUS_PATH, {}), articles, datetime.now(timezone.utc))
     for problem in problems:
         print(f"::error::{problem}")
     if problems:

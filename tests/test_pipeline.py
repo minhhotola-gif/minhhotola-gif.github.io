@@ -161,6 +161,11 @@ class CheckPipelineTest(unittest.TestCase):
         old = [{"status": "published", "written_at": (NOW - timedelta(days=4)).isoformat()}]
         self.assertEqual(len(check_pipeline.find_problems(status, old, NOW)), 2)
 
+    def test_counts_unwritten_topics(self) -> None:
+        topics = [{"id": "a", "sources": [1]}, {"id": "b", "sources": [1]}, {"id": "c"}]
+        articles = [{"seed_topic_id": "a", "status": "published"}]
+        self.assertEqual(check_pipeline.topics_left(topics, articles), 1)
+
     def test_quiet_when_healthy(self) -> None:
         status = {"guides": {"checked_at": NOW.isoformat(), "gemini": {"ok": 2, "failed": 1}}}
         recent = [{"status": "published", "written_at": NOW.isoformat()}]

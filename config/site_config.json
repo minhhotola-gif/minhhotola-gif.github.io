@@ -77,7 +77,7 @@
     }
   ],
   "niche_seo": {
-    "daily_count": 2,
+    "daily_count": 1,
     "min_words": 450,
     "max_words": 1300,
     "seed_topics": [
@@ -782,10 +782,6 @@
           {
             "name": "FTC: SIM Swap Scams",
             "url": "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself"
-          },
-          {
-            "name": "FCC: Cell Phone Fraud",
-            "url": "https://www.fcc.gov/cell-phone-fraud"
           }
         ]
       },
@@ -914,30 +910,6 @@
         ]
       },
       {
-        "id": "home-energy-prep-12",
-        "category": "home-energy-prep",
-        "title": "LED Bulbs: How to Match Brightness, Color and Cost",
-        "target_keywords": [
-          "led bulb lumens to watts",
-          "what light bulb to buy",
-          "warm vs cool led"
-        ],
-        "sources": [
-          {
-            "name": "ENERGY STAR: Light Bulbs",
-            "url": "https://www.energystar.gov/products/light_bulbs"
-          },
-          {
-            "name": "ENERGY STAR: Learn About LED Lighting",
-            "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-bulbs"
-          },
-          {
-            "name": "FTC: Shopping for Light Bulbs",
-            "url": "https://consumer.ftc.gov/articles/shopping-light-bulbs"
-          }
-        ]
-      },
-      {
         "id": "health-wellness-4",
         "category": "health-wellness",
         "title": "Norovirus at Home: How to Clean Up and Stop the Spread",
@@ -974,10 +946,6 @@
           {
             "name": "CDC: Similarities and Differences Between Flu and COVID-19",
             "url": "https://www.cdc.gov/flu/about/flu-vs-covid19.html"
-          },
-          {
-            "name": "CDC: Flu, What to Do if You Get Sick",
-            "url": "https://www.cdc.gov/flu/treatment/take-care.html"
           }
         ]
       },
@@ -1040,64 +1008,12 @@
         ],
         "sources": [
           {
-            "name": "FoodSafety.gov: Safe Minimum Internal Temperatures",
-            "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
-          },
-          {
             "name": "CDC: Preventing Food Poisoning",
             "url": "https://www.cdc.gov/food-safety/prevention/index.html"
           },
           {
             "name": "FDA: Safe Food Handling",
             "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
-          }
-        ]
-      },
-      {
-        "id": "us-daily-4",
-        "category": "us-daily",
-        "title": "Flight Canceled or Delayed? When an Airline Owes You a Refund",
-        "target_keywords": [
-          "flight canceled refund",
-          "airline automatic refund rule",
-          "flight delay refund hours"
-        ],
-        "sources": [
-          {
-            "name": "DOT: Refunds",
-            "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds"
-          },
-          {
-            "name": "DOT: Automatic Refund Rule",
-            "url": "https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule"
-          },
-          {
-            "name": "DOT: Flight Delays and Cancellations",
-            "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/flight-delays-cancellations"
-          }
-        ]
-      },
-      {
-        "id": "us-daily-5",
-        "category": "us-daily",
-        "title": "How to Renew a U.S. Passport Online or by Mail",
-        "target_keywords": [
-          "renew passport online",
-          "passport renewal by mail",
-          "passport renewal requirements"
-        ],
-        "sources": [
-          {
-            "name": "State Department: Renew Online",
-            "url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew-online.html"
-          },
-          {
-            "name": "State Department: Renew by Mail",
-            "url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html"
-          },
-          {
-            "name": "USAGov: Renew an Adult Passport",
-            "url": "https://www.usa.gov/renew-adult-passport"
           }
         ]
       },
@@ -1142,30 +1058,6 @@
           {
             "name": "FTC: What to Do if You Were Scammed",
             "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed"
-          }
-        ]
-      },
-      {
-        "id": "us-daily-8",
-        "category": "us-daily",
-        "title": "Moving Checklist: Change Your Address With USPS, IRS and More",
-        "target_keywords": [
-          "change of address checklist",
-          "usps change of address",
-          "change address irs"
-        ],
-        "sources": [
-          {
-            "name": "USAGov: Change Your Address",
-            "url": "https://www.usa.gov/post-office-change-address"
-          },
-          {
-            "name": "IRS: Address Changes",
-            "url": "https://www.irs.gov/faqs/irs-procedures/address-changes"
-          },
-          {
-            "name": "USPS: Official Change of Address",
-            "url": "https://www.usps.com/manage/forward.htm"
           }
         ]
       }
