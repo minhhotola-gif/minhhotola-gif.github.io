@@ -77,7 +77,7 @@
     }
   ],
   "niche_seo": {
-    "daily_count": 2,
+    "daily_count": 1,
     "min_words": 450,
     "max_words": 1300,
     "seed_topics": [
@@ -526,6 +526,530 @@
           {
             "name": "IRS Topic 403: Interest Received",
             "url": "https://www.irs.gov/taxtopics/tc403"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-5",
+        "category": "money-economy",
+        "title": "How to Get Your Free Credit Reports and What to Check",
+        "target_keywords": [
+          "free credit report",
+          "how to check credit report",
+          "annualcreditreport"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Free Credit Reports",
+            "url": "https://consumer.ftc.gov/articles/free-credit-reports"
+          },
+          {
+            "name": "CFPB: How to Get a Free Copy of Your Credit Reports",
+            "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/"
+          },
+          {
+            "name": "USAGov: Credit Reports",
+            "url": "https://www.usa.gov/credit-reports"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-6",
+        "category": "money-economy",
+        "title": "How to Dispute an Error on Your Credit Report",
+        "target_keywords": [
+          "dispute credit report error",
+          "credit report dispute letter",
+          "how long does a credit dispute take"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Disputing Errors on Your Credit Reports",
+            "url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports"
+          },
+          {
+            "name": "CFPB: How to Dispute an Error on Your Credit Report",
+            "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+          },
+          {
+            "name": "FTC: Fixing Your Credit FAQs",
+            "url": "https://consumer.ftc.gov/articles/fixing-your-credit-faqs"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-7",
+        "category": "money-economy",
+        "title": "Debt Collector Calling? What They Can and Cannot Do",
+        "target_keywords": [
+          "debt collector rights",
+          "debt validation notice",
+          "how to stop debt collector calls"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Debt Collection FAQs",
+            "url": "https://consumer.ftc.gov/articles/debt-collection-faqs"
+          },
+          {
+            "name": "FTC: Fake and Abusive Debt Collectors",
+            "url": "https://consumer.ftc.gov/articles/fake-abusive-debt-collectors"
+          },
+          {
+            "name": "CFPB: What Is a Debt Collector",
+            "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-collector-and-why-are-they-contacting-me-en-330/"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-8",
+        "category": "money-economy",
+        "title": "How to Start an Emergency Fund and Where to Keep It",
+        "target_keywords": [
+          "how to start an emergency fund",
+          "where to keep emergency fund",
+          "emergency savings"
+        ],
+        "sources": [
+          {
+            "name": "CFPB: An Essential Guide to Building an Emergency Fund",
+            "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+          },
+          {
+            "name": "Consumer.gov: Making a Budget",
+            "url": "https://consumer.gov/your-money/making-budget"
+          },
+          {
+            "name": "FDIC: Understanding Deposit Insurance",
+            "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-9",
+        "category": "money-economy",
+        "title": "Where Is My Tax Refund? Timing, Delays and How to Check",
+        "target_keywords": [
+          "where is my tax refund",
+          "how long does a tax refund take",
+          "tax refund delayed"
+        ],
+        "sources": [
+          {
+            "name": "IRS: Refunds",
+            "url": "https://www.irs.gov/refunds"
+          },
+          {
+            "name": "Taxpayer Advocate: Held or Stopped Refunds",
+            "url": "https://www.taxpayeradvocate.irs.gov/get-help/refunds/held-or-stopped-refunds/"
+          }
+        ]
+      },
+      {
+        "id": "money-economy-10",
+        "category": "money-economy",
+        "title": "Roth vs. Traditional IRA: The Rules Side by Side",
+        "target_keywords": [
+          "roth vs traditional ira",
+          "roth ira rules",
+          "ira withdrawal rules"
+        ],
+        "sources": [
+          {
+            "name": "IRS: Roth Comparison Chart",
+            "url": "https://www.irs.gov/retirement-plans/roth-comparison-chart"
+          },
+          {
+            "name": "IRS: Traditional and Roth IRAs",
+            "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras"
+          },
+          {
+            "name": "IRS: IRA Contribution Limits",
+            "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-4",
+        "category": "tech-ai",
+        "title": "How to Spot a Phishing Email or Text and What to Do Next",
+        "target_keywords": [
+          "how to spot phishing",
+          "phishing text message",
+          "i clicked a phishing link"
+        ],
+        "sources": [
+          {
+            "name": "FTC: How to Recognize and Avoid Phishing Scams",
+            "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+          },
+          {
+            "name": "FTC: How to Recognize and Report Spam Text Messages",
+            "url": "https://consumer.ftc.gov/articles/how-recognize-report-spam-text-messages"
+          },
+          {
+            "name": "CISA: Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-5",
+        "category": "tech-ai",
+        "title": "Two-Factor Authentication: Which Method Is Safest",
+        "target_keywords": [
+          "two factor authentication",
+          "authenticator app vs text",
+          "security key"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Use Two-Factor Authentication to Protect Your Accounts",
+            "url": "https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts"
+          },
+          {
+            "name": "CISA: Turn On MFA",
+            "url": "https://www.cisa.gov/secure-our-world/turn-mfa"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-6",
+        "category": "tech-ai",
+        "title": "How to Wipe a Phone or Computer Before You Sell or Recycle It",
+        "target_keywords": [
+          "how to wipe a phone before selling",
+          "erase computer before recycling",
+          "remove personal information old phone"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Before You Get Rid of Your Phone",
+            "url": "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone"
+          },
+          {
+            "name": "FTC: Before You Get Rid of Your Computer",
+            "url": "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-computer"
+          },
+          {
+            "name": "EPA: Electronics Donation and Recycling",
+            "url": "https://www.epa.gov/recycle/electronics-donation-and-recycling"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-7",
+        "category": "tech-ai",
+        "title": "Tech Support Scams: Warning Signs and How to Recover",
+        "target_keywords": [
+          "tech support scam",
+          "pop up says computer has virus",
+          "gave scammer remote access"
+        ],
+        "sources": [
+          {
+            "name": "FTC: How to Spot, Avoid, and Report Tech Support Scams",
+            "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams"
+          },
+          {
+            "name": "FTC: What to Do if You Were Scammed",
+            "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed"
+          }
+        ]
+      },
+      {
+        "id": "tech-ai-8",
+        "category": "tech-ai",
+        "title": "How to Protect Your Phone From Hackers and SIM Swaps",
+        "target_keywords": [
+          "sim swap protection",
+          "protect phone from hackers",
+          "phone stolen what to do"
+        ],
+        "sources": [
+          {
+            "name": "FTC: How to Protect Your Phone From Hackers",
+            "url": "https://consumer.ftc.gov/articles/how-protect-your-phone-hackers"
+          },
+          {
+            "name": "FTC: SIM Swap Scams",
+            "url": "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-7",
+        "category": "home-energy-prep",
+        "title": "Space Heater Safety: Placement, Outlets and Smoke Alarms",
+        "target_keywords": [
+          "space heater safety",
+          "can you plug space heater into power strip",
+          "space heater 3 feet"
+        ],
+        "sources": [
+          {
+            "name": "USFA: Heating Fire Safety",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+          },
+          {
+            "name": "Ready.gov: Home Fires",
+            "url": "https://www.ready.gov/home-fires"
+          },
+          {
+            "name": "Ready.gov: Winter Weather",
+            "url": "https://www.ready.gov/winter-weather"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-8",
+        "category": "home-energy-prep",
+        "title": "How to Test Your Home for Radon and What the Number Means",
+        "target_keywords": [
+          "radon test at home",
+          "radon level 4 pci/l",
+          "radon mitigation"
+        ],
+        "sources": [
+          {
+            "name": "EPA: What Is EPA's Action Level for Radon",
+            "url": "https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+          },
+          {
+            "name": "EPA: Health Risk of Radon",
+            "url": "https://www.epa.gov/radon/health-risk-radon"
+          },
+          {
+            "name": "CDC: Testing for Radon in Your Home",
+            "url": "https://www.cdc.gov/radon/testing/index.html"
+          },
+          {
+            "name": "CDC: About Radon",
+            "url": "https://www.cdc.gov/radon/about/index.html"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-9",
+        "category": "home-energy-prep",
+        "title": "Mold Cleanup at Home: When to Do It Yourself",
+        "target_keywords": [
+          "how to clean mold",
+          "mold cleanup 10 square feet",
+          "does bleach kill mold"
+        ],
+        "sources": [
+          {
+            "name": "EPA: Mold Cleanup in Your Home",
+            "url": "https://www.epa.gov/mold/mold-cleanup-your-home"
+          },
+          {
+            "name": "EPA: A Brief Guide to Mold, Moisture and Your Home",
+            "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+          },
+          {
+            "name": "CDC: About Mold",
+            "url": "https://www.cdc.gov/mold-health/about/index.html"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-10",
+        "category": "home-energy-prep",
+        "title": "Heating and Cooling Maintenance Checklist by Season",
+        "target_keywords": [
+          "hvac maintenance checklist",
+          "how often change furnace filter",
+          "seal ducts"
+        ],
+        "sources": [
+          {
+            "name": "ENERGY STAR: Maintenance Checklist",
+            "url": "https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist"
+          },
+          {
+            "name": "ENERGY STAR: Duct Sealing",
+            "url": "https://www.energystar.gov/saveathome/heating-cooling/duct-sealing"
+          },
+          {
+            "name": "ENERGY STAR: Heat and Cool Efficiently",
+            "url": "https://www.energystar.gov/saveathome/heating-cooling"
+          }
+        ]
+      },
+      {
+        "id": "home-energy-prep-11",
+        "category": "home-energy-prep",
+        "title": "How to Prepare for a Winter Storm at Home",
+        "target_keywords": [
+          "winter storm preparation",
+          "winter storm watch vs warning",
+          "winter storm checklist"
+        ],
+        "sources": [
+          {
+            "name": "Ready.gov: Winter Weather",
+            "url": "https://www.ready.gov/winter-weather"
+          },
+          {
+            "name": "National Weather Service: Winter Storm Warnings and Watches",
+            "url": "https://www.weather.gov/safety/winter-ww"
+          },
+          {
+            "name": "CDC: Prevent Hypothermia",
+            "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-4",
+        "category": "health-wellness",
+        "title": "Norovirus at Home: How to Clean Up and Stop the Spread",
+        "target_keywords": [
+          "norovirus cleaning",
+          "does hand sanitizer kill norovirus",
+          "norovirus bleach"
+        ],
+        "sources": [
+          {
+            "name": "CDC: How to Prevent Norovirus",
+            "url": "https://www.cdc.gov/norovirus/prevention/index.html"
+          },
+          {
+            "name": "CDC: About Norovirus",
+            "url": "https://www.cdc.gov/norovirus/about/index.html"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-5",
+        "category": "health-wellness",
+        "title": "Flu, COVID-19 or a Cold: Testing, Home Care and When to Get Help",
+        "target_keywords": [
+          "flu vs covid symptoms",
+          "when to go to doctor for flu",
+          "how long to stay home with flu"
+        ],
+        "sources": [
+          {
+            "name": "CDC: Preventing the Spread of Respiratory Viruses When You Are Sick",
+            "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
+          },
+          {
+            "name": "CDC: Similarities and Differences Between Flu and COVID-19",
+            "url": "https://www.cdc.gov/flu/about/flu-vs-covid19.html"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-6",
+        "category": "health-wellness",
+        "title": "A1C Test Explained: Normal, Prediabetes and Diabetes Ranges",
+        "target_keywords": [
+          "a1c normal range",
+          "prediabetes a1c",
+          "what is a1c test"
+        ],
+        "sources": [
+          {
+            "name": "CDC: A1C Test for Diabetes and Prediabetes",
+            "url": "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html"
+          },
+          {
+            "name": "MedlinePlus: Hemoglobin A1C Test",
+            "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+          },
+          {
+            "name": "MedlinePlus: Prediabetes",
+            "url": "https://medlineplus.gov/prediabetes.html"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-7",
+        "category": "health-wellness",
+        "title": "DASH Eating Plan: Daily Servings and Sodium Limits",
+        "target_keywords": [
+          "dash diet servings",
+          "dash diet sodium limit",
+          "how to start dash diet"
+        ],
+        "sources": [
+          {
+            "name": "NHLBI: Following DASH",
+            "url": "https://www.nhlbi.nih.gov/health/dash/following-dash"
+          },
+          {
+            "name": "NHLBI: Living With DASH",
+            "url": "https://www.nhlbi.nih.gov/health/dash/living-with-dash"
+          },
+          {
+            "name": "MedlinePlus: Understanding the DASH Diet",
+            "url": "https://medlineplus.gov/ency/patientinstructions/000784.htm"
+          }
+        ]
+      },
+      {
+        "id": "health-wellness-8",
+        "category": "health-wellness",
+        "title": "Safe Cooking Temperatures and How to Use a Food Thermometer",
+        "target_keywords": [
+          "safe internal temperature chicken",
+          "food thermometer how to use",
+          "safe cooking temperature chart"
+        ],
+        "sources": [
+          {
+            "name": "CDC: Preventing Food Poisoning",
+            "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+          },
+          {
+            "name": "FDA: Safe Food Handling",
+            "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+          }
+        ]
+      },
+      {
+        "id": "us-daily-6",
+        "category": "us-daily",
+        "title": "Rental Listing Scams: How to Check a Home Before You Pay",
+        "target_keywords": [
+          "rental scam signs",
+          "fake apartment listing",
+          "how to verify a rental listing"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Rental Listing Scams",
+            "url": "https://consumer.ftc.gov/articles/rental-listing-scams"
+          },
+          {
+            "name": "FTC: Avoiding Rental Listing Scams",
+            "url": "https://consumer.ftc.gov/consumer-alerts/2024/07/avoiding-rental-listing-scams"
+          }
+        ]
+      },
+      {
+        "id": "us-daily-7",
+        "category": "us-daily",
+        "title": "Gift Card Scams: How to Spot One and Try to Get Money Back",
+        "target_keywords": [
+          "gift card scam",
+          "scammed with gift card get money back",
+          "who asks for gift cards"
+        ],
+        "sources": [
+          {
+            "name": "FTC: Gift Card Scams",
+            "url": "https://consumer.ftc.gov/gift-card-scams"
+          },
+          {
+            "name": "FTC: Avoiding and Reporting Gift Card Scams",
+            "url": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams"
+          },
+          {
+            "name": "FTC: What to Do if You Were Scammed",
+            "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed"
           }
         ]
       }

@@ -17,7 +17,7 @@ MAX_CHARS_PER_SOURCE = 9000
 MIN_USEFUL_CHARS = 600
 
 
-def extract_page_text(page_html: str) -> str:
+def extract_page_text(page_html: str | bytes) -> str:
     """Return the readable main text of an HTML page."""
     soup = BeautifulSoup(page_html, "html.parser")
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript", "svg"]):
@@ -40,7 +40,7 @@ def read_sources(sources: list[dict[str, str]]) -> list[dict[str, Any]]:
         if "html" not in resp.headers.get("Content-Type", "").lower():
             print(f"[source_reader] Skipping {url}: not an HTML page")
             continue
-        text = extract_page_text(resp.text)
+        text = extract_page_text(resp.content)
         if len(text) < MIN_USEFUL_CHARS:
             print(f"[source_reader] Skipping {url}: too little readable text")
             continue
