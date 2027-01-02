@@ -13177,5 +13177,150 @@
     "rss_summary": "U.S., Israel launch new strikes on Iran; JetBlue flight's emergency landing in Florida.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "192e88199d552735",
+    "title": "Trump to hold news conference on renewed attacks on Iran",
+    "source_title": "Trump to hold news conference on renewed attacks on Iran",
+    "source_url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "canonical_source_url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2027-01-02T13:06:16Z",
+    "fetched_at": "2027-01-02T13:37:09Z",
+    "rss_summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "eb8d9fcb1989c9c5",
+    "title": "What to do if you're having trouble getting your estrogen patch",
+    "source_title": "What to do if you're having trouble getting your estrogen patch",
+    "source_url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+    "canonical_source_url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2027-01-02T10:00:00Z",
+    "fetched_at": "2027-01-02T13:37:09Z",
+    "rss_summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a153cac06057467d",
+    "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+    "source_title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+    "source_url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+    "canonical_source_url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2027-01-02T10:00:00Z",
+    "fetched_at": "2027-01-02T13:37:09Z",
+    "rss_summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "dd4cdcc584b9197d",
+    "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+    "source_title": "Storm batters California with flash floods, tornadoes and a blizzard",
+    "source_url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+    "canonical_source_url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl",
+    "source_name": "CBS News US",
+    "category": "us-daily",
+    "published_at": "2027-01-02T10:51:47Z",
+    "fetched_at": "2027-01-02T13:37:09Z",
+    "rss_summary": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "92765250cc56b25a",
+    "title": "B-Stock CEO Marcus Shen on what happens to returned holiday presents",
+    "source_title": "B-Stock CEO Marcus Shen on what happens to returned holiday presents",
+    "source_url": "https://www.npr.org/2027/01/02/nx-s1-6096227/b-stock-ceo-marcus-shen-on-what-happens-to-returned-holiday-presents",
+    "canonical_source_url": "https://www.npr.org/2027/01/02/nx-s1-6096227/b-stock-ceo-marcus-shen-on-what-happens-to-returned-holiday-presents",
+    "source_name": "NPR Business",
+    "category": "money-economy",
+    "published_at": "2027-01-02T12:40:29Z",
+    "fetched_at": "2027-01-02T13:37:09Z",
+    "rss_summary": "Returning or exchanging some presents? So are millions of other Americans. NPR's Emily Feng speaks to Marcus Shen, CEO of B-Stock, a company dealing with items returned to major retailers.",
+    "status": "pending",
+    "article_type": "news",
+    "write_attempts": 1,
+    "last_guard_reasons": [
+      "Names changed from the source: B-Stock CEO Marcus Shen"
+    ]
+  },
+  {
+    "id": "45992f77abd87d4d",
+    "title": "FDA Approves Record 61 Novel Drugs in 2026",
+    "source_title": "FDA approves a record 61 novel drugs in 2026, from cancer to weight loss",
+    "source_url": "https://www.npr.org/2027/01/02/nx-s1-6095446/fda-approves-a-record-61-novel-drugs-in-2026-from-cancer-to-weight-loss",
+    "canonical_source_url": "https://www.npr.org/2027/01/02/nx-s1-6095446/fda-approves-a-record-61-novel-drugs-in-2026-from-cancer-to-weight-loss",
+    "source_name": "NPR Health",
+    "category": "health-wellness",
+    "published_at": "2027-01-02T12:40:28Z",
+    "fetched_at": "2027-01-02T13:37:09Z",
+    "rss_summary": "The Food and Drug Administration approved more novel drugs in 2026 than any other year: 61. These are new molecular entities that span cancer treatments, weight loss drugs and rare diseases.",
+    "status": "published",
+    "article_type": "news",
+    "summary": "The FDA approved a record 61 novel drugs in 2026, spanning cancer treatments, weight loss drugs, and rare diseases.",
+    "body_html": "<p>According to NPR Health, the Food and Drug Administration approved more novel drugs in 2026 than any other year, reaching a total of 61 approvals.</p><p>These approvals consist of new molecular entities that span a variety of medical areas, including cancer treatments, weight loss drugs, and rare diseases.</p>",
+    "tags": [
+      "FDA",
+      "Health",
+      "Drugs"
+    ],
+    "body": "According to NPR Health, the Food and Drug Administration approved more novel drugs in 2026 than any other year, reaching a total of 61 approvals. These approvals consist of new molecular entities that span a variety of medical areas, including cancer treatments, weight loss drugs, and rare diseases.",
+    "slug": "fda-approves-record-61-novel-drugs-in-2026-45992f",
+    "url": "/articles/fda-approves-record-61-novel-drugs-in-2026-45992f/",
+    "written_at": "2027-01-02T13:37:17Z",
+    "needs_image": true
+  },
+  {
+    "id": "344ff1d08a3a8bf5",
+    "seed_topic_id": "money-economy-8",
+    "slug": "how-to-start-an-emergency-fund-and-where-to-keep-it-344ff1",
+    "url": "/articles/how-to-start-an-emergency-fund-and-where-to-keep-it-344ff1/",
+    "title": "How to Start an Emergency Fund and Where to Keep It",
+    "summary": "Learn how to build emergency savings, manage cash flow, choose safe accounts, and protect your reserves using federal guidelines.",
+    "body_html": "<p>An emergency fund is a dedicated cash reserve set aside for unplanned bills or financial shocks—such as car repairs, broken appliances, unexpected medical bills, or a loss of income—that are not part of your routine monthly expenses. According to the Consumer Financial Protection Bureau (CFPB), setting aside even a small amount protects you from debt, helps you recover faster from shocks, and prevents you from relying on high-cost loans, credit cards, or retirement savings.</p><h2>How to Determine How Much to Save</h2><p>The CFPB notes that the exact amount you need depends entirely on your specific situation. Because there is no single dollar target that fits everyone, the CFPB suggests reviewing the most common unexpected expenses you have faced in the past and how much they cost to help set an initial goal. Even if you live paycheck to paycheck or have fluctuating income, saving a modest amount still provides meaningful financial security. You can also evaluate your savings targets by using a written household budget.</p><p>According to Consumer.gov, you can calculate the money you have available to save using three budgeting steps:</p><ol><li><strong>List your expenses:</strong> Gather your bills (such as rent, electricity, phone, and water) and general expenses (such as food, gas, clothing, and entertainment).</li><li><strong>Calculate your total income:</strong> Use pay stubs to record your monthly take-home pay, including child support or irregular earnings. If you do not receive a regular monthly paycheck, Consumer.gov instructs adding all of your income from last year and dividing that number by 12 to find a monthly estimate.</li><li><strong>Subtract expenses from income:</strong> Subtract your total monthly expenses from your income. If the remaining number is greater than zero, you can assign that leftover money directly toward savings, or even list savings as an ongoing regular expense in your budget.</li></ol><h2>Strategies for Building an Emergency Savings Fund</h2><p>The CFPB highlights several practical strategies for establishing and growing emergency savings, depending on your income patterns:</p><ul><li><strong>Manage your cash flow:</strong> Cash flow tracks when your money arrives and when it leaves. If the timing causes shortages, track your schedule closely and adjust bill due dates by working with creditors, utility companies, or landlords. Use weeks with surplus funds to move extra money into your emergency balance.</li><li><strong>Automate your transfers:</strong> Set up recurring automatic transfers through your bank or credit union from your checking account to your savings account. The CFPB cautions depositors to monitor their checking account balances or set up calendar reminders to avoid overdraft fees if funds are low.</li><li><strong>Split your direct deposit:</strong> If your employer offers direct deposit, ask to divide your paycheck between checking and savings accounts so a portion goes into savings before you can spend it.</li><li><strong>Leverage one-time windfalls:</strong> Deposit lump-sum influxes into your reserve. The CFPB notes that for many Americans, an annual tax refund is one of the largest single checks received all year; saving all or part of a tax refund, birthday gift, or holiday cash provides an immediate boost.</li><li><strong>Build a consistent habit:</strong> Choose a specific amount of cash to set aside each day, week, or pay period. Track progress visually, celebrate milestones, and establish new targets once you reach your initial goal.</li></ul><h2>Where to Keep Your Emergency Fund</h2><p>According to the CFPB, where you put your emergency fund depends on your situation, but the location must be safe, accessible, and separate enough that you are not tempted to spend it on everyday non-emergencies. Common options include:</p><ul><li><strong>Banks and credit unions:</strong> Generally considered among the safest places to hold emergency savings, dedicated bank or credit union accounts keep money liquid while separating it from everyday transaction accounts.</li><li><strong>Prepaid cards:</strong> A prepaid card lets you load money without being directly connected to a bank or credit union account, allowing you to spend only the balance loaded onto the card.</li><li><strong>Cash:</strong> Keeping cash at home or with a trusted relative keeps funds readily available, but the CFPB warns that cash can easily be stolen, lost, or destroyed.</li></ul><h2>Deposit Insurance and Safety Rules</h2><p>If you choose to store your emergency fund in a bank account, federal insurance provides crucial protection. According to the Federal Deposit Insurance Corporation (FDIC), deposit insurance protects money in covered deposit accounts in the event of a bank failure. The FDIC confirms that since its founding in 1933, no depositor has lost a penny of FDIC-insured funds.</p><p>Key safety guidelines from the FDIC include:</p><ul><li><strong>Standard coverage limits:</strong> The FDIC covers deposits up to at least $250,000 per depositor, per FDIC-insured bank, for each account ownership category (such as single accounts, joint accounts, and certain retirement accounts like IRAs).</li><li><strong>Covered deposit accounts:</strong> Coverage applies to money deposited in savings accounts, checking accounts, money market deposit accounts (MMDAs), time deposits such as certificates of deposit (CDs), negotiable order of withdrawal (NOW) accounts, and official bank items like cashier's checks.</li><li><strong>What is not covered:</strong> FDIC insurance does not protect non-deposit investment products—even if purchased through an FDIC-insured bank—including mutual funds, stocks, bonds, annuities, municipal securities, life insurance policies, U.S. Treasury bills or notes, crypto assets, or safe deposit boxes and their contents.</li><li><strong>Verification:</strong> To confirm that a banking institution is fully covered, the FDIC advises consumers to search for the institution using the FDIC BankFind Suite search tool.</li></ul><h2>Checklist</h2><ul><li>Gather your bills and pay stubs to calculate your income and monthly expenses.</li><li>Set an initial savings goal based on previous unexpected costs.</li><li>Select a safe, accessible location, such as a dedicated account at an FDIC-insured bank verified via BankFind Suite.</li><li>Set up recurring automatic transfers or split your direct deposit paycheck through your employer.</li><li>Put all or part of irregular windfalls, like tax refunds, straight into your reserve.</li><li>Track checking balances regularly to avoid overdraft charges when automated transfers process.</li></ul>",
+    "body": "An emergency fund is a dedicated cash reserve set aside for unplanned bills or financial shocks—such as car repairs, broken appliances, unexpected medical bills, or a loss of income—that are not part of your routine monthly expenses. According to the Consumer Financial Protection Bureau (CFPB), setting aside even a small amount protects you from debt, helps you recover faster from shocks, and prevents you from relying on high-cost loans, credit cards, or retirement savings. How to Determine How Much to Save The CFPB notes that the exact amount you need depends entirely on your specific situation. Because there is no single dollar target that fits everyone, the CFPB suggests reviewing the most common unexpected expenses you have faced in the past and how much they cost to help set an initial goal. Even if you live paycheck to paycheck or have fluctuating income, saving a modest amount still provides meaningful financial security. You can also evaluate your savings targets by using a written household budget. According to Consumer.gov, you can calculate the money you have available to save using three budgeting steps: List your expenses: Gather your bills (such as rent, electricity, phone, and water) and general expenses (such as food, gas, clothing, and entertainment). Calculate your total income: Use pay stubs to record your monthly take-home pay, including child support or irregular earnings. If you do not receive a regular monthly paycheck, Consumer.gov instructs adding all of your income from last year and dividing that number by 12 to find a monthly estimate. Subtract expenses from income: Subtract your total monthly expenses from your income. If the remaining number is greater than zero, you can assign that leftover money directly toward savings, or even list savings as an ongoing regular expense in your budget. Strategies for Building an Emergency Savings Fund The CFPB highlights several practical strategies for establishing and growing emergency savings, depending on your income patterns: Manage your cash flow: Cash flow tracks when your money arrives and when it leaves. If the timing causes shortages, track your schedule closely and adjust bill due dates by working with creditors, utility companies, or landlords. Use weeks with surplus funds to move extra money into your emergency balance. Automate your transfers: Set up recurring automatic transfers through your bank or credit union from your checking account to your savings account. The CFPB cautions depositors to monitor their checking account balances or set up calendar reminders to avoid overdraft fees if funds are low. Split your direct deposit: If your employer offers direct deposit, ask to divide your paycheck between checking and savings accounts so a portion goes into savings before you can spend it. Leverage one-time windfalls: Deposit lump-sum influxes into your reserve. The CFPB notes that for many Americans, an annual tax refund is one of the largest single checks received all year; saving all or part of a tax refund, birthday gift, or holiday cash provides an immediate boost. Build a consistent habit: Choose a specific amount of cash to set aside each day, week, or pay period. Track progress visually, celebrate milestones, and establish new targets once you reach your initial goal. Where to Keep Your Emergency Fund According to the CFPB, where you put your emergency fund depends on your situation, but the location must be safe, accessible, and separate enough that you are not tempted to spend it on everyday non-emergencies. Common options include: Banks and credit unions: Generally considered among the safest places to hold emergency savings, dedicated bank or credit union accounts keep money liquid while separating it from everyday transaction accounts. Prepaid cards: A prepaid card lets you load money without being directly connected to a bank or credit union account, allowing you to spend only the balance loaded onto the card. Cash: Keeping cash at home or with a trusted relative keeps funds readily available, but the CFPB warns that cash can easily be stolen, lost, or destroyed. Deposit Insurance and Safety Rules If you choose to store your emergency fund in a bank account, federal insurance provides crucial protection. According to the Federal Deposit Insurance Corporation (FDIC), deposit insurance protects money in covered deposit accounts in the event of a bank failure. The FDIC confirms that since its founding in 1933, no depositor has lost a penny of FDIC-insured funds. Key safety guidelines from the FDIC include: Standard coverage limits: The FDIC covers deposits up to at least $250,000 per depositor, per FDIC-insured bank, for each account ownership category (such as single accounts, joint accounts, and certain retirement accounts like IRAs). Covered deposit accounts: Coverage applies to money deposited in savings accounts, checking accounts, money market deposit accounts (MMDAs), time deposits such as certificates of deposit (CDs), negotiable order of withdrawal (NOW) accounts, and official bank items like cashier's checks. What is not covered: FDIC insurance does not protect non-deposit investment products—even if purchased through an FDIC-insured bank—including mutual funds, stocks, bonds, annuities, municipal securities, life insurance policies, U.S. Treasury bills or notes, crypto assets, or safe deposit boxes and their contents. Verification: To confirm that a banking institution is fully covered, the FDIC advises consumers to search for the institution using the FDIC BankFind Suite search tool. Checklist Gather your bills and pay stubs to calculate your income and monthly expenses. Set an initial savings goal based on previous unexpected costs. Select a safe, accessible location, such as a dedicated account at an FDIC-insured bank verified via BankFind Suite. Set up recurring automatic transfers or split your direct deposit paycheck through your employer. Put all or part of irregular windfalls, like tax refunds, straight into your reserve. Track checking balances regularly to avoid overdraft charges when automated transfers process.",
+    "key_takeaways": [
+      "An emergency fund provides cash reserves for unplanned expenses like medical bills, car repairs, and income loss.",
+      "CFPB suggests setting savings goals based on past surprise expenses and automating contributions through bank transfers or payroll direct deposit splits.",
+      "FDIC insurance covers at least $250,000 per depositor, per ownership category, at insured banks across savings, checking, and MMDA accounts."
+    ],
+    "tags": [
+      "emergency savings",
+      "personal finance",
+      "budgeting",
+      "CFPB",
+      "FDIC"
+    ],
+    "category": "money-economy",
+    "source_name": "BrightLife Wire Guides",
+    "source_url": "",
+    "sources": [
+      {
+        "name": "CFPB: An Essential Guide to Building an Emergency Fund",
+        "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+      },
+      {
+        "name": "Consumer.gov: Making a Budget",
+        "url": "https://consumer.gov/your-money/making-budget"
+      },
+      {
+        "name": "FDIC: Understanding Deposit Insurance",
+        "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+      }
+    ],
+    "article_type": "evergreen_seo",
+    "published_at": "2027-01-02T13:37:18Z",
+    "written_at": "2027-01-02T13:37:18Z",
+    "guide_run_date": "2027-01-02",
+    "status": "published",
+    "needs_image": true
   }
 ]
