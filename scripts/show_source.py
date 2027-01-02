@@ -4,6 +4,7 @@ a pattern, as the bot sees them. For checking a published guide by hand when a
 source cannot be opened from elsewhere. Reads only; writes nothing.
 
 Usage: TOPIC_ID=us-daily-3 PATTERN="arrest|suspect" python scripts/show_source.py
+       TOPIC_ID=all python scripts/show_source.py   (which sources can be read at all)
 """
 
 from __future__ import annotations
@@ -26,6 +27,12 @@ def main() -> None:
     topic_id = os.getenv("TOPIC_ID", "").strip()
     pattern = re.compile(os.getenv("PATTERN", "").strip() or r"\d", re.IGNORECASE)
     topics = (load_site_config().get("niche_seo") or {}).get("seed_topics") or []
+    if topic_id == "all":
+        # Readability check: how much text the bot gets from each source of every topic.
+        for topic in topics:
+            readable = {s["url"]: len(s["text"]) for s in read_sources(topic.get("sources") or [])}
+            print(f"{'OK ' if len(readable) >= 2 else 'LOW'} {topic['id']} {len(readable)}/{len(topic.get('sources') or [])}")
+        return
     topic = next((t for t in topics if t.get("id") == topic_id), None)
     if not topic:
         sys.exit(f"Unknown topic id: {topic_id}. Known: {', '.join(str(t.get('id')) for t in topics)}")
