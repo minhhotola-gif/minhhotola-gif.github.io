@@ -5,8 +5,17 @@
     <link>https://brightlifewire.live/</link>
     <description>US Tech, Personal Finance, Health, Home Energy &amp; Daily News</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:49:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:53:21 +0000</lastBuildDate>
     <atom:link href="https://brightlifewire.live/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Debt Collector Calling? What They Can and Cannot Do</title>
+      <link>https://brightlifewire.live/articles/debt-collector-calling-what-they-can-and-cannot-do-a45f46/</link>
+      <guid isPermaLink="true">https://brightlifewire.live/articles/debt-collector-calling-what-they-can-and-cannot-do-a45f46/</guid>
+      <description>Understand your consumer rights when dealing with debt collectors. Learn what collectors can and cannot do, validation notices, and how to stop calls.</description>
+      <pubDate>Sat, 02 Jan 2027 00:50:06 +0000</pubDate>
+      <dc:creator>BrightLife Wire Guides</dc:creator>
+      <category>Money &amp; Economy</category>
+    </item>
     <item>
       <title>Podcast Hosts Pick Nvidia CEO Saga as 2026's Biggest Tech Story</title>
       <link>https://brightlifewire.live/articles/machine-gods-host-biggest-tech-story-of-2026-d096e2/</link>
@@ -15,6 +24,8 @@
       <pubDate>Fri, 01 Jan 2027 21:33:47 +0000</pubDate>
       <dc:creator>NPR Technology</dc:creator>
       <category>Tech &amp; AI</category>
+      <media:content url="https://brightlifewire.live/assets/images/d07b061dee35.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/d07b061dee35.jpg" length="173004" type="image/jpeg" />
     </item>
     <item>
       <title>How Artificial Intelligence Adoption is Impacting Jobs</title>
@@ -97,6 +108,8 @@
       <pubDate>Wed, 30 Dec 2026 22:16:49 +0000</pubDate>
       <dc:creator>NPR Health</dc:creator>
       <category>Health &amp; Wellness</category>
+      <media:content url="https://brightlifewire.live/assets/images/29a48ebe2bd3.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+      <enclosure url="https://brightlifewire.live/assets/images/29a48ebe2bd3.jpg" length="198404" type="image/jpeg" />
     </item>
     <item>
       <title>What Size Dehumidifier Do You Need? Humidity Targets and Capacity Guide</title>
@@ -315,17 +328,6 @@
       <category>Home Energy &amp; Prep</category>
       <media:content url="https://brightlifewire.live/assets/images/51f0f39d1ca9.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
       <enclosure url="https://brightlifewire.live/assets/images/51f0f39d1ca9.jpg" length="185563" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mideast Updates: Gaza, Yemen, and Lebanon</title>
-      <link>https://brightlifewire.live/articles/mideast-updates-gaza-yemen-and-lebanon-195039/</link>
-      <guid isPermaLink="true">https://brightlifewire.live/articles/mideast-updates-gaza-yemen-and-lebanon-195039/</guid>
-      <description>NPR News reports Israeli fire kills at least four in Gaza, strikes kill six in Yemen, and Hezbollah resumes protests in Beirut.</description>
-      <pubDate>Sat, 26 Dec 2026 17:13:16 +0000</pubDate>
-      <dc:creator>NPR News</dc:creator>
-      <category>US Daily</category>
-      <media:content url="https://brightlifewire.live/assets/images/2760cb08d2b4.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-      <enclosure url="https://brightlifewire.live/assets/images/2760cb08d2b4.jpg" length="155403" type="image/jpeg" />
     </item>
   </channel>
 </rss>

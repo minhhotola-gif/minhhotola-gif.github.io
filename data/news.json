@@ -1,11 +1,22 @@
 [
   {
+    "slug": "debt-collector-calling-what-they-can-and-cannot-do-a45f46",
+    "title": "Debt Collector Calling? What They Can and Cannot Do",
+    "summary": "Understand your consumer rights when dealing with debt collectors. Learn what collectors can and cannot do, validation notices, and how to stop calls.",
+    "url": "/articles/debt-collector-calling-what-they-can-and-cannot-do-a45f46/",
+    "category": "money-economy",
+    "image": "",
+    "published_at": "2027-01-02T00:50:06Z",
+    "source_name": "BrightLife Wire Guides",
+    "article_type": "evergreen_seo"
+  },
+  {
     "slug": "machine-gods-host-biggest-tech-story-of-2026-d096e2",
     "title": "Podcast Hosts Pick Nvidia CEO Saga as 2026's Biggest Tech Story",
     "summary": "The hosts of NPR's Machine Gods podcast chose the saga of Nvidia CEO Jensen Huang as the most iconic tech moment of 2026.",
     "url": "/articles/machine-gods-host-biggest-tech-story-of-2026-d096e2/",
     "category": "tech-ai",
-    "image": "",
+    "image": "/assets/images/d07b061dee35.jpg",
     "published_at": "2027-01-01T21:33:47Z",
     "source_name": "NPR Technology",
     "article_type": "news"
@@ -93,7 +104,7 @@
     "summary": "Several New York counties have banned or are considering banning sales of the addictive drug kratom, which federal and state rules only partly restrict.",
     "url": "/articles/counties-consider-kratom-bans-amid-few-rules-9b0ef1/",
     "category": "health-wellness",
-    "image": "",
+    "image": "/assets/images/29a48ebe2bd3.jpg",
     "published_at": "2026-12-30T22:16:49Z",
     "source_name": "NPR Health",
     "article_type": "news"
@@ -536,17 +547,6 @@
     "image": "/assets/images/f4c785078b4d.jpg",
     "published_at": "2026-12-22T07:19:02Z",
     "source_name": "NPR Business",
-    "article_type": "news"
-  },
-  {
-    "slug": "congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a",
-    "title": "Congress Overrides Veto on Epstein Bill as Mangione Faces Sentencing",
-    "summary": "Congress overrides a veto to pass an Epstein document bill, and Luigi Mangione faces potential life in prison.",
-    "url": "/articles/congress-overrides-epstein-veto-as-luigi-mangione-faces-sent-f3b28a/",
-    "category": "us-daily",
-    "image": "/assets/images/511e65cca944.jpg",
-    "published_at": "2026-12-18T12:24:39Z",
-    "source_name": "NPR News",
     "article_type": "news"
   }
 ]

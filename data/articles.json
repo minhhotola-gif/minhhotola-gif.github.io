@@ -12445,7 +12445,13 @@
     "slug": "counties-consider-kratom-bans-amid-few-rules-9b0ef1",
     "url": "/articles/counties-consider-kratom-bans-amid-few-rules-9b0ef1/",
     "written_at": "2026-12-31T17:52:34Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/29a48ebe2bd3.jpg",
+    "image_size_bytes": 198404,
+    "image_credit_author": "User:Ingenium",
+    "image_credit_source": "Openverse",
+    "image_credit_url": "https://commons.wikimedia.org/w/index.php?curid=4653775",
+    "image_license": "by-sa"
   },
   {
     "id": "6317cb3f661d5258",
@@ -13023,7 +13029,13 @@
     "slug": "machine-gods-host-biggest-tech-story-of-2026-d096e2",
     "url": "/articles/machine-gods-host-biggest-tech-story-of-2026-d096e2/",
     "written_at": "2027-01-01T23:33:37Z",
-    "needs_image": true
+    "needs_image": false,
+    "image": "assets/images/d07b061dee35.jpg",
+    "image_size_bytes": 173004,
+    "image_credit_author": "Anders Eidesvik",
+    "image_credit_source": "Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg",
+    "image_license": "by"
   },
   {
     "id": "7bc1e164346b223f",
@@ -13038,5 +13050,62 @@
     "rss_summary": "NPR's A Martínez gives a year-end shoutout to the people who bring Morning Edition to listeners every day.",
     "status": "pending",
     "article_type": "news"
+  },
+  {
+    "id": "32148a5dfc904254",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "source_title": "The U.S. and Israel have launched new strikes against Iran",
+    "source_url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "canonical_source_url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "source_name": "NPR News",
+    "category": "us-daily",
+    "published_at": "2027-01-01T23:48:46Z",
+    "fetched_at": "2027-01-02T00:50:04Z",
+    "rss_summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "status": "pending",
+    "article_type": "news"
+  },
+  {
+    "id": "a45f46ad97ac5997",
+    "seed_topic_id": "money-economy-7",
+    "slug": "debt-collector-calling-what-they-can-and-cannot-do-a45f46",
+    "url": "/articles/debt-collector-calling-what-they-can-and-cannot-do-a45f46/",
+    "title": "Debt Collector Calling? What They Can and Cannot Do",
+    "summary": "Understand your consumer rights when dealing with debt collectors. Learn what collectors can and cannot do, validation notices, and how to stop calls.",
+    "body_html": "<p>When a debt collector calls, you have important rights protected by federal law. The Federal Trade Commission states that the Fair Debt Collection Practices Act makes it illegal for debt collectors to use abusive, unfair, or deceptive practices when they collect debts like credit card debt, car loans, medical bills, student loans, mortgages, and other household debts.</p><h2>Understanding Debt Validation Information</h2><p>According to the Federal Trade Commission, a collector has to give you validation information about the debt either when they first communicate with you or within five days of the first contact. This required information includes the collector's name and mailing address, the name of the creditor you owe, and the total amount of money you owe written out to include interest, fees, payments, and credits. It must also explain what to do if you don't think it is your debt and detail your debt collection rights.</p><p>If you do not recognize a debt or believe you do not owe it, the Federal Trade Commission notes you can send the debt collector a dispute letter within 30 days of getting the validation information. State that you do not owe some or all of the money and ask for verification of the debt. The Consumer Financial Protection Bureau explains that if you dispute the debt in writing within 30 days, the collection company must stop trying to collect the debt until it sends you written verification.</p><h2>What Debt Collectors Are Not Allowed To Do</h2><p>Federal guidelines strictly prohibit harassment, lies, and unfair treatment. The Federal Trade Commission states that collectors cannot threaten to hurt you, use obscene or profane language, or call you more than seven times within a seven-day period, or within seven days after talking with you on the phone about a particular debt.</p><p>Collectors also cannot lie about the amount you actually owe, pretend to be an attorney or from the government, or falsely claim that you will be arrested or face legal action. Furthermore, collectors cannot try to collect extra interest, fees, or charges unless your original contract or a law allows it, deposit a post-dated check early, or publicly reveal your debts through postcards or information on envelopes.</p><h2>How To Stop Debt Collector Contact</h2><p>You can stop a debt collector from calling or contacting you by mailing a letter to the collection company asking them to stop, according to the Federal Trade Commission and the Consumer Financial Protection Bureau. The Federal Trade Commission suggests keeping a copy for yourself and considering sending the letter by certified mail while paying for a return receipt to ensure you have a record that the collector received it.</p><p>Once the collection company receives your letter, the Federal Trade Commission explains they can only contact you to confirm they will stop contacting you or to inform you of a specific action like filing a lawsuit. The Consumer Financial Protection Bureau notes that asking them to stop contacting you does not automatically stop them from suing you or reporting the debt to a credit reporting company.</p><h2>Handling Calls, Time-Barred Debts, and Scams</h2><p>Debt collectors are limited in when and how they can reach you. The Federal Trade Commission notes collectors cannot contact you before 8 a.m. or after 9 p.m., at work if you tell them calls are not allowed there, or via email, text, or social media private message if you ask them to stop. Generally, collectors can only discuss your debt with you, your spouse, or your attorney.</p><p>Regarding old debts, the Federal Trade Commission explains that debt collectors have a limited time to sue called the statute of limitations. If a debt is time-barred, it is against the law for a collector to sue you for non-payment. To avoid scammers, the Federal Trade Commission advises not sharing personal or financial information until you receive validation information or are familiar with the collector.</p><h2>Checklist</h2><ul><li>Review your rights under the Fair Debt Collection Practices Act for covered household debts.</li><li>Watch for required validation information within five days of the first contact.</li><li>Send a written dispute letter within 30 days if you do not recognize or owe the debt.</li><li>Mail a certified letter with a return receipt request if you want a collector to stop calling.</li><li>Report fake or abusive collectors to your state attorney general's office, the Federal Trade Commission, or the Consumer Financial Protection Bureau.</li></ul>",
+    "body": "When a debt collector calls, you have important rights protected by federal law. The Federal Trade Commission states that the Fair Debt Collection Practices Act makes it illegal for debt collectors to use abusive, unfair, or deceptive practices when they collect debts like credit card debt, car loans, medical bills, student loans, mortgages, and other household debts. Understanding Debt Validation Information According to the Federal Trade Commission, a collector has to give you validation information about the debt either when they first communicate with you or within five days of the first contact. This required information includes the collector's name and mailing address, the name of the creditor you owe, and the total amount of money you owe written out to include interest, fees, payments, and credits. It must also explain what to do if you don't think it is your debt and detail your debt collection rights. If you do not recognize a debt or believe you do not owe it, the Federal Trade Commission notes you can send the debt collector a dispute letter within 30 days of getting the validation information. State that you do not owe some or all of the money and ask for verification of the debt. The Consumer Financial Protection Bureau explains that if you dispute the debt in writing within 30 days, the collection company must stop trying to collect the debt until it sends you written verification. What Debt Collectors Are Not Allowed To Do Federal guidelines strictly prohibit harassment, lies, and unfair treatment. The Federal Trade Commission states that collectors cannot threaten to hurt you, use obscene or profane language, or call you more than seven times within a seven-day period, or within seven days after talking with you on the phone about a particular debt. Collectors also cannot lie about the amount you actually owe, pretend to be an attorney or from the government, or falsely claim that you will be arrested or face legal action. Furthermore, collectors cannot try to collect extra interest, fees, or charges unless your original contract or a law allows it, deposit a post-dated check early, or publicly reveal your debts through postcards or information on envelopes. How To Stop Debt Collector Contact You can stop a debt collector from calling or contacting you by mailing a letter to the collection company asking them to stop, according to the Federal Trade Commission and the Consumer Financial Protection Bureau. The Federal Trade Commission suggests keeping a copy for yourself and considering sending the letter by certified mail while paying for a return receipt to ensure you have a record that the collector received it. Once the collection company receives your letter, the Federal Trade Commission explains they can only contact you to confirm they will stop contacting you or to inform you of a specific action like filing a lawsuit. The Consumer Financial Protection Bureau notes that asking them to stop contacting you does not automatically stop them from suing you or reporting the debt to a credit reporting company. Handling Calls, Time-Barred Debts, and Scams Debt collectors are limited in when and how they can reach you. The Federal Trade Commission notes collectors cannot contact you before 8 a.m. or after 9 p.m., at work if you tell them calls are not allowed there, or via email, text, or social media private message if you ask them to stop. Generally, collectors can only discuss your debt with you, your spouse, or your attorney. Regarding old debts, the Federal Trade Commission explains that debt collectors have a limited time to sue called the statute of limitations. If a debt is time-barred, it is against the law for a collector to sue you for non-payment. To avoid scammers, the Federal Trade Commission advises not sharing personal or financial information until you receive validation information or are familiar with the collector. Checklist Review your rights under the Fair Debt Collection Practices Act for covered household debts. Watch for required validation information within five days of the first contact. Send a written dispute letter within 30 days if you do not recognize or owe the debt. Mail a certified letter with a return receipt request if you want a collector to stop calling. Report fake or abusive collectors to your state attorney general's office, the Federal Trade Commission, or the Consumer Financial Protection Bureau.",
+    "key_takeaways": [
+      "The Fair Debt Collection Practices Act protects consumers from abusive, unfair, or deceptive debt collection practices.",
+      "Debt collectors must provide validation information within five days of initial contact, including the amount owed and original creditor details.",
+      "You can stop collection calls by sending a written request, though collectors may still sue or report valid debts to credit bureaus."
+    ],
+    "tags": [
+      "debt collection",
+      "consumer rights",
+      "financial health"
+    ],
+    "category": "money-economy",
+    "source_name": "BrightLife Wire Guides",
+    "source_url": "",
+    "sources": [
+      {
+        "name": "FTC: Debt Collection FAQs",
+        "url": "https://consumer.ftc.gov/articles/debt-collection-faqs"
+      },
+      {
+        "name": "FTC: Fake and Abusive Debt Collectors",
+        "url": "https://consumer.ftc.gov/articles/fake-abusive-debt-collectors"
+      },
+      {
+        "name": "CFPB: What Is a Debt Collector",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-collector-and-why-are-they-contacting-me-en-330/"
+      }
+    ],
+    "article_type": "evergreen_seo",
+    "published_at": "2027-01-02T00:50:06Z",
+    "written_at": "2027-01-02T00:50:06Z",
+    "guide_run_date": "2027-01-01",
+    "status": "published",
+    "needs_image": true
   }
 ]
